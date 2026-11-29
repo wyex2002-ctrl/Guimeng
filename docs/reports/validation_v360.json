@@ -1,0 +1,15 @@
+{
+  "version": "v1.360",
+  "all_passed": true,
+  "sha256": "be3a9120dbda5fd47543f9a148096a3bb9190cc2afdd776a7fc3ecdc454b3cee",
+  "checks": [
+    "save_and_exit_bytecode_unchanged",
+    "old_dat_and_ac2_rejected",
+    "old_wal_rejected",
+    "old_item_rejected",
+    "new_item_verified",
+    "new_save_roundtrip_and_3s_wal_recovery",
+    "window_version"
+  ],
+  "windows_in_game_tested": false
+}

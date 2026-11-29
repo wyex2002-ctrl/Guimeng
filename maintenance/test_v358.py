@@ -97,7 +97,7 @@ def test_diff_hooks_and_locals():
     return mods_o, rt, len(out_bytes), hashlib.sha256(out_bytes).hexdigest(), max_locals
 
 
-def test_single_file_embedded_dat_and_3s_wal(rt, patch_version='1.358'):
+def test_single_file_embedded_dat_and_3s_wal(rt, patch_version='1.358', check_legacy_sidecar=True):
     env = _make_ac_env(rt, enable_ac=True)
     S, U, G_ROOT, vfs = env['S'], env['U'], env['G_ROOT'], env['vfs']
     ac = S['__gm_ac_api_v355']
@@ -156,19 +156,23 @@ def test_single_file_embedded_dat_and_3s_wal(rt, patch_version='1.358'):
     assert isinstance(loaded, tuple) and loaded[1] is False and isinstance(loaded[0], LuaTable)
     assert loaded[0].rawget(8).rawget('名称') == '单文件角色'
 
-    # 6. Legacy v1.355-v1.357 .dat + .ac2 migration -> loads cleanly & deletes .ac2 on next exit save!
-    path2 = 'GameDate/归梦_2.dat'
-    md5_2 = '11223344556677889900AABB'
-    raw_2 = md5_2 + 'LEGACY_V357_BODYa'
-    vfs[path2] = raw_2
-    vfs[path2 + '.ac2'] = ac['build_dat2_manifest']('role_old', 2, md5_2, 3)
-    u_mig, rej_mig = S['__gm_dat_unwrap_v358'](path2, raw_2, False)
-    assert rej_mig is False and u_mig == raw_2
-    # Next normal exit save upgrades to embedded single-file .dat and removes obsolete .ac2!
-    vfs[path2] = S['__gm_dat_wrap_v358'](path2, raw_2)
-    S['__gm_wal_after_vanilla_save_v345'](path2, True)
-    assert (path2 + '.ac2') not in vfs and vfs[path2].startswith('GMDAT2|2|')
-    print('[PASS] Single-file embedded GMDAT2 .dat (zero .ac2), 3s WAL recovery, tamper/old reject, & v1.355-v1.357 migration')
+    if check_legacy_sidecar:
+        # 6. Legacy v1.355-v1.357 .dat + .ac2 migration -> loads cleanly & deletes .ac2 on next exit save!
+        path2 = 'GameDate/归梦_2.dat'
+        md5_2 = '11223344556677889900AABB'
+        raw_2 = md5_2 + 'LEGACY_V357_BODYa'
+        vfs[path2] = raw_2
+        vfs[path2 + '.ac2'] = ac['build_dat2_manifest']('role_old', 2, md5_2, 3)
+        u_mig, rej_mig = S['__gm_dat_unwrap_v358'](path2, raw_2, False)
+        assert rej_mig is False and u_mig == raw_2
+        # Next normal exit save upgrades to embedded single-file .dat and removes obsolete .ac2!
+        vfs[path2] = S['__gm_dat_wrap_v358'](path2, raw_2)
+        S['__gm_wal_after_vanilla_save_v345'](path2, True)
+        assert (path2 + '.ac2') not in vfs and vfs[path2].startswith('GMDAT2|2|')
+        print('[PASS] Single-file embedded GMDAT2 .dat (zero .ac2), 3s WAL recovery, tamper/old reject, & v1.355-v1.357 migration')
+    else:
+        print('[PASS] Single-file .dat round trip and 3-second WAL recovery')
+    return vfs, path, base_md5
 
 
 def main():

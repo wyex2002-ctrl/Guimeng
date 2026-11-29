@@ -7,6 +7,8 @@ import zipfile
 
 PRIVATE_KEY_PATH = Path(__file__).resolve().parent / '.local' / 'ac_secret.txt'
 SECRET_ENV = 'GUIMENG_AC_SECRET'
+ROTATED_KEY_PATH = PRIVATE_KEY_PATH.with_name('ac_secret_v360.txt')
+ROTATED_SECRET_ENV = 'GUIMENG_AC_SECRET_V360'
 LUA_SECRET_PLACEHOLDER = '__GM_PRIVATE_AC_SECRET__'
 LEGACY_SOURCE = 'maintenance/ac_module_v358.lua'
 
@@ -29,6 +31,23 @@ def load_build_secret() -> bytes:
             'Missing private save-signing key. Run maintenance/ac_build_secret.py '
             'with the original private maintenance ZIP, or configure GUIMENG_AC_SECRET.'
         ) from None
+
+
+def load_rotated_build_secret() -> bytes:
+    value = os.environ.get(ROTATED_SECRET_ENV)
+    if value is None:
+        try:
+            secret = ROTATED_KEY_PATH.read_bytes().rstrip(b'\r\n')
+        except FileNotFoundError:
+            raise SystemExit(
+                'Missing v1.360 private build key. Restore your private build configuration '
+                'or supply GUIMENG_AC_SECRET_V360.'
+            ) from None
+    else:
+        secret = value.encode('utf-8')
+    if not re.fullmatch(rb'[a-f0-9]{64}', secret):
+        raise ValueError('Invalid v1.360 private build key format.')
+    return secret
 
 
 def install_from_private_maintenance(archive_path: Path) -> None:

@@ -1361,7 +1361,12 @@
     "maintenance/test_v356.py",
     "maintenance/test_v357.py",
     "maintenance/test_v358.py",
-    "maintenance/ac_build_secret.py"
+    "maintenance/ac_build_secret.py",
+    "maintenance/patch_v360.py",
+    "maintenance/test_v360.py",
+    "maintenance/package_v360.py",
+    "docs/reports/build_v360.json",
+    "docs/reports/validation_v360.json"
   ],
   "generated_reports": [
     "maintenance/build_v300.json",
@@ -1527,19 +1532,19 @@
     "docs/reports/build_v352.json",
     "docs/reports/validation_v352.json"
   ],
-  "version": "v1.359",
-  "current_version": "v1.359",
-  "game_res": "maintenance/game_v359.res",
-  "game_res_sha256": "8484f104c77c598a8d51a70d8c1becf871208de1b75a95bfbfb63f7c34bc28c4",
-  "game_res_bytes": 3034480,
+  "version": "v1.360",
+  "current_version": "v1.360",
+  "game_res": "maintenance/game_v360.res",
+  "game_res_sha256": "be3a9120dbda5fd47543f9a148096a3bb9190cc2afdd776a7fc3ecdc454b3cee",
+  "game_res_bytes": 3034467,
   "runtime": "maintenance/runtime_v358.lua",
-  "patch_script": "maintenance/patch_v359.py",
-  "test_script": "maintenance/test_v359.py",
-  "package_script": "maintenance/package_v359.py",
-  "latest_version": "v1.359",
-  "latest_sha256": "8484f104c77c598a8d51a70d8c1becf871208de1b75a95bfbfb63f7c34bc28c4",
-  "latest_bytes": 3034480,
+  "patch_script": "maintenance/patch_v360.py",
+  "test_script": "maintenance/test_v360.py",
+  "package_script": "maintenance/package_v360.py",
+  "latest_version": "v1.360",
+  "latest_sha256": "be3a9120dbda5fd47543f9a148096a3bb9190cc2afdd776a7fc3ecdc454b3cee",
+  "latest_bytes": 3034467,
   "release_inputs": [
-    "maintenance/game_v358.res"
+    "maintenance/game_v359.res"
   ]
 }

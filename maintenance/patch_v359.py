@@ -41,6 +41,24 @@ def guard_dat_write(dump):
     )
 
 
+def build_protected_runtime(database, secret: bytes, version: str) -> str:
+    runtime = (W / 'runtime_v358.lua').read_text(encoding='utf-8')
+    start = runtime.index(' S.__gm_dat_wrap_v358=function(')
+    stop = runtime.index('\n S.__gm_dat_unwrap_v358=function(', start)
+    runtime = runtime[:start] + (W / 'dat_wrap_v359.lua').read_text(encoding='utf-8') + runtime[stop:]
+    runtime = runtime.replace('v1.358 runtime helper', f'v{version} runtime helper', 1)
+
+    ac_source = (W / 'ac_module_v358.lua').read_text(encoding='utf-8')
+    assert ac_source.count("local GAME_PATCH_VER='1.358'") == 1
+    ac_source = ac_source.replace("local GAME_PATCH_VER='1.358'", f"local GAME_PATCH_VER='{version}'")
+    fingerprints, _ = extract_build_fingerprints(database, secret)
+    assert runtime.count(' -- __GM_AC_PAYLOAD_V355__') == 1
+    runtime = runtime.replace(' -- __GM_AC_PAYLOAD_V355__', obfuscate_ac_module(ac_source, fingerprints, secret))
+    assert all(word not in runtime for word in ('rawset', 'GMDAT2', 'GMWAL2'))
+    assert all(not (len(raw := char.encode('gbk')) == 2 and raw[1] == 0x5c) for char in runtime)
+    return runtime
+
+
 def build():
     secret = load_build_secret()
     base = (W / 'game_v358.res').read_bytes()
@@ -48,20 +66,7 @@ def build():
     outer, modules = decode(base, MODULES)
     modules[14].protos[253] = guard_dat_write(modules[14])
 
-    runtime = (W / 'runtime_v358.lua').read_text(encoding='utf-8')
-    start = runtime.index(' S.__gm_dat_wrap_v358=function(')
-    stop = runtime.index('\n S.__gm_dat_unwrap_v358=function(', start)
-    runtime = runtime[:start] + (W / 'dat_wrap_v359.lua').read_text(encoding='utf-8') + runtime[stop:]
-    runtime = runtime.replace('v1.358 runtime helper', 'v1.359 runtime helper', 1)
-
-    ac_source = (W / 'ac_module_v358.lua').read_text(encoding='utf-8')
-    assert ac_source.count("local GAME_PATCH_VER='1.358'") == 1
-    ac_source = ac_source.replace("local GAME_PATCH_VER='1.358'", "local GAME_PATCH_VER='1.359'")
-    fingerprints, _ = extract_build_fingerprints(modules[12], secret)
-    assert runtime.count(' -- __GM_AC_PAYLOAD_V355__') == 1
-    runtime = runtime.replace(' -- __GM_AC_PAYLOAD_V355__', obfuscate_ac_module(ac_source, fingerprints, secret))
-    assert all(word not in runtime for word in ('rawset', 'GMDAT2', 'GMWAL2'))
-    assert all(not (len(raw := char.encode('gbk')) == 2 and raw[1] == 0x5c) for char in runtime)
+    runtime = build_protected_runtime(modules[12], secret, '1.359')
     (W / 'runtime_v359_built.lua').write_text(runtime, encoding='utf-8')
 
     native_init = modules[14].protos[781]
