@@ -1,0 +1,315 @@
+{
+  "v1.378": {
+    "sample_count": 20,
+    "payload_bytes": 456432,
+    "window_local_time": [
+      "2026-11-30 08:05:45",
+      "2026-11-30 08:06:42"
+    ],
+    "timing_ms": {
+      "snapshot": {
+        "min": 2.452,
+        "median": 3.463,
+        "max": 18.81
+      },
+      "check": {
+        "min": 5.289,
+        "median": 7.06,
+        "max": 24.339
+      },
+      "sign": {
+        "min": 1.242,
+        "median": 2.025,
+        "max": 7.848
+      },
+      "write": {
+        "min": 4.734,
+        "median": 8.405,
+        "max": 38.587
+      },
+      "encode": {
+        "min": 12.714,
+        "median": 15.968,
+        "max": 98.835
+      },
+      "peak": {
+        "min": 22.821,
+        "median": 30.67,
+        "max": 112.443
+      },
+      "temp_write": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      },
+      "readback": {
+        "min": 0.055,
+        "median": 0.073,
+        "max": 0.131
+      },
+      "replace": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      },
+      "interval": {
+        "min": 2876.173,
+        "median": 3014.911,
+        "max": 3156.956
+      },
+      "concat": {
+        "min": 4.358,
+        "median": 5.043,
+        "max": 38.802
+      },
+      "finalize": {
+        "min": 4.923,
+        "median": 5.707,
+        "max": 41.983
+      },
+      "commit_frame": {
+        "min": 4.065,
+        "median": 7.763,
+        "max": 38.043
+      },
+      "submit": {
+        "min": 0.049,
+        "median": 0.061,
+        "max": 31.869
+      },
+      "wait": {
+        "min": 26.327,
+        "median": 55.696,
+        "max": 72.49
+      },
+      "marker_open": {
+        "min": 0.191,
+        "median": 0.234,
+        "max": 0.547
+      },
+      "marker_write": {
+        "min": 0.046,
+        "median": 0.068,
+        "max": 0.116
+      },
+      "marker_flush": {
+        "min": 2.252,
+        "median": 6.495,
+        "max": 36.088
+      },
+      "data_open": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      },
+      "read_submit": {
+        "min": 0.117,
+        "median": 0.126,
+        "max": 0.324
+      }
+    },
+    "game_frame_windows": 28,
+    "game_frame_window_peak_ms": {
+      "min": 14,
+      "median": 34.0,
+      "max": 146
+    },
+    "warmup": [
+      {
+        "peak_ms": 36.84,
+        "data_open_ms": 3.754,
+        "grown_bytes": 1048576,
+        "handle_reused": false
+      },
+      {
+        "peak_ms": 34.987,
+        "data_open_ms": 33.54,
+        "grown_bytes": 1048576,
+        "handle_reused": false
+      },
+      {
+        "peak_ms": 32.515,
+        "data_open_ms": 0.0,
+        "grown_bytes": 0,
+        "handle_reused": true
+      }
+    ],
+    "steady_handle_reuses": 20,
+    "slowest_autosave_row": "2026-11-30 08:06:06 status=committed bytes=456432 snapshot_ms=3.394 check_ms=5.752 sign_ms=4.084 write_ms=8.203 encode_ms=98.835 peak_ms=112.443 temp_write_ms=0.000 readback_ms=0.056 replace_ms=0.000 automatic=true interval_ms=3156.956 concat_ms=38.802 finalize_ms=41.983 commit_frame_ms=7.754 dual=true submit_ms=0.061 wait_ms=57.423 marker_open_ms=0.193 marker_write_ms=0.052 marker_flush_ms=6.609 data_open_ms=0.000 read_submit_ms=0.117 reused=true grow_bytes=0"
+  },
+  "v1.379": {
+    "sample_count": 20,
+    "payload_bytes": 456432,
+    "window_local_time": [
+      "2026-11-30 08:11:16",
+      "2026-11-30 08:12:14"
+    ],
+    "timing_ms": {
+      "snapshot": {
+        "min": 3.36,
+        "median": 7.479,
+        "max": 26.225
+      },
+      "check": {
+        "min": 3.734,
+        "median": 6.842,
+        "max": 16.711
+      },
+      "sign": {
+        "min": 0.897,
+        "median": 2.05,
+        "max": 7.522
+      },
+      "write": {
+        "min": 3.154,
+        "median": 5.238,
+        "max": 36.301
+      },
+      "encode": {
+        "min": 22.073,
+        "median": 33.014,
+        "max": 57.342
+      },
+      "peak": {
+        "min": 7.454,
+        "median": 17.632,
+        "max": 48.224
+      },
+      "temp_write": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      },
+      "readback": {
+        "min": 0.052,
+        "median": 0.059,
+        "max": 0.121
+      },
+      "replace": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      },
+      "interval": {
+        "min": 2760.514,
+        "median": 3018.407,
+        "max": 3219.268
+      },
+      "concat": {
+        "min": 3.341,
+        "median": 5.537,
+        "max": 10.53
+      },
+      "finalize": {
+        "min": 0.848,
+        "median": 1.55,
+        "max": 3.623
+      },
+      "commit_frame": {
+        "min": 2.814,
+        "median": 4.526,
+        "max": 9.705
+      },
+      "submit": {
+        "min": 0.038,
+        "median": 0.066,
+        "max": 31.59
+      },
+      "wait": {
+        "min": 28.139,
+        "median": 58.344,
+        "max": 67.917
+      },
+      "marker_open": {
+        "min": 0.093,
+        "median": 0.204,
+        "max": 0.485
+      },
+      "marker_write": {
+        "min": 0.028,
+        "median": 0.053,
+        "max": 0.124
+      },
+      "marker_flush": {
+        "min": 1.818,
+        "median": 3.317,
+        "max": 8.795
+      },
+      "data_open": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      },
+      "read_submit": {
+        "min": 0.087,
+        "median": 0.129,
+        "max": 0.281
+      },
+      "preflight": {
+        "min": 0.166,
+        "median": 0.357,
+        "max": 0.975
+      },
+      "quest_peak": {
+        "min": 0.001,
+        "median": 0.003,
+        "max": 0.006
+      },
+      "capture": {
+        "min": 7.454,
+        "median": 17.632,
+        "max": 48.224
+      },
+      "encode_peak": {
+        "min": 3.017,
+        "median": 3.05,
+        "max": 4.241
+      },
+      "join_peak": {
+        "min": 0.565,
+        "median": 0.92,
+        "max": 1.908
+      }
+    },
+    "game_frame_windows": 29,
+    "game_frame_window_peak_ms": {
+      "min": 6,
+      "median": 22,
+      "max": 60
+    },
+    "warmup": [
+      {
+        "peak_ms": 34.251,
+        "data_open_ms": 32.634,
+        "grown_bytes": 1048576,
+        "handle_reused": false
+      },
+      {
+        "peak_ms": 34.306,
+        "data_open_ms": 32.869,
+        "grown_bytes": 1048576,
+        "handle_reused": false
+      },
+      {
+        "peak_ms": 32.167,
+        "data_open_ms": 0.0,
+        "grown_bytes": 0,
+        "handle_reused": true
+      }
+    ],
+    "steady_handle_reuses": 20,
+    "slowest_autosave_row": "2026-11-30 08:11:16 status=committed bytes=456432 snapshot_ms=26.225 check_ms=16.711 sign_ms=6.534 write_ms=36.301 encode_ms=31.317 peak_ms=48.224 temp_write_ms=0.000 readback_ms=0.058 replace_ms=0.000 automatic=true interval_ms=3005.332 concat_ms=5.272 finalize_ms=1.225 commit_frame_ms=4.027 dual=true submit_ms=31.590 wait_ms=67.917 marker_open_ms=0.227 marker_write_ms=0.056 marker_flush_ms=2.961 data_open_ms=0.000 read_submit_ms=0.254 reused=true grow_bytes=0 preflight_ms=0.975 quest_peak_ms=0.002 capture_ms=48.224 encode_peak_ms=3.024 join_peak_ms=0.854"
+  },
+  "prototype_game_res_sha256": "e949b515fbc57b8360613b3545ac8c4b53c466a4896f8a745e323c6a2c2ad917",
+  "controlled_regression": [
+    "manual WAL precedence",
+    "immutable captured role state",
+    "large table and join span frames",
+    "write lock during preparation, concatenation and in-flight candidate I/O",
+    "incomplete data and marker recovery",
+    "flush failure",
+    "real client data/marker truncation recovery",
+    "v1.378 dual writer byte-for-byte unchanged",
+    "removed item signature is rejected in capture after preflight"
+  ]
+}

@@ -1,5 +1,9 @@
 # 归梦 v2.26 魔改维护工程
 
+**v1.379 快存优化源码已同步。** [改动、实测结果与私有构建说明](docs/v1.379.md)
+
+## v1.361 历史资料
+
 当前维护版本为 **v1.361 烧心版**。来世续缘存档、快存和装备更换了签名密钥，请在独立存档目录新建角色。
 
 [工程状态](PROJECT_STATUS.md) · [GitHub 历史下载](https://github.com/wyex2002-ctrl/Guimeng/tree/downloads)
