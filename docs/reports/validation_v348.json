@@ -1,0 +1,26 @@
+{
+  "version": "v1.348",
+  "status": "PASS",
+  "all_passed": true,
+  "sha256": "7af88399b627ad5d92d5b03aa4689787a09dbfe2588e63539050200632796d85",
+  "tested_files": {
+    "game_v348.res": "7af88399b627ad5d92d5b03aa4689787a09dbfe2588e63539050200632796d85",
+    "runtime_v348.lua": "9272409e9e7da9594268a14a586ac9cdafaec98f68b7bdcce707d063a7d226a5",
+    "patch_v348.py": "0bab206fbf6cfe45c10ed81d5625a53b96259e32bfc67981b613cb5a08c11b34"
+  },
+  "scope": "runtime merc Magic Shield sync + independent shield animation",
+  "checks": [
+    "outer_diff_restricted_to_12_14_30_and_trees_valid",
+    "m12_76_window_title_and_m12_22232_version_1_348_verified",
+    "m12_37_zero_jmp_below_params_preserved",
+    "m14_253_m14_99_m14_256_wal_bytecode_hooks_verified",
+    "strict_lua51_syntax_zero_gbk_0x5c_zero_rawset_and_luajit20_200_local_audit_pass",
+    "v348_merc_magic_shield_sync_anim_hero_isolation_200x_pass",
+    "v347_chilong_demon_to_queen_45s_loop_200x_pass",
+    "v346_native_autosave_suppression_200x_pass",
+    "v345_zero_gly_mutation_wal_and_3s_autosave_200x_pass",
+    "v342_settings_save_btn_pass",
+    "v341_merc_skill_resp_and_v340_sanity_pass",
+    "v339_v338_v335_regressions_pass"
+  ]
+}

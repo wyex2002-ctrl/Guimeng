@@ -1,0 +1,17 @@
+{
+  "version": "v1.348",
+  "base_sha256": "851140719965aa1bfc4b2fb7a3ef510659c9fe24ad86ab91927b22ad752ca832",
+  "bytes": 2878585,
+  "sha256": "7af88399b627ad5d92d5b03aa4689787a09dbfe2588e63539050200632796d85",
+  "scope": "runtime merc Magic Shield sync + independent shield animation",
+  "runtime_v348_lua_gbk_bytes": 226817,
+  "runtime_gc_index_14_781": 218,
+  "version_string_updates": 11,
+  "window_title_updates_m12_76": 2,
+  "changes_v348": {
+    "merc_magic_shield_sync": "Adds S.__gm_merc_shield_boot_v348 IIFE in runtime_v348.lua wrapping S.Hero.增加状态 so casting 魔法盾 also applies an infinite-duration (持续时间=0) 魔法盾 with identical 伤害减免 and 抵抗真伤 to the currently summoned alive mercenary, replacing any previous merc shield on recast; skips when merc is absent or dead",
+    "merc_magic_shield_anim_and_isolation": "Binds an independent 魔法盾_持续 animation to merc.id via Gly独.创建动画(\"法师技能\") + 播放_绑定(\"魔法盾_持续\",0,0,0,true,1,nil,merc.id); wraps 魔法盾 状态消失 callback (registered in S.shelp) so non-zero entity IDs only clean up the merc shield animation without hiding Hero Ux雌.游戏动画.魔法盾; frame tick cleans up anim on merc death/dismiss/map change/buff loss",
+    "retains_v347_and_wal": "Retains all v1.347 boss respawn rules, v1.346 native autosave suppression, v1.345 zero-mutation WAL hooks, N-key [Save], and LuaJIT 2.0 <= 200 active locals",
+    "version_window_title_sync": "Updates all version strings including OS game window title bar (m12/76) and login UI (m12/22232) to 1.348"
+  }
+}

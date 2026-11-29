@@ -1,0 +1,17 @@
+{
+  "version": "v1.354",
+  "base_sha256": "50aaf9a97290b37e508baedb9335302ca7746de4ee04b7c7acfa05eb56d94582",
+  "bytes": 2887644,
+  "sha256": "74b7793b68a24bfb9d42c55e807f96c57fa6b66867cd4d8dd3b34592ef7f60d4",
+  "scope": "preserve Elemental Spirit passive stat buff (灵体状态: defense/mdef/HP/MP/attack) during 主灵融合 fusion",
+  "runtime_v354_lua_gbk_bytes": 248184,
+  "runtime_gc_index_14_781": 218,
+  "version_string_updates": 11,
+  "window_title_updates_m12_76": 2,
+  "changes_v354": {
+    "preserve_spirit_buff_during_fusion": "Wraps Ux雌.窗口相关[\"灵体窗口\"] and adds per-frame tick_fusion_buff_v354 so 主灵融合 despawning 灵体对象 via 灵体窗口(\"召回\") no longer strips 灵体状态 (最大防御/最小防御/最大魔防/最小魔防/最大生命/最大法力/破坏/自然/灵魂/准确) during fusion",
+    "clean_fusion_end_cleanup": "Cleans up fusion-restored 灵体状态 if 主灵融合 ends without re-summoning 灵体对象, while leaving manual non-fusion 召回 behavior unchanged",
+    "retains_v353_and_wal": "Retains all v1.353..v1.299 features, WAL bytecode hooks, and LuaJIT 2.0 <= 200 active locals",
+    "version_window_title_sync": "Updates all version strings including OS game window title bar (m12/76) and login UI (m12/22232) to 1.354"
+  }
+}

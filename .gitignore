@@ -10,3 +10,7 @@ __pycache__/
 /maintenance/build_v*.json
 /maintenance/validation_v*.json
 /work/
+
+# Private build configuration and generated Lua payloads.
+/maintenance/.local/
+/maintenance/runtime_v*_built.lua

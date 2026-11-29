@@ -1,0 +1,28 @@
+{
+  "version": "v1.350",
+  "status": "PASS",
+  "all_passed": true,
+  "sha256": "a411f67ba0aeeebd2eb35eba50decb79d8af33f740b70104843036af6dd09861",
+  "tested_files": {
+    "game_v350.res": "a411f67ba0aeeebd2eb35eba50decb79d8af33f740b70104843036af6dd09861",
+    "runtime_v350.lua": "cd9ec99f5fc4f4f93efd0547860acf213a1c719c57e7044c8983c8bb86d480a8",
+    "patch_v350.py": "4b827ba4fb26259974b8321232df96d773fe8c16c51c8fe1f91791629cfedd55"
+  },
+  "scope": "runtime merc Magic Shield hit animation (魔法盾_受伤 -> 魔法盾_持续)",
+  "checks": [
+    "outer_diff_restricted_to_12_14_30_and_trees_valid",
+    "m12_76_window_title_and_m12_22232_version_1_350_verified",
+    "m12_37_zero_jmp_below_params_preserved",
+    "m14_253_m14_99_m14_256_wal_bytecode_hooks_verified",
+    "strict_lua51_syntax_zero_gbk_0x5c_zero_rawset_and_luajit20_200_local_audit_pass",
+    "v350_merc_shield_hit_anim_200x_pass",
+    "v349_friendly_hp_bar_6_buff_squares_200x_zero_leak_pass",
+    "v348_merc_magic_shield_sync_anim_hero_isolation_200x_pass",
+    "v347_chilong_demon_to_queen_45s_loop_200x_pass",
+    "v346_native_autosave_suppression_200x_pass",
+    "v345_zero_gly_mutation_wal_and_3s_autosave_200x_pass",
+    "v342_settings_save_btn_pass",
+    "v341_merc_skill_resp_and_v340_sanity_pass",
+    "v339_v338_v335_regressions_pass"
+  ]
+}

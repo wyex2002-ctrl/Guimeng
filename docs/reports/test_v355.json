@@ -1,0 +1,26 @@
+{
+  "version": "v1.355",
+  "status": "PASS",
+  "game_res_bytes": 3026412,
+  "game_res_sha256": "e718786c77a28250ba28c2506ae055b04b0f86f6b2c8221204362749638e510b",
+  "runtime_max_active_locals": [
+    183,
+    "<main>"
+  ],
+  "groups_passed": [
+    "Group0_Bytecode_Obfuscation",
+    "Group1_ReadinessGuard",
+    "Group2_ControlledFaults",
+    "Group3_SaveIsolation_Compat_StaleJob",
+    "Group4_WriteInterruption_FaultRecovery",
+    "Group5_Economy_AntiSL_Combat",
+    "Group6_Regressions_v354_to_v335",
+    "Group7_Benchmark"
+  ],
+  "benchmark": {
+    "v354_200_ticks_ms": 131.31,
+    "v355_200_ticks_ms": 111.0,
+    "delta_per_frame_ms": -0.1015,
+    "v355_100_item_warehouse_audit_ms": 273.17
+  }
+}

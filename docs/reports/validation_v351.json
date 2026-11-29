@@ -1,0 +1,28 @@
+{
+  "version": "v1.351",
+  "status": "PASS",
+  "all_passed": true,
+  "sha256": "4ad1ad647869fc99b4cc1814bd64f74f8e5c6617a1781730032ab495f1353223",
+  "tested_files": {
+    "game_v351.res": "4ad1ad647869fc99b4cc1814bd64f74f8e5c6617a1781730032ab495f1353223",
+    "runtime_v351.lua": "c357e5f17ad5515eede55cbd6a2f9db6e3ae63c16f68d2c6603d1330b1f2b63f",
+    "patch_v351.py": "f438320dad8037c7b60edf4d077b66283e7edb789a032a47b69bc8bf53f60cca"
+  },
+  "scope": "fix HP-bar buff square visibility enum, top-layer alignment, and compact 5x5 size",
+  "checks": [
+    "outer_diff_restricted_to_12_14_30_and_trees_valid",
+    "m12_76_window_title_and_m12_22232_version_1_351_verified",
+    "m12_37_zero_jmp_below_params_preserved",
+    "m14_253_m14_99_m14_256_wal_bytecode_hooks_verified",
+    "strict_lua51_syntax_zero_gbk_0x5c_zero_rawset_and_luajit20_200_local_audit_pass",
+    "v351_hp_buff_bar_mode2_always_mode1_focus_top_pass_5x5_200x_pass",
+    "v350_merc_shield_hit_anim_200x_pass",
+    "v348_merc_magic_shield_sync_anim_hero_isolation_200x_pass",
+    "v347_chilong_demon_to_queen_45s_loop_200x_pass",
+    "v346_native_autosave_suppression_200x_pass",
+    "v345_zero_gly_mutation_wal_and_3s_autosave_200x_pass",
+    "v342_settings_save_btn_pass",
+    "v341_merc_skill_resp_and_v340_sanity_pass",
+    "v339_v338_v335_regressions_pass"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version": "v1.356",
+  "base_sha256": "e718786c77a28250ba28c2506ae055b04b0f86f6b2c8221204362749638e510b",
+  "bytes": 3025746,
+  "sha256": "3d1cfa4fbf2470a14d2b16b41c9e4493c76c335d4168f028edab5adf61936449",
+  "scope": "来世续缘 only; removes N-key Save button, restores 1x item & gold drops, halves all Hero+Merc skill MP costs (floor, min 1), keeps fmt=2 save compat with v1.355",
+  "save_format_version": 2,
+  "game_patch_version": "1.356",
+  "runtime_v356_lua_gbk_bytes": 373602,
+  "runtime_gc_index_14_781": 218,
+  "item_drop_protos_restored_to_1x": 247,
+  "gold_drop_sites_restored_to_1x": [
+    "m12/14:PC223",
+    "m22/96:PC121"
+  ],
+  "m14_221_half_mp_const": 48,
+  "static_fingerprint_coverage": {
+    "monsters_4bd5_covered": 264,
+    "skills_4bd5_covered": 268,
+    "items_nkgc_total": 18413,
+    "items_strings_covered": 2857,
+    "items_digest_buckets": 16
+  },
+  "version_string_updates": 11,
+  "window_title_updates_m12_76": 2
+}

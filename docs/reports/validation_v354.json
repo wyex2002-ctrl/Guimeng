@@ -1,0 +1,24 @@
+{
+  "version": "v1.354",
+  "game_res_bytes": 2887644,
+  "game_res_sha256": "74b7793b68a24bfb9d42c55e807f96c57fa6b66867cd4d8dd3b34592ef7f60d4",
+  "runtime_max_active_locals": [
+    183,
+    "<main>"
+  ],
+  "checks": [
+    "outer_diff_exact_12_14_30",
+    "dump_rebuild_and_trees",
+    "m12_37_zero_jmp_a_lt_params",
+    "wal_bytecode_hooks_intact",
+    "version_strings_and_window_title_1_354",
+    "lua51_syntax_gbk_0x5c_zero_rawset_luajit20_locals",
+    "v354_negative_repro_fusion_strips_spirit_buff",
+    "v354_preserve_spirit_defense_and_stats_during_fusion",
+    "v354_mid_fusion_tick_restore_and_end_cleanup",
+    "v354_non_fusion_manual_recall_unchanged",
+    "v354_200x_hoisted_fusion_loop",
+    "regressions_v353_v352_v348_v347_v346_v345_v342_v341_v340_v339_v338_v335"
+  ],
+  "status": "PASS"
+}

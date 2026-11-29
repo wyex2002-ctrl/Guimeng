@@ -1,0 +1,25 @@
+{
+  "version": "v1.353",
+  "game_res_bytes": 2885950,
+  "game_res_sha256": "50aaf9a97290b37e508baedb9335302ca7746de4ee04b7c7acfa05eb56d94582",
+  "runtime_max_active_locals": [
+    183,
+    "<main>"
+  ],
+  "checks": [
+    "outer_diff_exact_12_14_30",
+    "dump_rebuild_and_trees",
+    "m12_37_zero_jmp_a_lt_params",
+    "wal_bytecode_hooks_intact",
+    "version_strings_and_window_title_1_353",
+    "lua51_syntax_gbk_0x5c_zero_rawset_luajit20_locals",
+    "v353_negative_repro_unguarded_nocd",
+    "v353_layer1_slot_release_block_forbidden_skills",
+    "v353_layer2_drag_swap_and_tick_clear_auto_skill_lock",
+    "v353_layer3_hero_cast_uncharged_charge_skill_block",
+    "v353_normal_autoskill_and_legit_charge_preserved",
+    "v353_200x_hoisted_drag_swap_stress_loop",
+    "regressions_v352_v348_v347_v346_v345_v342_v341_v340_v339_v338_v335"
+  ],
+  "status": "PASS"
+}

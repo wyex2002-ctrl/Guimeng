@@ -1,6 +1,6 @@
 # 归梦维护约定
 
-当前已发布 v1.347。开始维护时先读 [README.md](README.md) 和 [PROJECT_STATUS.md](PROJECT_STATUS.md)。版本尾数按整数比较。
+当前工程及 GitHub 源码为 v1.359，GitHub 公开玩家下载为 v1.347。开始维护时先读 [README.md](README.md) 和 [PROJECT_STATUS.md](PROJECT_STATUS.md)。版本尾数按整数比较。
 
 ## 按任务查阅
 
@@ -29,7 +29,7 @@ When a detail is unclear, give the model room to state what it's assuming and co
 
 ## 工程与输入
 
-- 在仓库根目录运行 `python3 maintenance/patch_v294.py`、`python3 maintenance/test_v294.py`、`python3 maintenance/package_v294.py`。Python 3.12+，仅依赖标准库。
+- 在仓库根目录运行 `python3 maintenance/patch_v359.py`、`python3 maintenance/test_v359.py`、`python3 maintenance/package_v359.py`。Python 3.12+，仅依赖标准库。
 - 使用现有 checkout；云任务已隔离，除非用户要求，不创建 Git worktree。
 - 必须保留 `maintenance/manifest.json` 列出的输入，尤其 `base_v176.zip`、三组 v177 Lua/字节码和 v179 Lua/字节码，以及官方 `LuaJIT-2.0-b83bcba.tar.gz`。
 - v177、v179、v180、v181、v182、v183、v184、v185、v186、v187、v188、v189、v190、v191、v192、v193、v194、v195、v196、v197、v198、v199、v200、v201、v202、v203、v204、v205、v206、v207、v208、v209、v210、v211、v212、v213、v214、v215、v216、v217 构建是 v218 首次完整重建的依赖，历史测试按需运行；`patch_v139.py`、`ljtool.py`、`ljdis.py`、`bytecode_relocate.py`、`resource_tools.py`、`native_test_utils.py` 仍被导入，不能按旧版本号删除。
@@ -44,6 +44,7 @@ When a detail is unclear, give the model room to state what it's assuming and co
 - 随机整数使用原 Gly 函数相同的引擎 API；不为绕过错误开放内部对象。
 - 每次修改同步当前状态和完整维护记录。每次发版及部署到 `game.res` 的临时测试包均须同步更新界面版本号与游戏窗口标题栏版本号（`m12/76` 中的 `1.xxx` / `不烧心版 1.xxx`）。改源码后使用官方运行时重编译，审查编译字节码及资源哈希。
 - 发布前按下述最新精简流程验证：完成本次重建、相关回归与一次最终交付检查；不默认反复重编译运行时、重跑所有历史版本或多次干净重建。
+- 存档签名密钥由构建时的本地配置提供。仅同步无密钥的源码，包含运行时密钥的生成资源和完整维护包通过私下渠道交付。
 - 更新 `maintenance/manifest.json` 中的文件清单，确保维护包包括所有必要输入和当前文档。每次更新后在仓库根目录同步覆写 `使用说明_玩家版.txt`（不带版本号）。不要把构建缓存、游戏目录或存档提交 Git。
 
 v181按用户明确要求移除了物品、角色及脚本反篡改检测，不得把旧惩罚或强退分支迁回。数据库的变量白名单和公开API隔离继续保留；正常保存退出、背包容量、穿戴与任务条件不能作为反作弊脚本删除。

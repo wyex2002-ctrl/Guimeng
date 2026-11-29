@@ -1,0 +1,19 @@
+{
+  "version": "v1.356",
+  "status": "PASS",
+  "game_res_bytes": 3025746,
+  "game_res_sha256": "3d1cfa4fbf2470a14d2b16b41c9e4493c76c335d4168f028edab5adf61936449",
+  "runtime_max_active_locals": [
+    183,
+    "<main>"
+  ],
+  "checks": [
+    "outer_diff_12_14_22_30_dump_rebuild_trees",
+    "n_key_save_button_removed",
+    "item_drop_11x_restored_to_1x_all_247_protos",
+    "gold_drop_3x_restored_to_1x_m12_14_and_m22_96",
+    "all_hero_merc_skills_half_mp_floor_min1_no_double_halve",
+    "v355_to_v356_fmt2_save_compatibility",
+    "v355_ac_groups_1_to_5_and_v354_to_v335_regressions"
+  ]
+}

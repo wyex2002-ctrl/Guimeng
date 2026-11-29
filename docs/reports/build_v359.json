@@ -1,0 +1,13 @@
+{
+  "version": "v1.359",
+  "base_sha256": "91d69f4413cf4439d9d7473fad6c3d887243c48d338e1cbab6330ec3df0fd6eb",
+  "bytes": 3034480,
+  "sha256": "8484f104c77c598a8d51a70d8c1becf871208de1b75a95bfbfb63f7c34bc28c4",
+  "changed_modules": [
+    12,
+    14,
+    30
+  ],
+  "save_format_version": 2,
+  "windows_in_game_tested": false
+}

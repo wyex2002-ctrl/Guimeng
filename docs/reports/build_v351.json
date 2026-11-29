@@ -1,0 +1,18 @@
+{
+  "version": "v1.351",
+  "base_sha256": "a411f67ba0aeeebd2eb35eba50decb79d8af33f740b70104843036af6dd09861",
+  "bytes": 2882795,
+  "sha256": "4ad1ad647869fc99b4cc1814bd64f74f8e5c6617a1781730032ab495f1353223",
+  "scope": "fix HP-bar buff square visibility enum (mode 2=always, 1=focus), top-layer pass alignment, and compact 5x5 size",
+  "runtime_v351_lua_gbk_bytes": 236375,
+  "runtime_gc_index_14_781": 218,
+  "version_string_updates": 11,
+  "window_title_updates_m12_76": 2,
+  "changes_v351": {
+    "fix_hp_bar_mode_enum": "Fixes swapped 血条显示方式 check (0=hidden, 1=focus-only, 2=always-show) so Hero, Mercenary, and friendly summons always display buff squares when mode==2 without requiring mouse hover",
+    "align_top_layer_pass": "Checks top_flag == Ae冻集[\"名称血条置顶\"] on 类_事件.显示血条 so Mercenary and summon squares draw once on the exact same overlay pass as the HP bar",
+    "compact_5x5_squares": "Reduces buff square size from 7x7 (5x5 fill, 2px gap) to compact 5x5 (3x3 theme fill + 1px dark border, 1px gap) matching poison indicator blocks",
+    "retains_v350_and_wal": "Retains v1.350 merc Magic Shield hit anim, v1.348 merc Magic Shield sync, v1.347 boss respawn rules, v1.346..v1.345 WAL, and LuaJIT 2.0 <= 200 active locals",
+    "version_window_title_sync": "Updates all version strings including OS game window title bar (m12/76) and login UI (m12/22232) to 1.351"
+  }
+}

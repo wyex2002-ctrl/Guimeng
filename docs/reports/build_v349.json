@@ -1,0 +1,17 @@
+{
+  "version": "v1.349",
+  "base_sha256": "7af88399b627ad5d92d5b03aa4689787a09dbfe2588e63539050200632796d85",
+  "bytes": 2881940,
+  "sha256": "9c3838092d8c7222b3392bb8457e946ac9a912cc42dba7c80d3d683b9e34b7ec",
+  "scope": "runtime friendly HP-bar overhead combat buff squares (6 whitelisted buffs)",
+  "runtime_v349_lua_gbk_bytes": 233888,
+  "runtime_gc_index_14_781": 218,
+  "version_string_updates": 11,
+  "window_title_updates_m12_76": 2,
+  "changes_v349": {
+    "friendly_hp_bar_buff_squares": "Adds S.__gm_hp_buff_bar_boot_v349 IIFE in runtime_v349.lua wrapping S.Hero.显示血条 and 类_事件.显示血条 to draw left-aligned 7x7 dark-bordered (5x5 themed fill, 2px gap) colored squares 2px above the HP bar for Hero, Mercenary, and friendly summons (including 分身术)",
+    "six_buff_whitelist": "Strictly whitelists 6 core combat buffs: 魔法盾 (#48C4FF), 神圣战甲术 (#FFD440), 幽灵盾 (#B276FF), 铁布衫 (#FF9238), 破血狂杀 (#F4434A), 凝血离魂 (#FF5CC6); excludes system buffs (双倍经验/玛法名俊/etc.), elixirs (神水), and sword-charge buffs",
+    "retains_v348_and_wal": "Retains v1.348 merc Magic Shield sync/animation, v1.347 boss respawn rules, v1.346 native autosave suppression, v1.345 zero-mutation WAL hooks, N-key [Save], and LuaJIT 2.0 <= 200 active locals",
+    "version_window_title_sync": "Updates all version strings including OS game window title bar (m12/76) and login UI (m12/22232) to 1.349"
+  }
+}

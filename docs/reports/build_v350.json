@@ -1,0 +1,16 @@
+{
+  "version": "v1.350",
+  "base_sha256": "9c3838092d8c7222b3392bb8457e946ac9a912cc42dba7c80d3d683b9e34b7ec",
+  "bytes": 2882697,
+  "sha256": "a411f67ba0aeeebd2eb35eba50decb79d8af33f740b70104843036af6dd09861",
+  "scope": "runtime merc Magic Shield hit animation (魔法盾_受伤 -> 魔法盾_持续)",
+  "runtime_v350_lua_gbk_bytes": 236202,
+  "runtime_gc_index_14_781": 218,
+  "version_string_updates": 11,
+  "window_title_updates_m12_76": 2,
+  "changes_v350": {
+    "merc_magic_shield_hit_anim": "Wraps 类_事件.发生伤害 in runtime_v350.lua so when the summoned mercenary holds 魔法盾 and takes actual HP damage while surviving (0 < hp_after < hp_before), plays 魔法盾_受伤 bound to merc.id via 播放_绑定(\"魔法盾_受伤\",0,0,1,true,1,cb,merc.id) and returns to 魔法盾_持续 on cur_frame==max_frame via a single S.shelp-registered callback",
+    "retains_v349_and_wal": "Retains v1.349 friendly HP-bar 6-buff squares, v1.348 merc Magic Shield sync/animation, v1.347 boss respawn rules, v1.346 native autosave suppression, v1.345 zero-mutation WAL hooks, N-key [Save], and LuaJIT 2.0 <= 200 active locals",
+    "version_window_title_sync": "Updates all version strings including OS game window title bar (m12/76) and login UI (m12/22232) to 1.350"
+  }
+}

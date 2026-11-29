@@ -1,0 +1,38 @@
+{
+  "version": "v1.355",
+  "base_sha256": "74b7793b68a24bfb9d42c55e807f96c57fa6b66867cd4d8dd3b34592ef7f60d4",
+  "bytes": 3026412,
+  "sha256": "e718786c77a28250ba28c2506ae055b04b0f86f6b2c8221204362749638e510b",
+  "scope": "来世续缘 only (前尘忆梦 untouched); pure game.res anti-tamper edition",
+  "save_format_version": 2,
+  "game_patch_version": "1.355",
+  "runtime_v355_lua_gbk_bytes": 376602,
+  "runtime_gc_index_14_781": 218,
+  "m14_253_ac_consts": [
+    113,
+    114
+  ],
+  "m14_99_ac_consts": [
+    6,
+    7
+  ],
+  "m14_256_ac_const": 178,
+  "static_fingerprint_coverage": {
+    "monsters_4bd5_covered": 264,
+    "skills_4bd5_covered": 268,
+    "items_nkgc_total": 18413,
+    "items_strings_covered": 2857,
+    "items_digest_buckets": 16
+  },
+  "version_string_updates": 11,
+  "window_title_updates_m12_76": 2,
+  "changes_v355": {
+    "external_readiness_guards": "m14/253 (save), m14/256 (load), and m14/99 (exit) enforce S.__gm_ac_ready_v355 and S.__gm_ac_locked_v355 at bytecode level before any read/write, even if runtime fails to load",
+    "new_save_format_v2_and_wal2": "Separates save_format_version (2) from game_patch_version (1.355); .dat.ac2 independent manifest + GMWAL2 signed header; rejects old/external/tampered saves cleanly without modifying original files; keeps mismatched WAL for inspection",
+    "atomic_recovery_and_stale_job_invalidation": "Removes MoveFileExA failure fallback to direct .wal overwrite; passes write_ok to post-vanilla-save callback so old WAL is deleted only after verified .dat commit; binds WAL jobs to (role_id, slot, base_commit, token) and checks ac_locked before replace",
+    "manual_save_real_status": "Manual Save button shows success toast only when write is actually committed, never when queued/rejected/failed",
+    "eight_anti_tamper_defenses": "Build-time static fingerprints (264 monsters + 268 skills + item/shop digests), 3-step item op verification + owned-slot UID dedup, affine shadow values, independent-event HP/MP freeze detection, multi-clock + independent rule-conflict speedhack detection, live monster shadow HP guard, slot-invariant deterministic anti-SL PRNG, single-process slot lock",
+    "silent_native_exit_and_diag_log": "Locks session writes, cancels queued tasks, writes 1 rate-limited discrete reason-code line to log/gm_ac.log, and calls boot-cached native os.exit(0) silently",
+    "obfuscated_embedding": "Anti-tamper Lua module encrypted via rolling-XOR + hex payload inside runtime_v355.lua with zero plaintext anti-cheat logic in game_v355.res"
+  }
+}

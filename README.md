@@ -1,11 +1,22 @@
 # 归梦 v2.26 魔改维护工程
 
-**v1.347 基于 v1.346 调整两处 `刷新间隔=0` 的一次性事件 Boss 为 45 秒连续刷新：（1）`火影地牢密室` 冥影魔王（`m12/18558 #1497`，ID `1377`）将 `刷新间隔` 由 `0` 改为 `45`，死后 45 秒原地重刷；（2）`赤龙城` 批量更新 `m12` 内全部 `247` 份 `随着剧烈的震动` 定时器原型的 `KSHORT`（`300/450/150 -> 45`），打死赤龙女王（ID `1477`）后全难度统一 45 秒刷出赤龙魔王（ID `1478`），并在 `runtime_v347.lua` 新增 `S.__gm_boss_cycle_boot_v347` IIFE 挂钩 `类_事件.死亡`，打死赤龙魔王后在「来世续缘」同图 45 秒再次刷出赤龙女王，形成每 45 秒一次的女王↔魔王往复循环；同步更新窗口标题栏与登录界面版本号为 `1.347`。**
+当前版本为 **v1.359 烧心版**。本次修复来世续缘存档在生成校验头失败后仍可能覆盖已有存档的问题。
 
-```bash
-python3 maintenance/patch_v347.py
-python3 maintenance/test_v347.py
-python3 maintenance/package_v347.py
+- [GitHub 历史下载](https://github.com/wyex2002-ctrl/Guimeng/tree/downloads)
+- [工程状态](PROJECT_STATUS.md)
+
+### 构建 v1.359
+
+首次构建时，用之前私下保存的完整维护包初始化本地签名配置。脚本自动读取原配置到 Git 忽略的 `maintenance/.local/ac_secret.txt`。该文件及原始维护包需私下保存。
+
+```powershell
+python maintenance/ac_build_secret.py "D:/path/Guimeng_v1.359_maintenance.zip"
 ```
 
-[工程状态](PROJECT_STATUS.md)
+把原维护包中的 `maintenance/game_v358.res` 放到工程的同一路径。以后只要本地签名配置还在，就从下面的命令开始。构建后的资源内包含本地验签所需的数据，请私下传递生成的补丁与完整维护包。
+
+```bash
+python3 maintenance/patch_v359.py
+python3 maintenance/test_v359.py
+python3 maintenance/package_v359.py
+```

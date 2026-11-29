@@ -1,0 +1,17 @@
+{
+  "version": "v1.352",
+  "base_sha256": "4ad1ad647869fc99b4cc1814bd64f74f8e5c6617a1781730032ab495f1353223",
+  "bytes": 2883509,
+  "sha256": "aaa1e96b2fc104c38b20ed74144a89e7292c5ea6dee1d3d4931fc672cbc67044",
+  "scope": "render merc/summon buff squares in Hero.显示血条 pass + per-frame HP-drop & instance-level merc shield hit animation",
+  "runtime_v352_lua_gbk_bytes": 237845,
+  "runtime_gc_index_14_781": 218,
+  "version_string_updates": 11,
+  "window_title_updates_m12_76": 2,
+  "changes_v352": {
+    "hero_pass_draws_merc_and_summon_squares": "Renders Mercenary and friendly summon (including 主人id, 宠物配置.主人 table/ID chain, and 分身术) 5x5 HP-bar buff squares directly inside the proven S.Hero.显示血条 pass by iterating S[\"屏幕事件组\"]",
+    "merc_shield_hit_anim_instance_and_hp_drop": "Wraps live merc[\"发生伤害\"] directly on the mercenary instance AND adds a per-frame HP-drop detector (0 < cur_hp < last_merc_hp, 120ms debounce) + 650ms/已经消失 recovery failsafe back to 魔法盾_持续",
+    "retains_v351_and_wal": "Retains all v1.351..v1.299 features, WAL bytecode hooks, and LuaJIT 2.0 <= 200 active locals",
+    "version_window_title_sync": "Updates all version strings including OS game window title bar (m12/76) and login UI (m12/22232) to 1.352"
+  }
+}

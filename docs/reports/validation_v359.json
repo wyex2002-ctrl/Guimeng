@@ -1,0 +1,13 @@
+{
+  "version": "v1.359",
+  "all_passed": true,
+  "sha256": "8484f104c77c598a8d51a70d8c1becf871208de1b75a95bfbfb63f7c34bc28c4",
+  "checks": [
+    "native_write_gate_and_cleanup",
+    "header_failure_and_retry_compatibility",
+    "v358_dat_read_and_old_save_rejection",
+    "v355_v357_import_and_3s_wal_recovery",
+    "branch_isolation_and_window_version"
+  ],
+  "windows_in_game_tested": false
+}
