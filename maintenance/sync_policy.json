@@ -1,8 +1,8 @@
 {
   "sync_mode": "local_first_on_demand",
-  "last_source_sync_version": "v1.360",
+  "last_source_sync_version": "v1.361",
   "pending_source_versions": [],
-  "next_source_sync_version": "v1.361",
+  "next_source_sync_version": "v1.362",
   "downloads_update": "on_demand",
   "main_push_authorized_now": false,
   "source_update": "on_demand",

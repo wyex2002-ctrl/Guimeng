@@ -1,0 +1,16 @@
+{
+  "version": "v1.361",
+  "all_passed": true,
+  "sha256": "5f841ba6dd0e74a4b15a939e72a37187fbe89ec2065cbe1f0b828f31cd9f499d",
+  "checks": [
+    "player_zip_crc_and_resource_hash",
+    "private_configuration_matches_packaged_runtime",
+    "official_luajit_2_0_runtime_compile",
+    "save_load_exit_bytecode_unchanged_and_window_version",
+    "new_character_dat_save_and_cold_reload",
+    "three_second_wal_recovery_in_fresh_session",
+    "v359_dat_sidecar_wal_and_equipment_signatures_rejected"
+  ],
+  "save_test_environment": "controlled game API and virtual filesystem",
+  "windows_in_game_tested": false
+}

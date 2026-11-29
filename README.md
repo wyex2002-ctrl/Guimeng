@@ -1,17 +1,18 @@
 # 归梦 v2.26 魔改维护工程
 
-当前维护版本为 **v1.360 烧心版**。来世续缘存档、快存和装备使用新的校验密钥，请新建角色。
+当前维护版本为 **v1.361 烧心版**。来世续缘存档、快存和装备更换了签名密钥，请在独立存档目录新建角色。
 
 [工程状态](PROJECT_STATUS.md) · [GitHub 历史下载](https://github.com/wyex2002-ctrl/Guimeng/tree/downloads)
 
 ### 本地构建
 
-解压私有维护包。本版构建使用包中的 `maintenance/game_v359.res` 和 `maintenance/.local/ac_secret_v360.txt`。请妥善备份该本地配置，之后构建继续使用同一份配置。也支持通过构建环境变量 `GUIMENG_AC_SECRET_V360` 提供配置。
+解压私有维护包。v1.361 沿用 v1.360 的构建逻辑，使用包中的 `maintenance/game_v359.res` 和 `maintenance/.local/ac_secret_v361.txt`。请妥善备份该本地配置，之后构建继续使用同一份配置。也支持通过私有构建环境变量 `GUIMENG_AC_SECRET_V361` 提供配置。
 
 ```bash
-python3 maintenance/patch_v360.py
-python3 maintenance/test_v360.py
-python3 maintenance/package_v360.py
+python3 maintenance/patch_v361.py
+python3 maintenance/package_v361.py
 ```
 
-私有维护包及游戏资源内包含验签所需的数据，通过私下渠道传递。
+打包脚本直接读取新生成的玩家 ZIP 做存档、读档与快存恢复验证。Windows 上给打包命令加 `--runtime` 并传入官方 LuaJIT 2.0 可执行文件路径。需要单独复验时，运行 `python3 maintenance/test_v361.py <玩家ZIP>`。
+
+私有维护包及游戏资源内包含验签所需的数据，通过私下渠道传递。密钥明文保存在私有构建配置中。

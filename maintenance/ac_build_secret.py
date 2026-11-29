@@ -9,6 +9,8 @@ PRIVATE_KEY_PATH = Path(__file__).resolve().parent / '.local' / 'ac_secret.txt'
 SECRET_ENV = 'GUIMENG_AC_SECRET'
 ROTATED_KEY_PATH = PRIVATE_KEY_PATH.with_name('ac_secret_v360.txt')
 ROTATED_SECRET_ENV = 'GUIMENG_AC_SECRET_V360'
+KEY_PATH_V361 = PRIVATE_KEY_PATH.with_name('ac_secret_v361.txt')
+SECRET_ENV_V361 = 'GUIMENG_AC_SECRET_V361'
 LUA_SECRET_PLACEHOLDER = '__GM_PRIVATE_AC_SECRET__'
 LEGACY_SOURCE = 'maintenance/ac_module_v358.lua'
 
@@ -34,19 +36,23 @@ def load_build_secret() -> bytes:
 
 
 def load_rotated_build_secret() -> bytes:
-    value = os.environ.get(ROTATED_SECRET_ENV)
+    return load_hex_build_secret(ROTATED_KEY_PATH, ROTATED_SECRET_ENV, 'v1.360')
+
+
+def load_hex_build_secret(path: Path, env_name: str, version: str) -> bytes:
+    value = os.environ.get(env_name)
     if value is None:
         try:
-            secret = ROTATED_KEY_PATH.read_bytes().rstrip(b'\r\n')
+            secret = path.read_bytes().rstrip(b'\r\n')
         except FileNotFoundError:
             raise SystemExit(
-                'Missing v1.360 private build key. Restore your private build configuration '
-                'or supply GUIMENG_AC_SECRET_V360.'
+                f'Missing {version} private build key. Restore your private build configuration '
+                f'or supply {env_name}.'
             ) from None
     else:
         secret = value.encode('utf-8')
     if not re.fullmatch(rb'[a-f0-9]{64}', secret):
-        raise ValueError('Invalid v1.360 private build key format.')
+        raise ValueError(f'Invalid {version} private build key format.')
     return secret
 
 
