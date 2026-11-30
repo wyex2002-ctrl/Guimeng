@@ -1,0 +1,36 @@
+{
+  "version": "v1.382",
+  "base_version": "v1.381",
+  "base_sha256": "edb7f14f769c30b02c7ff0a1e24968e9af00cb8ee040e2971f63d7e2a12d31b2",
+  "resource_sha256": "d6ca4a80e1bff81ed85b38c5f4ccd86dabd59e2057e322c59d56726695a2ea1a",
+  "engine_frame_target_before": 65,
+  "engine_frame_target_after": 60,
+  "scope": "shared engine startup, before selection of either story",
+  "outer_changed_modules": [
+    12,
+    14
+  ],
+  "db_changed_protos": [
+    0,
+    76,
+    22232
+  ],
+  "unchanged_runtime_verified_excluding_version_and_resource_signature": true,
+  "windows_smoke": {
+    "story": "来世续缘",
+    "successful_autosaves": 12,
+    "median_autosave_interval_ms": 2988.683,
+    "last_six_measured_update_rates": [
+      56.5,
+      57.0,
+      54.5,
+      58.0,
+      57.0,
+      54.0
+    ]
+  },
+  "deployment": {
+    "verified_resource_matches_isolated_client": true,
+    "previous_resource_backup": "Lib/game.res.v1.379.bak"
+  }
+}
