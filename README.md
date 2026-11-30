@@ -1,22 +1,28 @@
 # 归梦 v2.26 魔改维护工程
 
-**v1.389 已同步。** 修复「来世续缘」正常学书和技能刷新引起的防护误退。[版本说明及下载](docs/v1.389.md)
+## 最新发布 · v1.389
 
-**v1.388 已同步。** 修复「来世续缘」技能、转职和堆叠的防护误判。[版本说明和下载入口](docs/v1.388.md)
+修复「来世续缘」正常学书和技能刷新引起的防护误退。[源码、验证记录和下载](docs/v1.389.md) · [工程状态](PROJECT_STATUS.md)
+
+构建与验证入口见[工程清单](maintenance/manifest.json)。构建用的资源和运行时配置说明见当版完整维护工程。
+
+## 历史版本
+
+**v1.388。** 修复「来世续缘」技能、转职和堆叠的防护误判。[版本说明和下载入口](docs/v1.388.md)
 
 **v1.382 已同步。** 客户端目标帧率为 60 FPS。[版本说明和下载入口](docs/v1.382.md)
 
 **v1.379 快存优化源码已同步。** [改动、实测结果与私有构建说明](docs/v1.379.md)
 
-## v1.361 历史资料
+### v1.361 历史资料
 
-当前维护版本为 **v1.361 烧心版**。来世续缘存档、快存和装备更换了签名密钥，请在独立存档目录新建角色。
+**v1.361 烧心版**在当时更换了「来世续缘」存档、快存和装备的签名密钥。复现该版时，请使用独立的存档目录。
 
-[工程状态](PROJECT_STATUS.md) · [GitHub 历史下载](https://github.com/wyex2002-ctrl/Guimeng/tree/downloads)
+[GitHub 下载归档](https://github.com/wyex2002-ctrl/Guimeng/tree/downloads)
 
-### 本地构建
+#### v1.361 历史构建
 
-解压私有维护包。v1.361 沿用 v1.360 的构建逻辑，使用包中的 `maintenance/game_v359.res` 和 `maintenance/.local/ac_secret_v361.txt`。请妥善备份该本地配置，之后构建继续使用同一份配置。也支持通过私有构建环境变量 `GUIMENG_AC_SECRET_V361` 提供配置。
+在 v1.361 归档工程中运行以下命令。v1.361 沿用 v1.360 的构建逻辑，使用包中的 `maintenance/game_v359.res` 和 `maintenance/.local/ac_secret_v361.txt`。请妥善备份该本地配置，之后构建继续使用同一份配置。也支持通过私有构建环境变量 `GUIMENG_AC_SECRET_V361` 提供配置。
 
 ```bash
 python3 maintenance/patch_v361.py
