@@ -1,5 +1,15 @@
 # 归梦维护下载
 
+## v1.382
+
+客户端目标帧率为 60 FPS。[源码、变更与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.382.md)
+
+- [玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.382.zip)
+- [完整工程包](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.382_maintenance.zip)
+- [SHA-256 校验值](checksums_v382.json)
+
+两个 ZIP 使用 AES-256 加密。解压密码由维护者单独提供，使用支持 WinZip AES 的解压工具。
+
 **v1.379 快存优化源码已同步。** 玩家补丁和维护包通过私下渠道提供。
 
 - [v1.379 改动、实测结果与私有构建说明](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.379.md)
