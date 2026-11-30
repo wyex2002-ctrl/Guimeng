@@ -1,5 +1,15 @@
 # 归梦维护下载
 
+## v1.389
+
+修复「来世续缘」正常学书和技能刷新引起的防护误退。[源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.389.md)
+
+- [玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.389.zip)
+- [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.389_maintenance.zip)
+- [SHA-256 校验值](https://github.com/wyex2002-ctrl/Guimeng/blob/downloads/checksums_v389.json)
+
+两个包均为免密码的普通 ZIP。
+
 ## v1.388
 
 「来世续缘」技能、转职与合堆修复。[源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.388.md)

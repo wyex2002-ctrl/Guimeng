@@ -9,8 +9,8 @@
   "fetch_before_modification": "only when user instructs",
   "last_public_download_version": "v1.347",
   "last_autosave_source_sync_version": "v1.379",
-  "latest_published_patch_source_version": "v1.388",
+  "latest_published_patch_source_version": "v1.389",
   "latest_encrypted_download_version": "v1.382",
-  "latest_download_version": "v1.388",
-  "latest_unencrypted_download_version": "v1.388"
+  "latest_download_version": "v1.389",
+  "latest_unencrypted_download_version": "v1.389"
 }
