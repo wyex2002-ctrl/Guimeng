@@ -1,6 +1,6 @@
 # 归梦维护约定
 
-当前本地工程及 GitHub 源码为 v1.360，GitHub 公开玩家下载为 v1.347。开始维护时先读 [README.md](README.md) 和 [PROJECT_STATUS.md](PROJECT_STATUS.md)。版本尾数按整数比较。
+当前本地版本为 v1.388。开始维护时先读 [README.md](README.md) 和 [PROJECT_STATUS.md](PROJECT_STATUS.md)。版本尾数按整数比较。
 
 ## 按任务查阅
 
@@ -29,7 +29,7 @@ When a detail is unclear, give the model room to state what it's assuming and co
 
 ## 工程与输入
 
-- 在仓库根目录运行 `python3 maintenance/patch_v360.py`、`python3 maintenance/test_v360.py`、`python3 maintenance/package_v360.py`。Python 3.12+，仅依赖标准库。
+- 在仓库根目录运行 `python3 maintenance/patch_v294.py`、`python3 maintenance/test_v294.py`、`python3 maintenance/package_v294.py`。Python 3.12+，仅依赖标准库。
 - 使用现有 checkout；云任务已隔离，除非用户要求，不创建 Git worktree。
 - 必须保留 `maintenance/manifest.json` 列出的输入，尤其 `base_v176.zip`、三组 v177 Lua/字节码和 v179 Lua/字节码，以及官方 `LuaJIT-2.0-b83bcba.tar.gz`。
 - v177、v179、v180、v181、v182、v183、v184、v185、v186、v187、v188、v189、v190、v191、v192、v193、v194、v195、v196、v197、v198、v199、v200、v201、v202、v203、v204、v205、v206、v207、v208、v209、v210、v211、v212、v213、v214、v215、v216、v217 构建是 v218 首次完整重建的依赖，历史测试按需运行；`patch_v139.py`、`ljtool.py`、`ljdis.py`、`bytecode_relocate.py`、`resource_tools.py`、`native_test_utils.py` 仍被导入，不能按旧版本号删除。
@@ -44,7 +44,6 @@ When a detail is unclear, give the model room to state what it's assuming and co
 - 随机整数使用原 Gly 函数相同的引擎 API；不为绕过错误开放内部对象。
 - 每次修改同步当前状态和完整维护记录。每次发版及部署到 `game.res` 的临时测试包均须同步更新界面版本号与游戏窗口标题栏版本号（`m12/76` 中的 `1.xxx` / `不烧心版 1.xxx`）。改源码后使用官方运行时重编译，审查编译字节码及资源哈希。
 - 发布前按下述最新精简流程验证：完成本次重建、相关回归与一次最终交付检查；不默认反复重编译运行时、重跑所有历史版本或多次干净重建。
-- 存档签名密钥由构建时的本地配置提供。仅同步无密钥的源码，包含运行时密钥的生成资源和完整维护包通过私下渠道交付。
 - 更新 `maintenance/manifest.json` 中的文件清单，确保维护包包括所有必要输入和当前文档。每次更新后在仓库根目录同步覆写 `使用说明_玩家版.txt`（不带版本号）。不要把构建缓存、游戏目录或存档提交 Git。
 
 v181按用户明确要求移除了物品、角色及脚本反篡改检测，不得把旧惩罚或强退分支迁回。数据库的变量白名单和公开API隔离继续保留；正常保存退出、背包容量、穿戴与任务条件不能作为反作弊脚本删除。
@@ -73,11 +72,13 @@ v181按用户明确要求移除了物品、角色及脚本反篡改检测，不�
 ## 玩家说明与发布
 
 - [玩家说明基础版](docs/玩家版说明_基础版.txt)是唯一文案基准。新增内容放入对应主题并重排连续编号，保留安装、提交游戏 log 的说明及用户要求保留的数值。隐藏随机参数、具体概率和掉率仅记录在维护文档、源码和测试中。
+- **玩家补丁随包说明（2026-12-01）**：说明文件只放项目根目录按本次发布约定更新后的 `使用说明_玩家版.txt`，打包时直接使用该文件。玩家补丁不附版本更新日志或逐版变更清单。
 - 发版时把基础版编号正文同步到本版 `maintenance/player_changes_v*.json`。已发版本的 JSON 和维护包作为历史快照保存。
 - **默认本地交付、按需再推 GitHub（2026-11-27，用户最新指示）**：日常版本验证通过后，直接在本地保留提交并按下方要求覆盖 `d:\guimeng2.26\Lib\game.res` 即可，不再每次自动打包上传或推送 GitHub。只有当用户明确指示推送/发布时，才执行双包打包并在确认无误后推送 `main` 与 `downloads`（不创建 GitHub Release），在回复中一并提供玩家补丁和完整维护包链接。同步进度见 [sync_policy.json](maintenance/sync_policy.json)。
+- **GitHub 下载包格式（2026-12-01）**：玩家补丁和完整维护工程一律使用免密码的普通 ZIP。发布前直接解压校验两包，并核对玩家补丁内的 `Lib/game.res` 与本轮已验证资源的 SHA-256。
 - 使用游戏自身的 `log/` 做诊断。日志直接写到该目录，避免产生 `log/log`。诊断使用游戏日志，用户已停用 Windows 事件查看器、系统事件日志和系统转储的收集流程。
 - 配色和字体以 v1.193 为原基准，沿用后来获授权的调整。修改文字颜色、描边或字体前须有用户明确要求。
 
 补丁命名采用 `归梦v2.26_魔改补丁_v1.xxx.zip`。下载文件集中在 `downloads` 分支；main 保存维护工程。按用户最新要求（2026-11-26）：每版通过验证后，如当前 `d:\guimeng2.26\Lib\game.res` 为旧版本且无同版备份则先备份，再直接用新版 `game_v*.res` 覆盖 `d:\guimeng2.26\Lib\game.res`（仍严禁修改玩家存档或把游戏目录/存档提交 Git）；`native_work`、`compile_work` 仅用于工程验证。
 
-协作同步（用户最新指示，2026-11-27）：开始修改前不查询或拉取 GitHub，用户另行指示才拉取或推送。默认只在本地工作区修改、测试、覆盖 `game.res` 并做本地提交；只有用户明确指示后再推送 `main`/`downloads`。保护未提交工作，禁止强推覆盖；若远端有冲突，先保留本轮成果再按用户指示处理。
+协作同步（2026-12-01）：每次修改 `AGENTS.md` 后，将该文件同步到 GitHub 的 `main` 分支。如果当次没有发布请求，只提交并推送该文件。其他日常改动默认在本地完成，源码与下载包仍按用户明确要求发布。保护未提交工作，禁止强推覆盖。远端有冲突时保留本轮成果，再按用户指示处理。
