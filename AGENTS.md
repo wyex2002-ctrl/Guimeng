@@ -76,7 +76,7 @@ v181按用户明确要求移除了物品、角色及脚本反篡改检测，不�
 - 发版时把基础版编号正文同步到本版 `maintenance/player_changes_v*.json`。已发版本的 JSON 和维护包作为历史快照保存。
 - **默认本地交付、按需再推 GitHub（2026-11-27，用户最新指示）**：日常版本验证通过后，直接在本地保留提交并按下方要求覆盖 `d:\guimeng2.26\Lib\game.res` 即可，不再每次自动打包上传或推送 GitHub。只有当用户明确指示推送/发布时，才执行双包打包并在确认无误后推送 `main` 与 `downloads`（不创建 GitHub Release），在回复中一并提供玩家补丁和完整维护包链接。同步进度见 [sync_policy.json](maintenance/sync_policy.json)。
 - **GitHub 下载包格式（2026-12-01）**：玩家补丁和完整维护工程一律使用免密码的普通 ZIP。发布前直接解压校验两包，并核对玩家补丁内的 `Lib/game.res` 与本轮已验证资源的 SHA-256。
-- **GitHub 版本信息同步（2026-12-01）**。每次发布时在同一批推送更新 `main` 的 `README.md`、`PROJECT_STATUS.md`、`maintenance/manifest.json`、`maintenance/sync_policy.json`，以及 `downloads` 的 `README.md` 和 `source_sync_policy.json`。用当版验证记录和下载校验清单核对最新版本、资源 SHA-256、构建和验证入口，以及两个 ZIP 的下载链接。推送后回读两分支确认一致。
+- **GitHub 版本信息同步（2026-12-01）**。每次发布时在同一批推送更新 `main` 的 `README.md`、`PROJECT_STATUS.md`、`maintenance/manifest.json`、`maintenance/sync_policy.json`，以及 `downloads` 的 `README.md` 和 `source_sync_policy.json`。用当版验证记录和下载校验清单核对最新版本、资源 SHA-256、构建和验证入口，以及两个 ZIP 的下载链接。解压验证时也核对完整维护包内的 README、工程状态、工程清单和同步配置。推送后回读两分支确认一致。
 - 本地开发记录使用本地实际版本，GitHub 最新入口使用已发布版本。同步配置中的当前版本字段随实际发布更新，待发布列表为空时将下一待同步版本设为 `null`。旧版本的构建命令和下载说明放在标明对应版本的历史章节，专项与加密包的历史字段按其范围记录。
 - 使用游戏自身的 `log/` 做诊断。日志直接写到该目录，避免产生 `log/log`。诊断使用游戏日志，用户已停用 Windows 事件查看器、系统事件日志和系统转储的收集流程。
 - 配色和字体以 v1.193 为原基准，沿用后来获授权的调整。修改文字颜色、描边或字体前须有用户明确要求。
