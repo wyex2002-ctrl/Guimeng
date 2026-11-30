@@ -1,0 +1,18 @@
+{
+  "version": "v1.391",
+  "resource_sha256": "a845bf989d309b478a982597c54fef4f9e338112a0adf1d2d4275d79116a4e25",
+  "encryption": "none",
+  "full_kit_rebuild_verified": true,
+  "packages": [
+    {
+      "name": "归梦v2.26_魔改补丁_v1.391.zip",
+      "bytes": 3258063,
+      "sha256": "6b515ded4e399c96f761bf9ed8819200618facbfa66439d31c3296a8cc74e945"
+    },
+    {
+      "name": "Guimeng_v1.391_maintenance.zip",
+      "bytes": 68101509,
+      "sha256": "9b09a88bfd3ff548838d6c83ecb56c21294454785541849ae9cd781065300b6a"
+    }
+  ]
+}
