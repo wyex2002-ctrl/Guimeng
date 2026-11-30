@@ -1,0 +1,18 @@
+{
+  "version": "v1.391",
+  "base_version": "v1.390",
+  "sha256": "a845bf989d309b478a982597c54fef4f9e338112a0adf1d2d4275d79116a4e25",
+  "bytes": 3251878,
+  "changed_modules": [12, 14],
+  "scope": "来世续缘自动拾取与 Alt 手动拾取",
+  "checks": [
+    "用游戏自带 LuaJIT 执行悬停事件，核对三行文字及白、绿、蓝整行颜色标记。",
+    "执行实际 Alt 按键分发函数，覆盖自动拾取关闭及三个档位，核对拾取、出售计数、满包留地及 15×15 范围。",
+    "对照绿档白装出售、蓝档 4/5 词条边界及前尘忆梦的手动拾取规则。"
+  ],
+  "windows_interactive_client": false,
+  "deployment": {
+    "installed": true,
+    "previous_backup": "Lib/game.res.v1.390.bak"
+  }
+}
