@@ -1,0 +1,19 @@
+{
+  "version": "v1.390",
+  "base_version": "v1.389",
+  "sha256": "38c1ed828bb323daa7a1968a9c18a5abaf67c43e36b6e73281eb6232c50793f0",
+  "bytes": 3252012,
+  "changed_modules": [12, 14],
+  "scope": "来世续缘自动拾取",
+  "checks": [
+    "游戏自带 LuaJIT 2.0 载入资源运行时，验证三档悬停文案、亮白首档和原切换顺序。",
+    "走拾取结算入口，验证蓝档出售白装、4 词条装备、普通技能书和普通怪物材料，保护 5～7 词条装备、禁售装备及四级技能书。",
+    "验证满包留地、有容量时正常拾取、绿档和 Alt 白装出售，以及两剧情各自的范围边界。",
+    "比对原生退出、存读档入口及三秒快存间隔。"
+  ],
+  "windows_interactive_client": false,
+  "deployment": {
+    "installed": true,
+    "previous_backup": "Lib/game.res.v1.389.bak"
+  }
+}

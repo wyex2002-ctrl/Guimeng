@@ -1380,7 +1380,15 @@
     "maintenance/player_changes_v389.json",
     "maintenance/skill_template_v389.lua",
     "maintenance/protection_regression_v389.lua",
-    "maintenance/wal_regression_v375.lua"
+    "maintenance/wal_regression_v375.lua",
+    "maintenance/patch_v390.py",
+    "maintenance/test_v390.py",
+    "maintenance/pickup_regression_v384.lua",
+    "docs/reports/validation_v390.json",
+    "maintenance/player_changes_v390.json",
+    "docs/v1.390.md",
+    "maintenance/test_v375.py",
+    "maintenance/patch_v375.py"
   ],
   "generated_reports": [
     "maintenance/build_v300.json",
@@ -1546,16 +1554,16 @@
     "docs/reports/build_v352.json",
     "docs/reports/validation_v352.json"
   ],
-  "version": "v1.389",
-  "current_version": "v1.389",
-  "game_res": "maintenance/game_v389.res",
-  "game_res_sha256": "f2491161fbb54f6cfbc8f2a33d885224bdc02a1d8d4441e06485e51591f0b608",
-  "game_res_bytes": 3251860,
-  "patch_script": "maintenance/patch_v389.py",
-  "test_script": "maintenance/test_v389.py",
-  "latest_version": "v1.389",
-  "latest_sha256": "f2491161fbb54f6cfbc8f2a33d885224bdc02a1d8d4441e06485e51591f0b608",
-  "latest_bytes": 3251860,
+  "version": "v1.390",
+  "current_version": "v1.390",
+  "game_res": "maintenance/game_v390.res",
+  "game_res_sha256": "38c1ed828bb323daa7a1968a9c18a5abaf67c43e36b6e73281eb6232c50793f0",
+  "game_res_bytes": 3252012,
+  "patch_script": "maintenance/patch_v390.py",
+  "test_script": "maintenance/test_v390.py",
+  "latest_version": "v1.390",
+  "latest_sha256": "38c1ed828bb323daa7a1968a9c18a5abaf67c43e36b6e73281eb6232c50793f0",
+  "latest_bytes": 3252012,
   "release_inputs": [
     "maintenance/game_v359.res",
     "maintenance/game_v371.res",
@@ -1566,15 +1574,16 @@
     "maintenance/game_v385.res",
     "maintenance/game_v386.res",
     "maintenance/game_v387.res",
-    "maintenance/game_v388.res"
+    "maintenance/game_v388.res",
+    "maintenance/game_v389.res"
   ],
   "engineering_candidate": {
-    "version": "v1.389",
-    "base_game_res": "maintenance/game_v388.res",
-    "game_res": "maintenance/game_v389.res",
-    "sha256": "f2491161fbb54f6cfbc8f2a33d885224bdc02a1d8d4441e06485e51591f0b608",
-    "patch_script": "maintenance/patch_v389.py",
-    "test_script": "maintenance/test_v389.py",
-    "validation_report": "docs/reports/validation_v389.json"
+    "version": "v1.390",
+    "base_game_res": "maintenance/game_v389.res",
+    "game_res": "maintenance/game_v390.res",
+    "sha256": "38c1ed828bb323daa7a1968a9c18a5abaf67c43e36b6e73281eb6232c50793f0",
+    "patch_script": "maintenance/patch_v390.py",
+    "test_script": "maintenance/test_v390.py",
+    "validation_report": "docs/reports/validation_v390.json"
   }
 }
