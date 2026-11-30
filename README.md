@@ -1,5 +1,15 @@
 # 归梦维护下载
 
+## v1.388
+
+「来世续缘」技能、转职与合堆修复。[源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.388.md)
+
+- [玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.388.zip)
+- [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.388_maintenance.zip)
+- [SHA-256 校验值](checksums_v388.json)
+
+两个 ZIP 使用 AES-256 加密。维护者单独提供解压密码。
+
 ## v1.382
 
 客户端目标帧率为 60 FPS。[源码、变更与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.382.md)
