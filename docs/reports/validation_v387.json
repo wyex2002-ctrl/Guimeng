@@ -1,0 +1,29 @@
+{
+  "version": "v1.387",
+  "base_version": "v1.386",
+  "sha256": "19e243b433e4b56f5ce301ce8c7ef9fa53f5d6e0b35d7040c2fe29e0673393d8",
+  "changed_modules": [
+    12,
+    14
+  ],
+  "observed_exit": {
+    "runtime_version": "v1.386",
+    "code": "E_SKILL_RECORD",
+    "stage": "skill",
+    "time": "2026-11-30 23:18:55"
+  },
+  "fix": "Route the active Laishi practice callback m12/204 through the existing learned-skill ledger.",
+  "regression": {
+    "game_luajit_2_0": [
+      "reproduced the v1.386 exit through the pig death callback",
+      "pig quality drop, practice from all five animals, level-up, practice cap and initial record",
+      "mining practice, unlearned skill and distant monster control, unauthorized write still detected"
+    ],
+    "interactive_client": false
+  },
+  "deployment": {
+    "installed": true,
+    "previous_backup": "Lib/game.res.v1.386.bak",
+    "player_files_sha256_unchanged": 7
+  }
+}

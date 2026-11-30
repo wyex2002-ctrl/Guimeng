@@ -1,0 +1,30 @@
+{
+  "version": "v1.384",
+  "base_version": "v1.382",
+  "base_sha256": "d6ca4a80e1bff81ed85b38c5f4ccd86dabd59e2057e322c59d56726695a2ea1a",
+  "sha256": "e390814c4a2e20c32c0b8e13e08c1968bd816f915d3ff8e96b051db1da2395e4",
+  "story": "来世续缘",
+  "auto_button_order": [
+    "关闭",
+    "只拾取，不出售",
+    "普通自动拾取",
+    "自动拾取+自动出售"
+  ],
+  "pickup_grid": [
+    15,
+    15
+  ],
+  "controlled_luajit_2_0": [
+    "mode order, color setting, hover and prompt",
+    "no sale for white or rare equipment in pickup-only mode",
+    "full bag leaves items on the ground",
+    "Alt and automatic pickup corners and first excluded tile",
+    "existing Alt and both sale modes, previous story isolation"
+  ],
+  "autosave_and_original_native_frame_dispatch_unchanged": true,
+  "deployment": {
+    "installed": true,
+    "previous_backup": "Lib/game.res.v1.382.bak",
+    "save_files_byte_identical": 6
+  }
+}

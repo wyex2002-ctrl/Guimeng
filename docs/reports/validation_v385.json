@@ -1,0 +1,12 @@
+{
+  "version": "v1.385",
+  "base_version": "v1.384",
+  "sha256": "e273d7a1a3b06239ab99a9f95cd19788f54af0230a6a9277cb20f330f46a8a6e",
+  "tooltip": "【普通自动拾取】自动出售白色装备",
+  "regression": "LuaJIT 2.0 exact green tooltip, button behavior and pickup rules pass",
+  "deployment": {
+    "installed": true,
+    "effective_on_restart": true,
+    "previous_backup": "Lib/game.res.v1.384.bak"
+  }
+}
