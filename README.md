@@ -8,7 +8,7 @@
 - [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.388_maintenance.zip)
 - [SHA-256 校验值](checksums_v388.json)
 
-两个 ZIP 使用 AES-256 加密。维护者单独提供解压密码。
+玩家补丁和完整维护工程均为免密码 ZIP。
 
 ## v1.382
 
