@@ -1,0 +1,19 @@
+{
+  "version": "v1.397-test",
+  "base_version": "v1.396-test",
+  "sha256": "497fda12e0c10dfa2019a795430adb367fb98d2ff1ba6272347e51c323908b2a",
+  "bytes": 3283928,
+  "modules_changed_from_base": [12, 14],
+  "scenario": "来世续缘",
+  "validation": {
+    "runtime": "游戏 LuaJIT 2.0",
+    "panel_callbacks": 14,
+    "checked": ["实际点数改用名称后置加号", "未生效的全属性加成行使用灰色及新说明", "主角和佣兵独立加成", "没有全属性加成时的原生提示", "前尘忆梦的原生提示"],
+    "windows_in_game_test_completed": false
+  },
+  "official_install": {
+    "date": "2026-12-03",
+    "backup": "Lib/game.res.v1.396.bak",
+    "unchanged_save_files": 6
+  }
+}

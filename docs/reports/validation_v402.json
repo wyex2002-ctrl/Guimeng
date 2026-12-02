@@ -1,0 +1,33 @@
+{
+  "version": "v1.402",
+  "base_version": "v1.401-test",
+  "sha256": "331d9da7d104ed824ec1a12b89f5edbdc8e8bb4a8832965f26560537dadfbc8d",
+  "bytes": 3289340,
+  "modified_modules": [
+    12,
+    14,
+    34
+  ],
+  "validation": {
+    "runtime": "游戏 LuaJIT 2.0",
+    "baseline_reproduced": [
+      "手动合堆在原生格子缺剧情全局值时导致原物品签名不匹配",
+      "拆分按道具模板重建导致原属性丢失"
+    ],
+    "checked": [
+      "金创药、魔法药和强效太阳水药包解包及满背包拒绝",
+      "拆分后保留属性并可合回",
+      "普通和行会仓库的存取及满 999 的余量",
+      "防修改拦截和前尘原行为",
+      "签名存档格式双向回读"
+    ],
+    "windows_in_game_test_completed": false
+  },
+  "official_install": {
+    "date": "2026-12-03",
+    "backup": "Lib/game.res.v1.401.bak",
+    "unchanged_save_files": 7
+  },
+  "all_passed": true,
+  "scope": "物品操作的代码回归、受控存档互读和本地安装校验"
+}

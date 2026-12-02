@@ -1,0 +1,24 @@
+{
+  "version": "v1.395-test",
+  "base_version": "v1.394-test",
+  "sha256": "43b1cbc73e496bf9dc7b88c21fe800b3f323e298f40f508bac4c24386d6c9333",
+  "bytes": 3283358,
+  "modules_changed_from_base": [12, 14],
+  "scripted_drop_hooks": 247,
+  "scenario": "来世续缘",
+  "finding": "v1.394 只对原生死亡掉落和挖取直掉启用掉落倍率，怪物出生时抽取的 247 个常规掉落脚本仍按原阈值结算。",
+  "validation": {
+    "runtime": "游戏 LuaJIT 2.0",
+    "equipment_denominator": 200,
+    "v1.394_enabled_equipment_generated": 1,
+    "v1.395_disabled_equipment_generated": 1,
+    "v1.395_enabled_equipment_generated": 10,
+    "checked": ["实际脚本装备生成入口", "命中封顶", "前尘忆梦隔离", "重复开关", "物品验签", "A/B 快存截断恢复"],
+    "interactive_kill_test_completed": false
+  },
+  "official_install": {
+    "date": "2026-12-03",
+    "backup": "Lib/game.res.v1.394.bak",
+    "unchanged_save_files": 6
+  }
+}

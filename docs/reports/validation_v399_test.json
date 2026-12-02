@@ -1,0 +1,17 @@
+{
+  "version": "v1.399-test",
+  "base_version": "v1.398-test",
+  "sha256": "fbf21bf439679c26f0e98ae502aa82af38bba3f08b7483daebac103f596fc572",
+  "bytes": 3284189,
+  "validation": {
+    "runtime": "游戏 LuaJIT 2.0",
+    "panel_callbacks": 14,
+    "checked": ["主角与佣兵的七系名称和配色", "加成生效时的装备绿色", "未生效时的灰色和提示", "无全属性词条时的单行提示", "前尘忆梦的原生提示"],
+    "windows_in_game_test_completed": false
+  },
+  "official_install": {
+    "date": "2026-12-03",
+    "backup": "Lib/game.res.v1.398.bak",
+    "restart_required": true
+  }
+}

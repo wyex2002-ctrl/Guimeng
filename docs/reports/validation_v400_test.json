@@ -1,0 +1,18 @@
+{
+  "version": "v1.400-test",
+  "base_version": "v1.399-test",
+  "sha256": "b398336e01e80c5e041d695670b8b19514e9a4c17f3e9e0d5b3e99b88b8b652f",
+  "bytes": 3284205,
+  "palette": {"火": "#FF887A", "冰": "#79DAFF", "雷": "#9AB8FF", "风": "#FFD05E", "圣": "#AEE367", "暗": "#ECB079", "幻": "#D4A4FF"},
+  "validation": {
+    "runtime": "游戏 LuaJIT 2.0",
+    "panel_callbacks": 14,
+    "checked": ["主角与佣兵七系首行配色", "第二行的生效与未生效显示", "无全属性词条时的单行提示", "前尘忆梦的原生提示"],
+    "windows_in_game_test_completed": false
+  },
+  "official_install": {
+    "date": "2026-12-03",
+    "backup": "Lib/game.res.v1.399.bak",
+    "restart_required": true
+  }
+}

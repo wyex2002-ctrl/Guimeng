@@ -1,0 +1,33 @@
+{
+  "version": "v1.394-test",
+  "base_version": "v1.393",
+  "sha256": "ecf96d19b837b11d44c1f35de18d84fbe8bdc6aef5451ec83d9e5c0eaa2a107a",
+  "bytes": 3282815,
+  "archive": "归梦_倍率测试_v1.394.zip",
+  "archive_sha256": "1209d6f64be8f1d08a2f05f426efe0cd7e80c1dfc3b5b25aba3180329aee5910",
+  "modules_changed_from_base": [
+    12,
+    14,
+    22
+  ],
+  "scripted_kill_xp_hooks": 247,
+  "scenario": "来世续缘",
+  "checks": [
+    "使用游戏自带的 LuaJIT 2.0 加载改动模块，校验原型和分支。",
+    "用 N 键系统窗口的实际运行时安装器验证按钮显示、悬停、点击、重复安装与关闭。",
+    "验证原生叠加和非叠加掉落路径、原挖取直掉、极品率和两类击杀经验的开关边界。",
+    "验证重启恢复关闭、前尘忆梦无倍率影响、新装备验签、A/B 快存截断恢复。",
+    "免密码 ZIP 完整性、玩家说明及资源 SHA-256 核对通过。"
+  ],
+  "interactive_gameplay_completed": false,
+  "startup_result": "隔离客户端于 D2D 读取 Dat/-1485248708.img 时退出，未进入游戏画面。",
+  "installed_to_official": true,
+  "official_install": {
+    "date": "2026-12-03",
+    "previous_version": "v1.391",
+    "backup": "Lib/game.res.v1.391.bak",
+    "backup_sha256": "a845bf989d309b478a982597c54fef4f9e338112a0adf1d2d4275d79116a4e25",
+    "installed_sha256": "ecf96d19b837b11d44c1f35de18d84fbe8bdc6aef5451ec83d9e5c0eaa2a107a",
+    "unchanged_save_files": 6
+  }
+}

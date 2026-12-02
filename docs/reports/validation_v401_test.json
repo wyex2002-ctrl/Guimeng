@@ -1,0 +1,19 @@
+{
+  "version": "v1.401-test",
+  "base_version": "v1.400-test",
+  "sha256": "478325b601e012f3254f46ad11d64c137ba61b4b07afff780e4487815b8fc6df",
+  "bytes": 3284565,
+  "observed_exit": "E_ITEM_SIG_MISMATCH / pre_save",
+  "validation": {
+    "runtime": "游戏 LuaJIT 2.0",
+    "native_entry": "m12/226 → m14/116 → m14/615 → 快存物品校验",
+    "checked": ["旧版同码复现", "签名合堆与 999 余量", "不同属性隔离", "连续整理", "真实篡改仍拦截", "保护接口缺失时数量保留", "前尘忆梦原路径"],
+    "player_snapshot_copy_replay": {"potion_count": 5, "stacks_before": 5, "stacks_after": 1, "fixed_inventory_audit_passed": true},
+    "windows_in_game_test_completed": false
+  },
+  "official_install": {
+    "date": "2026-12-03",
+    "backup": "Lib/game.res.v1.400.bak",
+    "unchanged_save_files": 7
+  }
+}

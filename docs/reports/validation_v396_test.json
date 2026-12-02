@@ -1,0 +1,22 @@
+{
+  "version": "v1.396-test",
+  "base_version": "v1.395-test",
+  "sha256": "8e73dddc5dfbd8aa9208a071264151f4b94d1a59b8291eb958fa32bf5f63fbec",
+  "bytes": 3283909,
+  "modules_changed_from_base": [12, 14, 22],
+  "scenario": "来世续缘",
+  "rates": {"drop": 30, "quality": 20, "kill_xp": 50, "kill_reputation_amount": 10},
+  "reputation_chance_changed": false,
+  "validation": {
+    "runtime": "游戏 LuaJIT 2.0",
+    "panel_callbacks": 14,
+    "panel_vs_damage": "幻系武器 +2 配全属性攻击 +2 时，v1.395 面板 +2，原生伤害片段读取 +4。v1.396 面板和伤害片段均读取 +4。取下词条装备，二者回到 +2。",
+    "checked": ["装备悬停半角冒号和无重复行", "14 个原生攻击元素面板提示", "主角双系武器", "佣兵独立加成", "无对应武器元素", "声望原生死亡、待发和支付", "物品验签", "A/B 快存截断恢复"],
+    "windows_in_game_test_completed": false
+  },
+  "official_install": {
+    "date": "2026-12-03",
+    "backup": "Lib/game.res.v1.395.bak",
+    "unchanged_save_files": 6
+  }
+}

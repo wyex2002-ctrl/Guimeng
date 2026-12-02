@@ -1,0 +1,33 @@
+{
+  "version": "v1.392",
+  "sha256": "a562c681fa67160443ca8af3bc9d1d6e730c023cde69fd175ffc4064bf6f3b41",
+  "bytes": 3279946,
+  "changed_modules": [
+    12,
+    14,
+    22,
+    26
+  ],
+  "native_luajit_run": true,
+  "full_windows_game_run": false,
+  "scope": "native prototype loading, affix generator and status hooks with controlled engine inputs, element damage, inventory authentication, pickup and A/B persistence",
+  "base_version": "v1.391",
+  "base_sha256": "a845bf989d309b478a982597c54fef4f9e338112a0adf1d2d4275d79116a4e25",
+  "checks": [
+    "核对部署基线、改动模块、LuaJIT 字节码及重定位后的分支目标。",
+    "执行原生装备生成，比较新旧整件攻元素出率，并核对新词条上限和价格。",
+    "执行实际绑定属性输出和伤害扣防片段，核对元素选择、换武器快照、弱点抗性和负防御。",
+    "执行普通施毒、范围施毒及原生状态入口，核对双毒强度、覆盖、存续和到期。",
+    "验证蓝档 3/4 条边界和另一剧情的保留规则，检查装备及附魔卷的元素文本。",
+    "验证掉落字段、物品验签、A/B 快存重读和中途写入中断后上一代恢复。"
+  ],
+  "windows_startup_smoke": {
+    "baseline_version": "v1.391",
+    "outcome": "隔离客户端的 v1.391 与最终 v1.392 候选均在数据库初始化调用 D2D 载入图片时退出。候选报错纹理为 Dat/-1485248708.img，该文件在隔离目录和正式目录中的 SHA-256 相同。",
+    "interactive_acceptance_completed": false
+  },
+  "deployment": {
+    "installed": false,
+    "official_local_version": "v1.391"
+  }
+}

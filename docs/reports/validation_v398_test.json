@@ -1,0 +1,17 @@
+{
+  "version": "v1.398-test",
+  "base_version": "v1.397-test",
+  "sha256": "4803b6e1bbe529269c73f088bf8d834a3c08bbe0adfe17c41f975faf3b049534",
+  "bytes": 3283919,
+  "validation": {
+    "runtime": "游戏 LuaJIT 2.0",
+    "panel_callbacks": 14,
+    "checked": ["全属性加成文案", "未生效附注及灰色标记", "无全属性加成时的原生提示", "前尘忆梦的原生提示"],
+    "windows_in_game_test_completed": false
+  },
+  "official_install": {
+    "date": "2026-12-03",
+    "backup": "Lib/game.res.v1.397.bak",
+    "restart_required": true
+  }
+}

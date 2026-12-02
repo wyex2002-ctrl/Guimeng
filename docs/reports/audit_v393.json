@@ -1,0 +1,1450 @@
+{
+  "resources": {
+    "stock": {
+      "path": "D:\\归梦[激活版]1\\归梦[完整客户端]\\Lib\\game.res",
+      "sha256": "9de7fd072aa800aabf050e4601c3b49e271cf59f03673f599dec7b03129f27b3",
+      "modules": {
+        "2": {
+          "name": "engine.emlib",
+          "sha256": "0a47a03aa769536fef33257a173eea4ccc3c36de8ae8e93f080fca98693fe886",
+          "bytes": 63239,
+          "prototypes": 1,
+          "instructions": 49,
+          "structural_anomalies": []
+        },
+        "4": {
+          "name": "emhelp.emlib",
+          "sha256": "5daa868761973b4252582d526bd6740b38a0468a6914e26aea3ae7ae51b1c9fb",
+          "bytes": 4644,
+          "prototypes": 1,
+          "instructions": 5,
+          "structural_anomalies": []
+        },
+        "6": {
+          "name": "bass.emlib",
+          "sha256": "19a9223a3ea4981d8faf551f80ed6d677bbc3dccae309bc0493fd25fdd238bde",
+          "bytes": 3881,
+          "prototypes": 1,
+          "instructions": 5,
+          "structural_anomalies": []
+        },
+        "8": {
+          "name": "sqlite3.emlib",
+          "sha256": "cd78c23f1fbb14c1d26cd9900140b283bbe92f2ecac246da584bdd3bb0195e57",
+          "bytes": 4097,
+          "prototypes": 1,
+          "instructions": 5,
+          "structural_anomalies": []
+        },
+        "10": {
+          "name": "plug",
+          "sha256": "943a3d0e73c8ab9bddf932d66d51e7de2413984afbd55bfcb649a7a1938e592f",
+          "bytes": 16004,
+          "prototypes": 34,
+          "instructions": 2102,
+          "structural_anomalies": []
+        },
+        "12": {
+          "name": "数据库.lua",
+          "sha256": "e3f2ce093169f21aef421907380b453113fb8d501bf3d1ff8d0a88c969ef8a6b",
+          "bytes": 17708649,
+          "prototypes": 21497,
+          "instructions": 1779517,
+          "structural_anomalies": []
+        },
+        "14": {
+          "name": "Sys.lua",
+          "sha256": "71bf3d9785ec77ac928e13528e39d92fc1051d8b9f2a9e28e65374306c4bd455",
+          "bytes": 289282,
+          "prototypes": 458,
+          "instructions": 35433,
+          "structural_anomalies": []
+        },
+        "16": {
+          "name": "engine_.lua",
+          "sha256": "97a238f7494138cf73b674cb4eb83d2d21bfb2e0cbc2d0581ffe2ed4197c652b",
+          "bytes": 30128,
+          "prototypes": 100,
+          "instructions": 3628,
+          "structural_anomalies": []
+        },
+        "18": {
+          "name": "easing_.lua",
+          "sha256": "e1ff33e2f4450c2692f373b983656220df1c146a650149eed8444f01f44b63e3",
+          "bytes": 7860,
+          "prototypes": 42,
+          "instructions": 920,
+          "structural_anomalies": []
+        },
+        "20": {
+          "name": "D2D_资源包_.lua",
+          "sha256": "4111f08f3b3e54f12a570fe37fe80b0b20b21e9b91da085aa3a197e7608248c7",
+          "bytes": 35740,
+          "prototypes": 30,
+          "instructions": 4948,
+          "structural_anomalies": []
+        },
+        "22": {
+          "name": "类_事件_.lua",
+          "sha256": "c1f7ccc4594b8277ca0463ede7014c5d419cc859f2aec3d9d4fd8abd15b9a3d2",
+          "bytes": 158096,
+          "prototypes": 103,
+          "instructions": 21439,
+          "structural_anomalies": []
+        },
+        "24": {
+          "name": "类_地图_.lua",
+          "sha256": "b1354fb8c525ef8d3b2913cb91dcd3c36eb139edeb6dace4f8683845136d74d7",
+          "bytes": 63299,
+          "prototypes": 51,
+          "instructions": 8124,
+          "structural_anomalies": []
+        },
+        "26": {
+          "name": "类_主角_.lua",
+          "sha256": "0795afb654953e7e3ebdfdf9fb65ac0f90ed55d6e21db5c31ea4d57ee3e3e60b",
+          "bytes": 138448,
+          "prototypes": 87,
+          "instructions": 18854,
+          "structural_anomalies": []
+        },
+        "28": {
+          "name": "类_网络联机_.lua",
+          "sha256": "e79bb86ca948f32bd5ec12a0e03f58225273a28cd6ea257ff6a5c4f71854c1c1",
+          "bytes": 4998,
+          "prototypes": 4,
+          "instructions": 682,
+          "structural_anomalies": []
+        },
+        "30": {
+          "name": "公共方法_.lua",
+          "sha256": "0b4134c958f301ad1c11b74d74d80d769c921d0958e8663fba0d2aac84d34bc6",
+          "bytes": 70069,
+          "prototypes": 180,
+          "instructions": 9463,
+          "structural_anomalies": []
+        },
+        "32": {
+          "name": "类_精灵文字_.lua",
+          "sha256": "14f76315c80e9038d960fe9faf048eb96a67582c8e65d2c14c0134ca3827d14a",
+          "bytes": 2115,
+          "prototypes": 4,
+          "instructions": 291,
+          "structural_anomalies": []
+        },
+        "34": {
+          "name": "类_格子_包裹格子_.lua",
+          "sha256": "b325eac111f31908177638b04011725fac3e39a0c7e1114d9b715c303b61b4ee",
+          "bytes": 20298,
+          "prototypes": 27,
+          "instructions": 2701,
+          "structural_anomalies": []
+        },
+        "36": {
+          "name": "类_格子_技能格子_.lua",
+          "sha256": "39b7c947aa559f05ef00e8e6621647004827eb990cbb5bdb9b80e6288857b809",
+          "bytes": 6364,
+          "prototypes": 12,
+          "instructions": 790,
+          "structural_anomalies": []
+        },
+        "38": {
+          "name": "类_格子_商品格子_.lua",
+          "sha256": "8279a7903bb283525da967f0d2ca0713aa77634c4e75e29784160d92d7b267bd",
+          "bytes": 4951,
+          "prototypes": 12,
+          "instructions": 629,
+          "structural_anomalies": []
+        },
+        "40": {
+          "name": "类_BUFF图标类_.lua",
+          "sha256": "e208d6c4c25d5b0d6fde0f089be4f523ade622b98c9de9fd896f2c6961cb5b26",
+          "bytes": 19897,
+          "prototypes": 21,
+          "instructions": 2739,
+          "structural_anomalies": []
+        },
+        "42": {
+          "name": "类_屏幕特效类_.lua",
+          "sha256": "1769bece094b3beb4581f04095080401561a8fc1e9be9aeb76600285844d79a6",
+          "bytes": 10511,
+          "prototypes": 14,
+          "instructions": 1363,
+          "structural_anomalies": []
+        },
+        "44": {
+          "name": "类_信息提示框_.lua",
+          "sha256": "af274456ea119ba767147cc0bfbe53e935e23550ef87fc4d30296fc761b489d1",
+          "bytes": 5643,
+          "prototypes": 6,
+          "instructions": 813,
+          "structural_anomalies": []
+        },
+        "46": {
+          "name": "类_子弹类_.lua",
+          "sha256": "14407e738590c4293236ee44f67e6fa9287c656711638983f862f00735e9ca50",
+          "bytes": 12765,
+          "prototypes": 9,
+          "instructions": 1739,
+          "structural_anomalies": []
+        },
+        "48": {
+          "name": "类_窗口_基础_.lua",
+          "sha256": "8482d8b81977576df6c8d79559c4550f5a4b1ab1636247893fcb1f92b1d2703b",
+          "bytes": 89487,
+          "prototypes": 44,
+          "instructions": 12363,
+          "structural_anomalies": []
+        },
+        "50": {
+          "name": "扩展_气泡提示_.lua",
+          "sha256": "cc7d7adf192380da59fd48cdf1b7c2ceee0d58ac8e4c1961a07ceaecab53f2ab",
+          "bytes": 5864,
+          "prototypes": 15,
+          "instructions": 743,
+          "structural_anomalies": []
+        },
+        "52": {
+          "name": "类_丰富文本_.lua",
+          "sha256": "08d8db55f7fb7ae737674015ff2550c0091e48ca12c711e981bb70c475a6af14",
+          "bytes": 29252,
+          "prototypes": 5,
+          "instructions": 3975,
+          "structural_anomalies": []
+        },
+        "54": {
+          "name": "类_鼠标_.lua",
+          "sha256": "5d8623064cf9de320658016f9fc27b28c68227a3d4c768fa3b6fa932c3e0dedf",
+          "bytes": 2134,
+          "prototypes": 6,
+          "instructions": 280,
+          "structural_anomalies": []
+        },
+        "56": {
+          "name": "类_图形文字_.lua",
+          "sha256": "e9c6a920bd59aed4ef468cadbcf926e1401a4ab0dae862f0cac50da8ec94afea",
+          "bytes": 13016,
+          "prototypes": 17,
+          "instructions": 1818,
+          "structural_anomalies": []
+        },
+        "58": {
+          "name": "类_轻动画_.lua",
+          "sha256": "35670bedac2834423740c9ff4757b5b871a7ef5ce3e18eb26a34f14bed0c6752",
+          "bytes": 4758,
+          "prototypes": 11,
+          "instructions": 607,
+          "structural_anomalies": []
+        },
+        "60": {
+          "name": "扩展_控件_选择框_.lua",
+          "sha256": "a75b239f41d6fb96ffa274879343b8e8ebbd4ae8ee9f58f13bc29eb676b563ca",
+          "bytes": 3362,
+          "prototypes": 12,
+          "instructions": 401,
+          "structural_anomalies": []
+        },
+        "62": {
+          "name": "扩展_控件_单图按钮_.lua",
+          "sha256": "f04acc6a274dad8d32d9c1eca5fca24a9b93f33872071e7321676a4d5bb7df18",
+          "bytes": 7799,
+          "prototypes": 13,
+          "instructions": 1139,
+          "structural_anomalies": []
+        },
+        "64": {
+          "name": "扩展_控件_滑动条_.lua",
+          "sha256": "ef0457430aaa23f65693178e7409276916ec2b8d7d431648836ae06f93bce0d4",
+          "bytes": 5221,
+          "prototypes": 9,
+          "instructions": 719,
+          "structural_anomalies": []
+        },
+        "66": {
+          "name": "扩展_控件_三层按钮_.lua",
+          "sha256": "993ee69c7fb74eac39fa94f73cd60232c90d80537fd1b0c456e7e9ea345da6b4",
+          "bytes": 5258,
+          "prototypes": 15,
+          "instructions": 693,
+          "structural_anomalies": []
+        },
+        "68": {
+          "name": "扩展_控件_丰富文本框_.lua",
+          "sha256": "39ef982b2b51770abfd100f7a6ef25baf910f9993aececc0c3f3da4296d53320",
+          "bytes": 62450,
+          "prototypes": 29,
+          "instructions": 8583,
+          "structural_anomalies": []
+        },
+        "70": {
+          "name": "扩展_控件_列表框_.lua",
+          "sha256": "d477f5f445960fcfafec5de2c724be3542ace04dfa37fca1e029a22999cf2f62",
+          "bytes": 22841,
+          "prototypes": 22,
+          "instructions": 3149,
+          "structural_anomalies": []
+        },
+        "72": {
+          "name": "扩展_控件_标签_.lua",
+          "sha256": "cac2d522b6d2050ba115aab8116cd71e5cdd6bee07ed5ff39f08afa7415f90f4",
+          "bytes": 4702,
+          "prototypes": 7,
+          "instructions": 602,
+          "structural_anomalies": []
+        },
+        "74": {
+          "name": "扩展_控件_输入框_.lua",
+          "sha256": "c2999ad62e986478bb55b3d1f0904cf6bce04f592c8addee5e54cfcab14014a2",
+          "bytes": 2367,
+          "prototypes": 15,
+          "instructions": 239,
+          "structural_anomalies": []
+        },
+        "76": {
+          "name": "类_地图物品类_.lua",
+          "sha256": "3becefcffe3ae0a38cf71346efcba43d0cc40221df55403490aedac8918781b3",
+          "bytes": 9994,
+          "prototypes": 7,
+          "instructions": 1353,
+          "structural_anomalies": []
+        },
+        "78": {
+          "name": "扩展_富文本框_.lua",
+          "sha256": "8f3ea434bc3c947c668501d193869bb639666adcf93ebf36ccfc161e82e2d16e",
+          "bytes": 47753,
+          "prototypes": 11,
+          "instructions": 6663,
+          "structural_anomalies": []
+        },
+        "80": {
+          "name": "扩展_控件_树形框_.lua",
+          "sha256": "0302b851e3cc02a7485e195e881cb4f9a65340f61e8d9e6c7446dcc8ecb91db6",
+          "bytes": 17021,
+          "prototypes": 14,
+          "instructions": 2230,
+          "structural_anomalies": []
+        },
+        "82": {
+          "name": "扩展_控件_富文本框_.lua",
+          "sha256": "9974aaf0d9c0b3fa374c7035dddb5327c7d0ece31985b0af7b00ae60d057a0d3",
+          "bytes": 49140,
+          "prototypes": 21,
+          "instructions": 6660,
+          "structural_anomalies": []
+        },
+        "84": {
+          "name": "main",
+          "sha256": "8640323fbf7a3244559234e788e51cf2be1a53bbfff8a9e1bd78001e372ba0a7",
+          "bytes": 10989,
+          "prototypes": 19,
+          "instructions": 1329,
+          "structural_anomalies": []
+        }
+      },
+      "module_count": 42,
+      "prototype_count": 22987,
+      "instruction_count": 1949785
+    },
+    "installed": {
+      "path": "D:\\guimeng2.26\\Lib\\game.res",
+      "sha256": "a845bf989d309b478a982597c54fef4f9e338112a0adf1d2d4275d79116a4e25",
+      "modules": {
+        "2": {
+          "name": "engine.emlib",
+          "sha256": "0a47a03aa769536fef33257a173eea4ccc3c36de8ae8e93f080fca98693fe886",
+          "bytes": 63239,
+          "prototypes": 1,
+          "instructions": 49,
+          "structural_anomalies": []
+        },
+        "4": {
+          "name": "emhelp.emlib",
+          "sha256": "5daa868761973b4252582d526bd6740b38a0468a6914e26aea3ae7ae51b1c9fb",
+          "bytes": 4644,
+          "prototypes": 1,
+          "instructions": 5,
+          "structural_anomalies": []
+        },
+        "6": {
+          "name": "bass.emlib",
+          "sha256": "19a9223a3ea4981d8faf551f80ed6d677bbc3dccae309bc0493fd25fdd238bde",
+          "bytes": 3881,
+          "prototypes": 1,
+          "instructions": 5,
+          "structural_anomalies": []
+        },
+        "8": {
+          "name": "sqlite3.emlib",
+          "sha256": "cd78c23f1fbb14c1d26cd9900140b283bbe92f2ecac246da584bdd3bb0195e57",
+          "bytes": 4097,
+          "prototypes": 1,
+          "instructions": 5,
+          "structural_anomalies": []
+        },
+        "10": {
+          "name": "plug",
+          "sha256": "f42082cd9c82de8266b842771cc52b67add1fef65d2f87fb9070938fe9d8f00f",
+          "bytes": 29969,
+          "prototypes": 44,
+          "instructions": 3896,
+          "structural_anomalies": []
+        },
+        "12": {
+          "name": "数据库.lua",
+          "sha256": "68344f3df48f0b05ef0dca0006e83d517f490e375863262c2a0d9868bc75f519",
+          "bytes": 17882775,
+          "prototypes": 22240,
+          "instructions": 1781774,
+          "structural_anomalies": []
+        },
+        "14": {
+          "name": "Sys.lua",
+          "sha256": "a10fa37bb0957c4028bdfef289435291dce9a3e6980c98862fdef54f3d65dea3",
+          "bytes": 1055736,
+          "prototypes": 783,
+          "instructions": 49892,
+          "structural_anomalies": []
+        },
+        "16": {
+          "name": "engine_.lua",
+          "sha256": "97a238f7494138cf73b674cb4eb83d2d21bfb2e0cbc2d0581ffe2ed4197c652b",
+          "bytes": 30128,
+          "prototypes": 100,
+          "instructions": 3628,
+          "structural_anomalies": []
+        },
+        "18": {
+          "name": "easing_.lua",
+          "sha256": "e1ff33e2f4450c2692f373b983656220df1c146a650149eed8444f01f44b63e3",
+          "bytes": 7860,
+          "prototypes": 42,
+          "instructions": 920,
+          "structural_anomalies": []
+        },
+        "20": {
+          "name": "D2D_资源包_.lua",
+          "sha256": "4111f08f3b3e54f12a570fe37fe80b0b20b21e9b91da085aa3a197e7608248c7",
+          "bytes": 35740,
+          "prototypes": 30,
+          "instructions": 4948,
+          "structural_anomalies": []
+        },
+        "22": {
+          "name": "类_事件_.lua",
+          "sha256": "5f6146562699e22453a5d92b836f54e73efe957dbbd8f8064964fc7aa17dd02a",
+          "bytes": 195142,
+          "prototypes": 123,
+          "instructions": 26791,
+          "structural_anomalies": []
+        },
+        "24": {
+          "name": "类_地图_.lua",
+          "sha256": "99563d53452948ba257b29caca290c322afd983db2a96898962977eeddb20cd5",
+          "bytes": 63328,
+          "prototypes": 51,
+          "instructions": 8126,
+          "structural_anomalies": []
+        },
+        "26": {
+          "name": "类_主角_.lua",
+          "sha256": "228273ce8a865709ffd0ad48f65cb0dff3aa752e1f6d40c416a6627694cf1867",
+          "bytes": 182208,
+          "prototypes": 109,
+          "instructions": 24520,
+          "structural_anomalies": []
+        },
+        "28": {
+          "name": "类_网络联机_.lua",
+          "sha256": "e79bb86ca948f32bd5ec12a0e03f58225273a28cd6ea257ff6a5c4f71854c1c1",
+          "bytes": 4998,
+          "prototypes": 4,
+          "instructions": 682,
+          "structural_anomalies": []
+        },
+        "30": {
+          "name": "公共方法_.lua",
+          "sha256": "5896f03d9847569468b61d3588c9ba7127a3e4d13ab17bf2369572e74332537d",
+          "bytes": 72933,
+          "prototypes": 194,
+          "instructions": 9781,
+          "structural_anomalies": []
+        },
+        "32": {
+          "name": "类_精灵文字_.lua",
+          "sha256": "14f76315c80e9038d960fe9faf048eb96a67582c8e65d2c14c0134ca3827d14a",
+          "bytes": 2115,
+          "prototypes": 4,
+          "instructions": 291,
+          "structural_anomalies": []
+        },
+        "34": {
+          "name": "类_格子_包裹格子_.lua",
+          "sha256": "a196dbe491dc8f0bc23aae589359b8c02592bf98e83b6c7dba6937cf66bf1d5a",
+          "bytes": 26441,
+          "prototypes": 34,
+          "instructions": 3429,
+          "structural_anomalies": []
+        },
+        "36": {
+          "name": "类_格子_技能格子_.lua",
+          "sha256": "24d55f0b08c3525d84f9db4494ce47a0b4055fb6ac4492da819cad6e25950208",
+          "bytes": 17800,
+          "prototypes": 14,
+          "instructions": 2647,
+          "structural_anomalies": []
+        },
+        "38": {
+          "name": "类_格子_商品格子_.lua",
+          "sha256": "8279a7903bb283525da967f0d2ca0713aa77634c4e75e29784160d92d7b267bd",
+          "bytes": 4951,
+          "prototypes": 12,
+          "instructions": 629,
+          "structural_anomalies": []
+        },
+        "40": {
+          "name": "类_BUFF图标类_.lua",
+          "sha256": "3bd5949d8891279a4fbd2e2f3a68210a42bde7e07302a2dde5ce587857d4c0d6",
+          "bytes": 23042,
+          "prototypes": 22,
+          "instructions": 3172,
+          "structural_anomalies": []
+        },
+        "42": {
+          "name": "类_屏幕特效类_.lua",
+          "sha256": "1769bece094b3beb4581f04095080401561a8fc1e9be9aeb76600285844d79a6",
+          "bytes": 10511,
+          "prototypes": 14,
+          "instructions": 1363,
+          "structural_anomalies": []
+        },
+        "44": {
+          "name": "类_信息提示框_.lua",
+          "sha256": "886f517a9de78e03e094dfa1096ecbcc02acb5a9075bef20b6bc3df340b89819",
+          "bytes": 5880,
+          "prototypes": 6,
+          "instructions": 837,
+          "structural_anomalies": []
+        },
+        "46": {
+          "name": "类_子弹类_.lua",
+          "sha256": "14407e738590c4293236ee44f67e6fa9287c656711638983f862f00735e9ca50",
+          "bytes": 12765,
+          "prototypes": 9,
+          "instructions": 1739,
+          "structural_anomalies": []
+        },
+        "48": {
+          "name": "类_窗口_基础_.lua",
+          "sha256": "beaf4c8dd654ad384c9590c9c6375d3c584c88b7add7c701cb646e20955d0d93",
+          "bytes": 92832,
+          "prototypes": 45,
+          "instructions": 12877,
+          "structural_anomalies": []
+        },
+        "50": {
+          "name": "扩展_气泡提示_.lua",
+          "sha256": "cc7d7adf192380da59fd48cdf1b7c2ceee0d58ac8e4c1961a07ceaecab53f2ab",
+          "bytes": 5864,
+          "prototypes": 15,
+          "instructions": 743,
+          "structural_anomalies": []
+        },
+        "52": {
+          "name": "类_丰富文本_.lua",
+          "sha256": "cbce03cb31b693a0a9b6002b4767b91bbec65306dd9a07e4a7c6b413dfe25e57",
+          "bytes": 30022,
+          "prototypes": 9,
+          "instructions": 4040,
+          "structural_anomalies": []
+        },
+        "54": {
+          "name": "类_鼠标_.lua",
+          "sha256": "5d8623064cf9de320658016f9fc27b28c68227a3d4c768fa3b6fa932c3e0dedf",
+          "bytes": 2134,
+          "prototypes": 6,
+          "instructions": 280,
+          "structural_anomalies": []
+        },
+        "56": {
+          "name": "类_图形文字_.lua",
+          "sha256": "e9c6a920bd59aed4ef468cadbcf926e1401a4ab0dae862f0cac50da8ec94afea",
+          "bytes": 13016,
+          "prototypes": 17,
+          "instructions": 1818,
+          "structural_anomalies": []
+        },
+        "58": {
+          "name": "类_轻动画_.lua",
+          "sha256": "35670bedac2834423740c9ff4757b5b871a7ef5ce3e18eb26a34f14bed0c6752",
+          "bytes": 4758,
+          "prototypes": 11,
+          "instructions": 607,
+          "structural_anomalies": []
+        },
+        "60": {
+          "name": "扩展_控件_选择框_.lua",
+          "sha256": "a75b239f41d6fb96ffa274879343b8e8ebbd4ae8ee9f58f13bc29eb676b563ca",
+          "bytes": 3362,
+          "prototypes": 12,
+          "instructions": 401,
+          "structural_anomalies": []
+        },
+        "62": {
+          "name": "扩展_控件_单图按钮_.lua",
+          "sha256": "f04acc6a274dad8d32d9c1eca5fca24a9b93f33872071e7321676a4d5bb7df18",
+          "bytes": 7799,
+          "prototypes": 13,
+          "instructions": 1139,
+          "structural_anomalies": []
+        },
+        "64": {
+          "name": "扩展_控件_滑动条_.lua",
+          "sha256": "ef0457430aaa23f65693178e7409276916ec2b8d7d431648836ae06f93bce0d4",
+          "bytes": 5221,
+          "prototypes": 9,
+          "instructions": 719,
+          "structural_anomalies": []
+        },
+        "66": {
+          "name": "扩展_控件_三层按钮_.lua",
+          "sha256": "993ee69c7fb74eac39fa94f73cd60232c90d80537fd1b0c456e7e9ea345da6b4",
+          "bytes": 5258,
+          "prototypes": 15,
+          "instructions": 693,
+          "structural_anomalies": []
+        },
+        "68": {
+          "name": "扩展_控件_丰富文本框_.lua",
+          "sha256": "39ef982b2b51770abfd100f7a6ef25baf910f9993aececc0c3f3da4296d53320",
+          "bytes": 62450,
+          "prototypes": 29,
+          "instructions": 8583,
+          "structural_anomalies": []
+        },
+        "70": {
+          "name": "扩展_控件_列表框_.lua",
+          "sha256": "d477f5f445960fcfafec5de2c724be3542ace04dfa37fca1e029a22999cf2f62",
+          "bytes": 22841,
+          "prototypes": 22,
+          "instructions": 3149,
+          "structural_anomalies": []
+        },
+        "72": {
+          "name": "扩展_控件_标签_.lua",
+          "sha256": "cac2d522b6d2050ba115aab8116cd71e5cdd6bee07ed5ff39f08afa7415f90f4",
+          "bytes": 4702,
+          "prototypes": 7,
+          "instructions": 602,
+          "structural_anomalies": []
+        },
+        "74": {
+          "name": "扩展_控件_输入框_.lua",
+          "sha256": "c2999ad62e986478bb55b3d1f0904cf6bce04f592c8addee5e54cfcab14014a2",
+          "bytes": 2367,
+          "prototypes": 15,
+          "instructions": 239,
+          "structural_anomalies": []
+        },
+        "76": {
+          "name": "类_地图物品类_.lua",
+          "sha256": "54a46868a6f9f23821df4ccdc6b1dfd8dca663f7fd8b1a9b9b272e2664df39b8",
+          "bytes": 11261,
+          "prototypes": 8,
+          "instructions": 1524,
+          "structural_anomalies": []
+        },
+        "78": {
+          "name": "扩展_富文本框_.lua",
+          "sha256": "a399bb8e3ec3a24a25ab23cac7c85792ec9b585bc89b504bc41c7b69eb2c5b10",
+          "bytes": 48729,
+          "prototypes": 11,
+          "instructions": 6795,
+          "structural_anomalies": []
+        },
+        "80": {
+          "name": "扩展_控件_树形框_.lua",
+          "sha256": "0302b851e3cc02a7485e195e881cb4f9a65340f61e8d9e6c7446dcc8ecb91db6",
+          "bytes": 17021,
+          "prototypes": 14,
+          "instructions": 2230,
+          "structural_anomalies": []
+        },
+        "82": {
+          "name": "扩展_控件_富文本框_.lua",
+          "sha256": "9974aaf0d9c0b3fa374c7035dddb5327c7d0ece31985b0af7b00ae60d057a0d3",
+          "bytes": 49140,
+          "prototypes": 21,
+          "instructions": 6660,
+          "structural_anomalies": []
+        },
+        "84": {
+          "name": "main",
+          "sha256": "8640323fbf7a3244559234e788e51cf2be1a53bbfff8a9e1bd78001e372ba0a7",
+          "bytes": 10989,
+          "prototypes": 19,
+          "instructions": 1329,
+          "structural_anomalies": []
+        }
+      },
+      "module_count": 42,
+      "prototype_count": 24137,
+      "instruction_count": 1983557
+    },
+    "candidate": {
+      "path": "D:\\guimeng_patch\\maintenance\\game_v393.res",
+      "sha256": "4ff3acb99e3b5af68b12cb80569514f10854b4a3214445ffa06fb6f91b0936c9",
+      "modules": {
+        "2": {
+          "name": "engine.emlib",
+          "sha256": "0a47a03aa769536fef33257a173eea4ccc3c36de8ae8e93f080fca98693fe886",
+          "bytes": 63239,
+          "prototypes": 1,
+          "instructions": 49,
+          "structural_anomalies": []
+        },
+        "4": {
+          "name": "emhelp.emlib",
+          "sha256": "5daa868761973b4252582d526bd6740b38a0468a6914e26aea3ae7ae51b1c9fb",
+          "bytes": 4644,
+          "prototypes": 1,
+          "instructions": 5,
+          "structural_anomalies": []
+        },
+        "6": {
+          "name": "bass.emlib",
+          "sha256": "19a9223a3ea4981d8faf551f80ed6d677bbc3dccae309bc0493fd25fdd238bde",
+          "bytes": 3881,
+          "prototypes": 1,
+          "instructions": 5,
+          "structural_anomalies": []
+        },
+        "8": {
+          "name": "sqlite3.emlib",
+          "sha256": "cd78c23f1fbb14c1d26cd9900140b283bbe92f2ecac246da584bdd3bb0195e57",
+          "bytes": 4097,
+          "prototypes": 1,
+          "instructions": 5,
+          "structural_anomalies": []
+        },
+        "10": {
+          "name": "plug",
+          "sha256": "f42082cd9c82de8266b842771cc52b67add1fef65d2f87fb9070938fe9d8f00f",
+          "bytes": 29969,
+          "prototypes": 44,
+          "instructions": 3896,
+          "structural_anomalies": []
+        },
+        "12": {
+          "name": "数据库.lua",
+          "sha256": "94387a27f53894a7c37d287590b96c3cbe35d1c202861a03567f71e68caf675d",
+          "bytes": 17949822,
+          "prototypes": 22240,
+          "instructions": 1791214,
+          "structural_anomalies": []
+        },
+        "14": {
+          "name": "Sys.lua",
+          "sha256": "20688b72e07a2abff7e57c74adb20802cc25b6f3d8af8a41c82eb725bd4abb9c",
+          "bytes": 1075302,
+          "prototypes": 783,
+          "instructions": 49907,
+          "structural_anomalies": []
+        },
+        "16": {
+          "name": "engine_.lua",
+          "sha256": "97a238f7494138cf73b674cb4eb83d2d21bfb2e0cbc2d0581ffe2ed4197c652b",
+          "bytes": 30128,
+          "prototypes": 100,
+          "instructions": 3628,
+          "structural_anomalies": []
+        },
+        "18": {
+          "name": "easing_.lua",
+          "sha256": "e1ff33e2f4450c2692f373b983656220df1c146a650149eed8444f01f44b63e3",
+          "bytes": 7860,
+          "prototypes": 42,
+          "instructions": 920,
+          "structural_anomalies": []
+        },
+        "20": {
+          "name": "D2D_资源包_.lua",
+          "sha256": "4111f08f3b3e54f12a570fe37fe80b0b20b21e9b91da085aa3a197e7608248c7",
+          "bytes": 35740,
+          "prototypes": 30,
+          "instructions": 4948,
+          "structural_anomalies": []
+        },
+        "22": {
+          "name": "类_事件_.lua",
+          "sha256": "c8508e422fe4d52351b104f20e917878bda125570f46851720880860cca4eb2b",
+          "bytes": 195444,
+          "prototypes": 123,
+          "instructions": 26834,
+          "structural_anomalies": []
+        },
+        "24": {
+          "name": "类_地图_.lua",
+          "sha256": "99563d53452948ba257b29caca290c322afd983db2a96898962977eeddb20cd5",
+          "bytes": 63328,
+          "prototypes": 51,
+          "instructions": 8126,
+          "structural_anomalies": []
+        },
+        "26": {
+          "name": "类_主角_.lua",
+          "sha256": "30f2e01c55b84cd0ab43a9d6c8f3a047e3e207561019fadec502061cb5172eca",
+          "bytes": 182545,
+          "prototypes": 109,
+          "instructions": 24569,
+          "structural_anomalies": []
+        },
+        "28": {
+          "name": "类_网络联机_.lua",
+          "sha256": "e79bb86ca948f32bd5ec12a0e03f58225273a28cd6ea257ff6a5c4f71854c1c1",
+          "bytes": 4998,
+          "prototypes": 4,
+          "instructions": 682,
+          "structural_anomalies": []
+        },
+        "30": {
+          "name": "公共方法_.lua",
+          "sha256": "5896f03d9847569468b61d3588c9ba7127a3e4d13ab17bf2369572e74332537d",
+          "bytes": 72933,
+          "prototypes": 194,
+          "instructions": 9781,
+          "structural_anomalies": []
+        },
+        "32": {
+          "name": "类_精灵文字_.lua",
+          "sha256": "14f76315c80e9038d960fe9faf048eb96a67582c8e65d2c14c0134ca3827d14a",
+          "bytes": 2115,
+          "prototypes": 4,
+          "instructions": 291,
+          "structural_anomalies": []
+        },
+        "34": {
+          "name": "类_格子_包裹格子_.lua",
+          "sha256": "a196dbe491dc8f0bc23aae589359b8c02592bf98e83b6c7dba6937cf66bf1d5a",
+          "bytes": 26441,
+          "prototypes": 34,
+          "instructions": 3429,
+          "structural_anomalies": []
+        },
+        "36": {
+          "name": "类_格子_技能格子_.lua",
+          "sha256": "24d55f0b08c3525d84f9db4494ce47a0b4055fb6ac4492da819cad6e25950208",
+          "bytes": 17800,
+          "prototypes": 14,
+          "instructions": 2647,
+          "structural_anomalies": []
+        },
+        "38": {
+          "name": "类_格子_商品格子_.lua",
+          "sha256": "8279a7903bb283525da967f0d2ca0713aa77634c4e75e29784160d92d7b267bd",
+          "bytes": 4951,
+          "prototypes": 12,
+          "instructions": 629,
+          "structural_anomalies": []
+        },
+        "40": {
+          "name": "类_BUFF图标类_.lua",
+          "sha256": "3bd5949d8891279a4fbd2e2f3a68210a42bde7e07302a2dde5ce587857d4c0d6",
+          "bytes": 23042,
+          "prototypes": 22,
+          "instructions": 3172,
+          "structural_anomalies": []
+        },
+        "42": {
+          "name": "类_屏幕特效类_.lua",
+          "sha256": "1769bece094b3beb4581f04095080401561a8fc1e9be9aeb76600285844d79a6",
+          "bytes": 10511,
+          "prototypes": 14,
+          "instructions": 1363,
+          "structural_anomalies": []
+        },
+        "44": {
+          "name": "类_信息提示框_.lua",
+          "sha256": "886f517a9de78e03e094dfa1096ecbcc02acb5a9075bef20b6bc3df340b89819",
+          "bytes": 5880,
+          "prototypes": 6,
+          "instructions": 837,
+          "structural_anomalies": []
+        },
+        "46": {
+          "name": "类_子弹类_.lua",
+          "sha256": "14407e738590c4293236ee44f67e6fa9287c656711638983f862f00735e9ca50",
+          "bytes": 12765,
+          "prototypes": 9,
+          "instructions": 1739,
+          "structural_anomalies": []
+        },
+        "48": {
+          "name": "类_窗口_基础_.lua",
+          "sha256": "beaf4c8dd654ad384c9590c9c6375d3c584c88b7add7c701cb646e20955d0d93",
+          "bytes": 92832,
+          "prototypes": 45,
+          "instructions": 12877,
+          "structural_anomalies": []
+        },
+        "50": {
+          "name": "扩展_气泡提示_.lua",
+          "sha256": "cc7d7adf192380da59fd48cdf1b7c2ceee0d58ac8e4c1961a07ceaecab53f2ab",
+          "bytes": 5864,
+          "prototypes": 15,
+          "instructions": 743,
+          "structural_anomalies": []
+        },
+        "52": {
+          "name": "类_丰富文本_.lua",
+          "sha256": "cbce03cb31b693a0a9b6002b4767b91bbec65306dd9a07e4a7c6b413dfe25e57",
+          "bytes": 30022,
+          "prototypes": 9,
+          "instructions": 4040,
+          "structural_anomalies": []
+        },
+        "54": {
+          "name": "类_鼠标_.lua",
+          "sha256": "5d8623064cf9de320658016f9fc27b28c68227a3d4c768fa3b6fa932c3e0dedf",
+          "bytes": 2134,
+          "prototypes": 6,
+          "instructions": 280,
+          "structural_anomalies": []
+        },
+        "56": {
+          "name": "类_图形文字_.lua",
+          "sha256": "e9c6a920bd59aed4ef468cadbcf926e1401a4ab0dae862f0cac50da8ec94afea",
+          "bytes": 13016,
+          "prototypes": 17,
+          "instructions": 1818,
+          "structural_anomalies": []
+        },
+        "58": {
+          "name": "类_轻动画_.lua",
+          "sha256": "35670bedac2834423740c9ff4757b5b871a7ef5ce3e18eb26a34f14bed0c6752",
+          "bytes": 4758,
+          "prototypes": 11,
+          "instructions": 607,
+          "structural_anomalies": []
+        },
+        "60": {
+          "name": "扩展_控件_选择框_.lua",
+          "sha256": "a75b239f41d6fb96ffa274879343b8e8ebbd4ae8ee9f58f13bc29eb676b563ca",
+          "bytes": 3362,
+          "prototypes": 12,
+          "instructions": 401,
+          "structural_anomalies": []
+        },
+        "62": {
+          "name": "扩展_控件_单图按钮_.lua",
+          "sha256": "f04acc6a274dad8d32d9c1eca5fca24a9b93f33872071e7321676a4d5bb7df18",
+          "bytes": 7799,
+          "prototypes": 13,
+          "instructions": 1139,
+          "structural_anomalies": []
+        },
+        "64": {
+          "name": "扩展_控件_滑动条_.lua",
+          "sha256": "ef0457430aaa23f65693178e7409276916ec2b8d7d431648836ae06f93bce0d4",
+          "bytes": 5221,
+          "prototypes": 9,
+          "instructions": 719,
+          "structural_anomalies": []
+        },
+        "66": {
+          "name": "扩展_控件_三层按钮_.lua",
+          "sha256": "993ee69c7fb74eac39fa94f73cd60232c90d80537fd1b0c456e7e9ea345da6b4",
+          "bytes": 5258,
+          "prototypes": 15,
+          "instructions": 693,
+          "structural_anomalies": []
+        },
+        "68": {
+          "name": "扩展_控件_丰富文本框_.lua",
+          "sha256": "39ef982b2b51770abfd100f7a6ef25baf910f9993aececc0c3f3da4296d53320",
+          "bytes": 62450,
+          "prototypes": 29,
+          "instructions": 8583,
+          "structural_anomalies": []
+        },
+        "70": {
+          "name": "扩展_控件_列表框_.lua",
+          "sha256": "d477f5f445960fcfafec5de2c724be3542ace04dfa37fca1e029a22999cf2f62",
+          "bytes": 22841,
+          "prototypes": 22,
+          "instructions": 3149,
+          "structural_anomalies": []
+        },
+        "72": {
+          "name": "扩展_控件_标签_.lua",
+          "sha256": "cac2d522b6d2050ba115aab8116cd71e5cdd6bee07ed5ff39f08afa7415f90f4",
+          "bytes": 4702,
+          "prototypes": 7,
+          "instructions": 602,
+          "structural_anomalies": []
+        },
+        "74": {
+          "name": "扩展_控件_输入框_.lua",
+          "sha256": "c2999ad62e986478bb55b3d1f0904cf6bce04f592c8addee5e54cfcab14014a2",
+          "bytes": 2367,
+          "prototypes": 15,
+          "instructions": 239,
+          "structural_anomalies": []
+        },
+        "76": {
+          "name": "类_地图物品类_.lua",
+          "sha256": "9a2111b0c5266d3abcb748e31470b14867303429f26c2429250bdcaab52e4331",
+          "bytes": 11261,
+          "prototypes": 8,
+          "instructions": 1524,
+          "structural_anomalies": []
+        },
+        "78": {
+          "name": "扩展_富文本框_.lua",
+          "sha256": "a399bb8e3ec3a24a25ab23cac7c85792ec9b585bc89b504bc41c7b69eb2c5b10",
+          "bytes": 48729,
+          "prototypes": 11,
+          "instructions": 6795,
+          "structural_anomalies": []
+        },
+        "80": {
+          "name": "扩展_控件_树形框_.lua",
+          "sha256": "0302b851e3cc02a7485e195e881cb4f9a65340f61e8d9e6c7446dcc8ecb91db6",
+          "bytes": 17021,
+          "prototypes": 14,
+          "instructions": 2230,
+          "structural_anomalies": []
+        },
+        "82": {
+          "name": "扩展_控件_富文本框_.lua",
+          "sha256": "9974aaf0d9c0b3fa374c7035dddb5327c7d0ece31985b0af7b00ae60d057a0d3",
+          "bytes": 49140,
+          "prototypes": 21,
+          "instructions": 6660,
+          "structural_anomalies": []
+        },
+        "84": {
+          "name": "main",
+          "sha256": "8640323fbf7a3244559234e788e51cf2be1a53bbfff8a9e1bd78001e372ba0a7",
+          "bytes": 10989,
+          "prototypes": 19,
+          "instructions": 1329,
+          "structural_anomalies": []
+        }
+      },
+      "module_count": 42,
+      "prototype_count": 24137,
+      "instruction_count": 1993104
+    }
+  },
+  "consecutive_changes": {
+    "installed": {
+      "same": [
+        2,
+        4,
+        6,
+        8,
+        16,
+        18,
+        20,
+        28,
+        32,
+        38,
+        42,
+        46,
+        50,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        80,
+        82,
+        84
+      ],
+      "changed": [
+        10,
+        12,
+        14,
+        22,
+        24,
+        26,
+        30,
+        34,
+        36,
+        40,
+        44,
+        48,
+        52,
+        76,
+        78
+      ],
+      "added": [],
+      "removed": []
+    },
+    "candidate": {
+      "same": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        16,
+        18,
+        20,
+        24,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        78,
+        80,
+        82,
+        84
+      ],
+      "changed": [
+        12,
+        14,
+        22,
+        26,
+        76
+      ],
+      "added": [],
+      "removed": []
+    }
+  },
+  "native_inventory": [
+    {
+      "file": "归梦.exe",
+      "same_as_original": true,
+      "installed_bytes": 26624,
+      "installed_sha256": "71f78a7e9459b14e61fdc13a7fc3c7abbfe26846b80adde7b96cb0d18f176970",
+      "original_pe_header": {
+        "machine": "0x014c",
+        "sections": 5,
+        "imported_libraries": [
+          "KERNEL32.dll",
+          "VCRUNTIME140.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll"
+        ]
+      }
+    },
+    {
+      "file": "game.bin",
+      "same_as_original": true,
+      "installed_bytes": 1850295,
+      "installed_sha256": "9365720683bb345a4c47df2dbe5087fc2b29333c58da626acb283506dda6f0f3",
+      "original_pe_header": {
+        "machine": "0x014c",
+        "sections": 5,
+        "imported_libraries": [
+          "KERNEL32.dll",
+          "USER32.dll",
+          "WS2_32.dll",
+          "iphlpapi.dll",
+          "SHLWAPI.dll",
+          "VERSION.dll",
+          "GDI32.dll",
+          "ADVAPI32.dll",
+          "SHELL32.dll",
+          "ole32.dll",
+          "OLEAUT32.dll",
+          "PSAPI.DLL",
+          "MSIMG32.dll",
+          "ATL.DLL",
+          "icmp.dll",
+          "WINSPOOL.DRV",
+          "COMCTL32.dll"
+        ]
+      }
+    },
+    {
+      "file": "game.dat",
+      "same_as_original": true,
+      "installed_bytes": 978944,
+      "installed_sha256": "ef75d04359a5644e35c180576459680b9334e365a2626a088a1e128f50054f5b",
+      "original_pe_header": {
+        "machine": "0x014c",
+        "sections": 4,
+        "imported_libraries": [
+          "KERNEL32.dll",
+          "USER32.dll",
+          "WS2_32.dll",
+          "iphlpapi.dll",
+          "SHLWAPI.dll",
+          "VERSION.dll",
+          "GDI32.dll",
+          "ADVAPI32.dll",
+          "SHELL32.dll",
+          "ole32.dll",
+          "OLEAUT32.dll",
+          "PSAPI.DLL",
+          "MSIMG32.dll",
+          "ATL.DLL",
+          "icmp.dll",
+          "WINSPOOL.DRV",
+          "COMCTL32.dll"
+        ]
+      }
+    },
+    {
+      "file": "Lib/bass.dll",
+      "same_as_original": true,
+      "installed_bytes": 93240,
+      "installed_sha256": "0bd42c13dd0a5c881e80f161f7548b093c4fd99a747c13568af983e2c76cd71a",
+      "original_pe_header": {
+        "machine": "0x014c",
+        "sections": 4,
+        "imported_libraries": [
+          "KERNEL32.dll",
+          "USER32.dll",
+          "ole32.dll",
+          "WINMM.dll",
+          "MSACM32.dll",
+          "MSVCRT.dll"
+        ]
+      }
+    },
+    {
+      "file": "Lib/GfxLib_x.dll",
+      "same_as_original": true,
+      "installed_bytes": 278528,
+      "installed_sha256": "c5a88e1ab82d141cb3d7fe0336bad76cc4b19bf44697f4937ec9c9e5c35b6388",
+      "original_pe_header": {
+        "machine": "0x014c",
+        "sections": 3,
+        "imported_libraries": [
+          "KERNEL32.DLL",
+          "ADVAPI32.dll",
+          "AVIFIL32.dll",
+          "d3d8.dll",
+          "GDI32.dll",
+          "IMM32.dll",
+          "ole32.dll",
+          "OLEAUT32.dll",
+          "SHELL32.dll",
+          "USER32.dll",
+          "WINMM.dll"
+        ]
+      }
+    },
+    {
+      "file": "Lib/libzplay.dll",
+      "same_as_original": true,
+      "installed_bytes": 702464,
+      "installed_sha256": "7609ba9fc587281988d81deb49038882935d94501f0154c6c8f89db7f8fe64c1",
+      "original_pe_header": {
+        "machine": "0x014c",
+        "sections": 3,
+        "imported_libraries": [
+          "KERNEL32.DLL",
+          "GDI32.dll",
+          "USER32.dll",
+          "WINMM.dll"
+        ]
+      }
+    },
+    {
+      "file": "Lib/LScript.dll",
+      "same_as_original": true,
+      "installed_bytes": 337920,
+      "installed_sha256": "ea26f00e4f607fd02603b977d27a0b1f5ce7a3c0e4c875d65e0839b9bbc72337",
+      "original_pe_header": {
+        "machine": "0x014c",
+        "sections": 5,
+        "imported_libraries": [
+          "MSVCR90.dll",
+          "KERNEL32.dll"
+        ]
+      }
+    },
+    {
+      "file": "Lib/zlibwapi.dll",
+      "same_as_original": true,
+      "installed_bytes": 86528,
+      "installed_sha256": "0400ffc808a067256e80b6be4e27402ae526f7202caf89794a38c974de8c9e45",
+      "original_pe_header": {
+        "machine": "0x014c",
+        "sections": 5,
+        "imported_libraries": [
+          "KERNEL32.dll",
+          "MSVCR100.dll"
+        ]
+      }
+    }
+  ],
+  "luajit_loaded": true,
+  "scope_notes": [
+    "原版文件匹配最早维护记录的已知 SHA-256。对三份资源全部脚本模块做了 LuaJIT 2.0 加载、原型树、指令、分支、字符串与数值常量及子原型索引核查。",
+    "对照已安装版相对原版修改的 15 个模块。逐条追踪涉及本次修复的原生事件分发、地面物品拾取、自动出售、白装判定、快存快照与封盘恢复。其他模块的结构检查不等同于逐函数行为覆盖。",
+    "启动器、game.bin、game.dat 和 5 个 DLL 均为与原版相同的 PE 二进制。核对架构、引入库、哈希和脚本调用边界，维护目录没有对应引擎源码。",
+    "单人游戏，性能对照以一个角色及其佣兵的正常存取路径为基准。多开竞争、图形渲染与长时间战斗仍需独立验证。"
+  ],
+  "verified_findings": [
+    {
+      "id": 1,
+      "priority": "必须修",
+      "flow": "原版地面物品拾取及补丁自动出售",
+      "entry": "原版 76/1、正式版 76/2、当前 14/424 和 run_range_pickup",
+      "problem": "已注册的拾取回调执行异常时，真实 xpcall 返回 false，旧流程仍可入包或发放金币并移除地面物品。",
+      "fix": "显式 false 停止该次操作，nil 的无回调情形仍正常处理，回调主动拒绝也继续生效。",
+      "verified": "原版和候选旧版复现。使用实际原生分发，修复版验证异常、主动拒绝、成功、无回调，以及两剧情的范围出售。"
+    },
+    {
+      "id": 2,
+      "priority": "必须修",
+      "flow": "绿色拾取出售白装",
+      "entry": "check_plain_white_equip_v333",
+      "problem": "v1.392 新生成的普通白装携带档位显示标记，属性全同模板也会被判断为非白板。",
+      "fix": "属性比对忽略该显示标记，现有装备词条、附魔、不可售和属性保护依然检查。",
+      "verified": "白装标记存在时旧版拾取，新版出售。带一条实际词条的装备仍只拾取。"
+    },
+    {
+      "id": 3,
+      "priority": "性能",
+      "flow": "自动快存快照",
+      "entry": "wal_project_item / wal_freeze_snapshot",
+      "problem": "即使道具属性和附加树已经复制，冻结阶段仍重复分配和遍历同一个普通道具记录。",
+      "fix": "重用已完全脱离运行态且只含可序列化字段的整条记录。有代理包装、未冻结子表或非序列化字段时走既有复制路径。",
+      "verified": "240 件物品的 LuaJIT 受控投影与冻结对照。验证内容完全一致、代理与函数字段的保守回退、来源改动隔离、A/B 快存回读、封盘和失效代恢复。"
+    },
+    {
+      "id": 4,
+      "priority": "代码精简",
+      "flow": "批量出售和元素属性取得",
+      "entry": "range_pickup / current",
+      "problem": "批量处理每件道具都新建相同的字段清单。元素计算有现成属性表时，Lua 的 and/or 表达式仍会查找角色。",
+      "fix": "每次加载建立一次字段清单。只有调用方没有传入属性时才查询角色。",
+      "verified": "两剧情拾取与出售回归，以及原生属性出口、弱点与抗性、换武器和施毒回归。"
+    }
+  ],
+  "windows_v391_baseline_log": {
+    "rounds": 11,
+    "control_fallback_rounds": 11,
+    "metrics": {
+      "peak_ms": {
+        "median": 26.185,
+        "max": 86.764
+      },
+      "capture_ms": {
+        "median": 26.185,
+        "max": 86.764
+      },
+      "bag_audit_ms": {
+        "median": 14.251,
+        "max": 33.184
+      },
+      "control_copy_ms": {
+        "median": 7.264,
+        "max": 22.723
+      },
+      "commit_frame_ms": {
+        "median": 6.479,
+        "max": 14.349
+      },
+      "marker_flush_ms": {
+        "median": 4.156,
+        "max": 12.411
+      },
+      "interval_ms": {
+        "median": 3189.961,
+        "max": 3680.865
+      }
+    },
+    "window_local": "2026-12-02 23:11:22 to 23:17:55"
+  },
+  "controlled_wal_projection_benchmark": {
+    "items": 240,
+    "comparison": [
+      "v1.392",
+      "v1.393"
+    ],
+    "rounds": 7,
+    "iterations_per_round": 60,
+    "median_cpu_ms": [
+      1.183,
+      0.633
+    ],
+    "allocated_kib_per_projection": [
+      453.9,
+      266.4
+    ],
+    "measurement_scope": "道具投影与快照冻结片段的合计。使用原生 LuaJIT 2.0、固定内容与交替测量顺序。不代表完整游戏帧或磁盘落盘耗时。"
+  },
+  "real_save_copy_roundtrip": {
+    "source": "已安装 v1.391 的档案副本",
+    "compare_versions": [
+      "v1.391",
+      "v1.393"
+    ],
+    "recovered_sections_equal": 11,
+    "formal_files_hashed_unchanged": 7
+  },
+  "remaining": [
+    "详细分析每一条原版任务分支、每一种 NPC 事件及全地图实战，需要相应可执行场景。结构检查和逐条业务验证覆盖范围不同。",
+    "未经客户端确认的渲染、网络时序和其他闭源引擎分支不作行为正确判定。",
+    "快存采集仍主要耗在背包验签与保守快照。该段正式日志 11 次均走控件兼容分支。保留校验和每三秒计划，当前没有放宽代理与存档判断以换取提速。",
+    "候选版启动实测和整局帧耗时没有通过。正式目录暂保留 v1.391。"
+  ],
+  "candidate_base": "v1.392",
+  "validation": {
+    "version": "v1.393",
+    "sha256": "4ff3acb99e3b5af68b12cb80569514f10854b4a3214445ffa06fb6f91b0936c9",
+    "bytes": 3280220,
+    "changed_modules": [
+      12,
+      14,
+      22,
+      26,
+      76
+    ],
+    "native_luajit_run": true,
+    "full_windows_game_run": false,
+    "scope": "native prototype loading, affix generator and status hooks with controlled engine inputs, element damage, inventory authentication, pickup and A/B persistence"
+  },
+  "deployment": {
+    "installed": false,
+    "official_local_version": "v1.391"
+  },
+  "windows_startup": {
+    "candidate": "v1.393",
+    "result": "2026-12-02 23:30:45 隔离客户端在 D2D 读取 Dat/-1485248708.img 时退出。",
+    "control": "同一隔离环境的 v1.391 在前轮也报同一图片。原版的本轮独立启动未写出新错误日志，不能据此判定哪里退出。",
+    "interactive_gameplay_completed": false
+  },
+  "build_command": "python maintenance/patch_v393.py",
+  "test_command": "python maintenance/test_v393.py --stock <original-game.res> --runtime <LuaJIT-2.0-runner>",
+  "additional_baseline_regressions": {
+    "v1.389_native_skill_learning_and_protection": "passed",
+    "v1.391_pickup_tooltip_and_alt": "passed"
+  }
+}
