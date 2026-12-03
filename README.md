@@ -1,6 +1,18 @@
 # 归梦维护下载
 
-## 最新下载 · v1.409
+## 最新下载 · v1.410
+
+「来世续缘」自动和 Alt 拾取范围为 23×23。物品落地满 2 秒即可参与自动拾取或出售，已到期的物品合批处理。Alt 仍可立即拾取。 [源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.410.md)
+
+- [玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.410.zip)
+- [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.410_maintenance.zip)
+- [SHA-256 校验值](checksums_v410.json)
+
+两个包均为免密码的普通 ZIP。
+
+## 历史下载
+
+### v1.409
 
 「来世续缘」怪物掉落按原顺序查找所需落点，蓝档逐件检查后合并普通金币入账。累计包含寄存器空洞修复、攻击元素强化显示、仓库空位修复、19×19 拾取范围和 2.7 秒自动拾取。 [源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.409.md)
 
@@ -10,7 +22,6 @@
 
 两个包均为免密码的普通 ZIP。
 
-## 历史下载
 
 ### v1.404
 
