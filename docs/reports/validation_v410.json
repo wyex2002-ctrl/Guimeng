@@ -1,0 +1,25 @@
+{
+  "version": "v1.410",
+  "date": "2026-12-04",
+  "baseline": "v1.409",
+  "baseline_sha256": "07d3d81ac56147617a62d672d953cc5f7b31c6faf0a3c98a59f4695db1e5b2fd",
+  "sha256": "95aa149cc57f1a613b7c13ea47efaac866dee02e0abbd3b3461f2242275f0491",
+  "bytes": 3298016,
+  "native_runtime": "Windows x86 game LuaJIT 2.0.4, default and hotloop=1/hotexit=1 modes",
+  "pickup_radius_tiles": 11,
+  "minimum_ground_age_ms": 2000,
+  "checks": [
+    "Original native landing and immediate positioning code in modules 76/5 and 76/1, plus call-frame flow checks",
+    "Strict 1999/2000 ms boundary, independent landing times, and same-frame batching without a 2.7-second tick",
+    "23-by-23 limits, idle without scans, movement into range, pause, full inventory retry, map change, immediate Alt and other story radius",
+    "All three pickup modes, item protections and v1.409 batched blue-mode credits",
+    "Signed database resource and original 3000 ms save setting"
+  ],
+  "scope": "Native code fixtures with a controlled engine clock and ground objects. No full-game visual run.",
+  "deployment": {
+    "path": "D:/guimeng2.26/Lib/game.res",
+    "backup": "D:/guimeng2.26/Lib/game.res.v1.409.bak",
+    "unchanged_save_files": 6
+  },
+  "all_passed": true
+}

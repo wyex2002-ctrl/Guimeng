@@ -242,6 +242,7 @@
     "docs/reports/validation_v407.json",
     "docs/reports/validation_v408.json",
     "docs/reports/validation_v409.json",
+    "docs/reports/validation_v410.json",
     "docs/reports/verification_v177_20261113.json",
     "docs/v1.379.md",
     "docs/v1.382.md",
@@ -252,6 +253,7 @@
     "docs/v1.402.md",
     "docs/v1.404.md",
     "docs/v1.409.md",
+    "docs/v1.410.md",
     "docs/专项维护参考.md",
     "docs/仓库整理记录.md",
     "docs/佣兵与召唤物等待动画_v262.md",
@@ -1012,7 +1014,9 @@
     "maintenance/patch_v407.py",
     "maintenance/patch_v408.py",
     "maintenance/patch_v409.py",
+    "maintenance/patch_v410.py",
     "maintenance/performance_regression_v184.lua",
+    "maintenance/pickup_landing_v410.lua",
     "maintenance/pickup_options_v242.ljbc",
     "maintenance/pickup_options_v242.lua",
     "maintenance/pickup_regression_v242.lua",
@@ -1217,6 +1221,7 @@
     "maintenance/player_changes_v402.json",
     "maintenance/player_changes_v404.json",
     "maintenance/player_changes_v409.json",
+    "maintenance/player_changes_v410.json",
     "maintenance/poison_powder_v282.ljbc",
     "maintenance/poison_powder_v282.lua",
     "maintenance/poison_powder_v291.ljbc",
@@ -1629,6 +1634,7 @@
     "maintenance/verify_v407.py",
     "maintenance/verify_v408.py",
     "maintenance/verify_v409.py",
+    "maintenance/verify_v410.py",
     "maintenance/wal_finish_v376.lua",
     "maintenance/wal_perf_v375.lua",
     "maintenance/wal_regression_v375.lua",
@@ -1761,19 +1767,19 @@
     "docs/reports/build_v352.json",
     "docs/reports/validation_v352.json"
   ],
-  "version": "v1.409",
-  "current_version": "v1.409",
-  "game_res": "maintenance/game_v409.res",
-  "game_res_sha256": "07d3d81ac56147617a62d672d953cc5f7b31c6faf0a3c98a59f4695db1e5b2fd",
-  "game_res_bytes": 3296382,
-  "runtime": "maintenance/game_v409.res",
-  "patch_script": "maintenance/patch_v409.py",
-  "test_script": "maintenance/verify_v409.py",
+  "version": "v1.410",
+  "current_version": "v1.410",
+  "game_res": "maintenance/game_v410.res",
+  "game_res_sha256": "95aa149cc57f1a613b7c13ea47efaac866dee02e0abbd3b3461f2242275f0491",
+  "game_res_bytes": 3298016,
+  "runtime": "maintenance/game_v410.res",
+  "patch_script": "maintenance/patch_v410.py",
+  "test_script": "maintenance/verify_v410.py",
   "package_script": "maintenance/package_player.py",
-  "latest_version": "v1.409",
-  "latest_sha256": "07d3d81ac56147617a62d672d953cc5f7b31c6faf0a3c98a59f4695db1e5b2fd",
-  "latest_bytes": 3296382,
-  "github_download_version": "v1.409",
+  "latest_version": "v1.410",
+  "latest_sha256": "95aa149cc57f1a613b7c13ea47efaac866dee02e0abbd3b3461f2242275f0491",
+  "latest_bytes": 3298016,
+  "github_download_version": "v1.410",
   "release_inputs": [
     "maintenance/game_v371.res",
     "maintenance/game_v372.res",
@@ -1802,8 +1808,8 @@
     "maintenance/game_v399_test.res",
     "maintenance/game_v402_test.res",
     "maintenance/game_v404_test.res",
-    "maintenance/game_v408.res",
-    "maintenance/game_v409.res"
+    "maintenance/game_v409.res",
+    "maintenance/game_v410.res"
   ],
   "engineering_candidate": {
     "status": "historical",
@@ -1816,20 +1822,20 @@
     "validation_report": "docs/reports/audit_v393.json"
   },
   "testing_build": {
-    "version": "v1.409",
-    "base_game_res": "maintenance/game_v408.res",
-    "game_res": "maintenance/game_v409.res",
-    "patch_script": "maintenance/patch_v409.py",
-    "test_script": "maintenance/verify_v409.py",
+    "version": "v1.410",
+    "base_game_res": "maintenance/game_v409.res",
+    "game_res": "maintenance/game_v410.res",
+    "patch_script": "maintenance/patch_v410.py",
+    "test_script": "maintenance/verify_v410.py",
     "sources": [
-      "maintenance/drop_sales_v409.lua",
+      "maintenance/pickup_landing_v410.lua",
       "maintenance/wal_regression_v375.lua",
-      "maintenance/register_gaps_v406.py"
+      "maintenance/pickup_regression_v384.lua"
     ],
-    "validation_report": "docs/reports/validation_v409.json",
+    "validation_report": "docs/reports/validation_v410.json",
     "installed_to_official": true,
-    "sha256": "07d3d81ac56147617a62d672d953cc5f7b31c6faf0a3c98a59f4695db1e5b2fd"
+    "sha256": "95aa149cc57f1a613b7c13ea47efaac866dee02e0abbd3b3461f2242275f0491"
   },
   "runtime_location": "Embedded runtime, module 14 prototype 781",
-  "validation_report": "docs/reports/validation_v409.json"
+  "validation_report": "docs/reports/validation_v410.json"
 }
