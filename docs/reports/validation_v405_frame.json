@@ -1,0 +1,304 @@
+{
+  "baseline": "f174b1813373ffd03f52a5de91090abf623cd18ab3c23b62292a13515cf54b15",
+  "candidate": "34bdee1531403d120a77b6afbf58e5ef3d90ed52d1ee65ba83e9f88b2dd404bd",
+  "frame_prefix_probes": [
+    "FRAME_ABI_PASS\tnormal\tLuaJIT 2.0.4",
+    "FRAME_ABI_PASS\thot\tLuaJIT 2.0.4"
+  ],
+  "modules": {
+    "2": {
+      "protos": 1,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "4": {
+      "protos": 1,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "6": {
+      "protos": 1,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "8": {
+      "protos": 1,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "10": {
+      "protos": 44,
+      "call_sites": 24,
+      "jmp_a0_sites": 7,
+      "protos_with_call_sites": 5
+    },
+    "12": {
+      "protos": 22240,
+      "call_sites": 5583,
+      "jmp_a0_sites": 25740,
+      "protos_with_call_sites": 1273
+    },
+    "14": {
+      "protos": 783,
+      "call_sites": 402,
+      "jmp_a0_sites": 140,
+      "protos_with_call_sites": 33
+    },
+    "16": {
+      "protos": 100,
+      "call_sites": 0,
+      "jmp_a0_sites": 3,
+      "protos_with_call_sites": 0
+    },
+    "18": {
+      "protos": 42,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "20": {
+      "protos": 30,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "22": {
+      "protos": 123,
+      "call_sites": 132,
+      "jmp_a0_sites": 75,
+      "protos_with_call_sites": 19
+    },
+    "24": {
+      "protos": 51,
+      "call_sites": 0,
+      "jmp_a0_sites": 1,
+      "protos_with_call_sites": 0
+    },
+    "26": {
+      "protos": 109,
+      "call_sites": 313,
+      "jmp_a0_sites": 56,
+      "protos_with_call_sites": 15
+    },
+    "28": {
+      "protos": 4,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "30": {
+      "protos": 194,
+      "call_sites": 43,
+      "jmp_a0_sites": 4,
+      "protos_with_call_sites": 5
+    },
+    "32": {
+      "protos": 4,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "34": {
+      "protos": 34,
+      "call_sites": 39,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 8
+    },
+    "36": {
+      "protos": 14,
+      "call_sites": 134,
+      "jmp_a0_sites": 6,
+      "protos_with_call_sites": 5
+    },
+    "38": {
+      "protos": 12,
+      "call_sites": 0,
+      "jmp_a0_sites": 1,
+      "protos_with_call_sites": 0
+    },
+    "40": {
+      "protos": 22,
+      "call_sites": 30,
+      "jmp_a0_sites": 15,
+      "protos_with_call_sites": 7
+    },
+    "42": {
+      "protos": 14,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "44": {
+      "protos": 6,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "46": {
+      "protos": 9,
+      "call_sites": 0,
+      "jmp_a0_sites": 42,
+      "protos_with_call_sites": 0
+    },
+    "48": {
+      "protos": 45,
+      "call_sites": 0,
+      "jmp_a0_sites": 42,
+      "protos_with_call_sites": 0
+    },
+    "50": {
+      "protos": 15,
+      "call_sites": 0,
+      "jmp_a0_sites": 10,
+      "protos_with_call_sites": 0
+    },
+    "52": {
+      "protos": 9,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "54": {
+      "protos": 6,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "56": {
+      "protos": 17,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "58": {
+      "protos": 11,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "60": {
+      "protos": 12,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "62": {
+      "protos": 13,
+      "call_sites": 0,
+      "jmp_a0_sites": 2,
+      "protos_with_call_sites": 0
+    },
+    "64": {
+      "protos": 9,
+      "call_sites": 0,
+      "jmp_a0_sites": 1,
+      "protos_with_call_sites": 0
+    },
+    "66": {
+      "protos": 15,
+      "call_sites": 0,
+      "jmp_a0_sites": 1,
+      "protos_with_call_sites": 0
+    },
+    "68": {
+      "protos": 29,
+      "call_sites": 0,
+      "jmp_a0_sites": 4,
+      "protos_with_call_sites": 0
+    },
+    "70": {
+      "protos": 22,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "72": {
+      "protos": 7,
+      "call_sites": 0,
+      "jmp_a0_sites": 1,
+      "protos_with_call_sites": 0
+    },
+    "74": {
+      "protos": 15,
+      "call_sites": 0,
+      "jmp_a0_sites": 1,
+      "protos_with_call_sites": 0
+    },
+    "76": {
+      "protos": 8,
+      "call_sites": 2,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 1
+    },
+    "78": {
+      "protos": 11,
+      "call_sites": 12,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 1
+    },
+    "80": {
+      "protos": 14,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "82": {
+      "protos": 21,
+      "call_sites": 0,
+      "jmp_a0_sites": 0,
+      "protos_with_call_sites": 0
+    },
+    "84": {
+      "protos": 19,
+      "call_sites": 0,
+      "jmp_a0_sites": 8,
+      "protos_with_call_sites": 0
+    }
+  },
+  "fixed_call_sites": [
+    "14/428:6",
+    "14/428:10"
+  ],
+  "scan_scope": "Possible statically uninitialized slots below CALL and raw JMP A=0. Candidates require local liveness review and are not runtime crash proof.",
+  "windows_return_ab": {
+    "tested_on": "2026-12-04 Asia/Tokyo",
+    "story": "来世续缘",
+    "difficulty": "困难",
+    "initial_signed_save_seq": 2981,
+    "initial_map": "骷髅洞穴",
+    "destination": "潘夜村落",
+    "test_rates_enabled_in_both": true,
+    "jit_enabled_in_both": true,
+    "baseline": {
+      "return_log": "06:17:24",
+      "last_sample": "06:17:43",
+      "flash_exit_observed": false,
+      "wal_seqs": [
+        3012,
+        3013
+      ]
+    },
+    "candidate": {
+      "return_log": "06:18:44",
+      "last_sample": "06:19:30",
+      "flash_exit_observed": false,
+      "wal_seqs": [
+        3000,
+        3001
+      ],
+      "return_autosave_interval_samples": 15,
+      "median_interval_ms": 3010.992
+    },
+    "interrupted_only_test_processes": true,
+    "both_base_dat_unchanged": true,
+    "candidate_windows_restart_recovered_map": "潘夜村落",
+    "truncated_latest_data_and_marker_fallback_on_copies": true,
+    "original_pet_follow_condition_recreated": false,
+    "formal_save_files_unchanged": 6,
+    "formal_game_resource_unchanged": true
+  }
+}

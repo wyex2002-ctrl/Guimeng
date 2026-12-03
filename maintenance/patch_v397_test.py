@@ -29,13 +29,15 @@ def edit_runtime(source):
 
 
 def build(output, *, base_path=BASE, base_sha=BASE_SHA, old=OLD, new=NEW, edit=edit_runtime,
-          edit_system=None, edit_core=None):
+          edit_system=None, edit_core=None, edit_database=None):
     base = base_path.read_bytes()
     assert sha256(base).hexdigest() == base_sha
     outer, modules = decode(base, (12, 14))
     database, system = modules[12], modules[14]
     original = outer.protos[0].gc(12)
     bump_versions(database, system, old, new)
+    if edit_database is not None:
+        edit_database(database)
     if edit_system is not None:
         edit_system(system)
     packet = module_packet(database)

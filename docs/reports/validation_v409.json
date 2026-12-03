@@ -1,0 +1,45 @@
+{
+  "version": "v1.409",
+  "date": "2026-12-04",
+  "baseline": "v1.408",
+  "baseline_sha256": "94a0f28be309b9a97cd38cf8dd2de22573670aea3f72f675b684bc4a4a131e89",
+  "sha256": "07d3d81ac56147617a62d672d953cc5f7b31c6faf0a3c98a59f4695db1e5b2fd",
+  "bytes": 3296382,
+  "native_runtime": "Windows x86 game LuaJIT 2.0.4, default and hotloop=1/hotexit=1 modes",
+  "terrain_calls": {
+    "24_drops_open": [
+      169,
+      24
+    ],
+    "80_drops_open": [
+      169,
+      80
+    ],
+    "100_drops_border": [
+      169,
+      169
+    ],
+    "32_drops_corridor": [
+      169,
+      169
+    ],
+    "21_drops_sealed": [
+      169,
+      169
+    ]
+  },
+  "checks": [
+    "Native drop function and spiral compared for the same item order, quantity, destination and both stories",
+    "100 approved blue-mode items call the native currency function once and still run 100 item callbacks",
+    "Protected and denied items, repeated references, per-item price rounding, entry sounds and native ledger amount checked",
+    "Ledger and item outcome checked after rejected credits, credits that throw after writing, and threshold-based group splitting",
+    "No new static call-frame gap in the modified drop function"
+  ],
+  "scope": "The latest recorded gameplay window did not identify a timed Boss drop. Comparison uses native LuaJIT functions with terrain, rendering and drop-object sinks controlled by the fixture.",
+  "deployment": {
+    "path": "D:/guimeng2.26/Lib/game.res",
+    "backup": "D:/guimeng2.26/Lib/game.res.v1.408.bak",
+    "unchanged_save_files": 6
+  },
+  "all_passed": true
+}

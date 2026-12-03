@@ -11,14 +11,15 @@ from test_v375 import embedded
 
 
 def verify(resource, runtime, *, base=BASE, old='1.396', new='1.397',
-           bonus_format='全属性攻击:+{bonus}', inactive_note='（武器无该元素）', format_tip=None):
+           bonus_format='全属性攻击:+{bonus}', inactive_note='（武器无该元素）', format_tip=None,
+           database_changes=(76, 22232), extra_checks=None):
     _, before, old_modules, _ = embedded(base, old)
     payload, after, modules, source = embedded(resource, new)
     assert [i for i in range(before.protos[0].nkgc)
             if before.protos[0].gc(i) != after.protos[0].gc(i)] == [12, 14]
     database = modules[12]
-    assert [p.idx for p, previous in zip(database.protos, old_modules[12].protos, strict=True)
-            if p.raw != previous.raw] == [76, 22232]
+    assert tuple(p.idx for p, previous in zip(database.protos, old_modules[12].protos, strict=True)
+                 if p.raw != previous.raw) == database_changes
     tree = trees(database)
     work = HERE / f'native_work/v{new.split(".")[-1]}-test'
     work.mkdir(parents=True, exist_ok=True)
@@ -57,6 +58,8 @@ def verify(resource, runtime, *, base=BASE, old='1.396', new='1.397',
         f"eq(tooltip('hero_7'),'{format_tip('幻', '幻影', 2, 0, False)}')",
         "print('PANEL_TOOLTIPS_PASS hero/merc 14 callbacks, active/inactive colors, original fallback')",
     ))
+    if extra_checks:
+        checks.append(extra_checks(work, old_modules, modules))
     (work / 'checks.lua').write_bytes('\n'.join([boot, fixture, *checks]).encode('gbk'))
     run([str(runtime.resolve()), 'checks.lua'], cwd=work, check=True)
 

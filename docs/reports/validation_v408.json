@@ -1,0 +1,24 @@
+{
+  "version": "v1.408",
+  "date": "2026-12-04",
+  "baseline": "v1.407",
+  "baseline_sha256": "4e4dbc62cab81d0f76dd0b3227526bb7a61df2940a11896cbe58ec8bbc00fd6b",
+  "sha256": "94a0f28be309b9a97cd38cf8dd2de22573670aea3f72f675b684bc4a4a131e89",
+  "bytes": 3294737,
+  "pickup_radius_tiles": 9,
+  "automatic_pickup_interval_ms": 2700,
+  "passed": [
+    "Game LuaJIT callback checks at 2699 and 2700 ms",
+    "Automatic and immediate Alt pickup at the new diagonal boundaries",
+    "Out-of-range rejection, map edge, all three pickup modes, full bag and original 前尘忆梦 range",
+    "Signed database resource, original three-second save interval and unchanged archive entries outside modules 12 and 14"
+  ],
+  "deployment": {
+    "path": "D:/guimeng2.26/Lib/game.res",
+    "backup": "D:/guimeng2.26/Lib/game.res.v1.407.bak",
+    "active_game_left_running": true,
+    "readable_save_related_files_unchanged": 4,
+    "busy_save_related_files_not_compared": 3,
+    "wrote_player_save_files": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "v1.407",
+  "date": "2026-12-04",
+  "baseline": "v1.406",
+  "baseline_sha256": "0327862c911abc39d3d5b353759eaed2f2af64d12bd42268db70ff0d0a73cd8d",
+  "sha256": "4e4dbc62cab81d0f76dd0b3227526bb7a61df2940a11896cbe58ec8bbc00fd6b",
+  "bytes": 3294754,
+  "native_runtime": "Windows x86 game LuaJIT 2.0.4",
+  "passed": [
+    "14 native element tooltips on hero and mercenary panels, including both enhancement states and the original 前尘忆梦 fallback",
+    "Equipment label generation, both old colon variants, repeated formatting, and placement next to ordinary attack and strong-element lines",
+    "Remote warehouse open and native title update for empty, partial, full, item removed, expanded and missing-control cases",
+    "Backpack and guild slots excluded from the normal warehouse count",
+    "No potential call-frame slot gap in the edited warehouse function",
+    "Signed database resource and unchanged archive entries outside modules 12 and 14"
+  ],
+  "warehouse_control": {
+    "baseline_empty": "0/20",
+    "candidate_empty": "20/20",
+    "candidate_four_items": "16/20",
+    "candidate_fully_expanded_empty": "100/100"
+  },
+  "deployment": {
+    "path": "D:/guimeng2.26/Lib/game.res",
+    "backup": "D:/guimeng2.26/Lib/game.res.v1.406.bak",
+    "active_formal_client_was_left_running": true,
+    "readable_save_related_files_unchanged": 4,
+    "unreadable_active_files": [".lock", ".wal.a", ".wal.b"],
+    "wrote_player_save_files": false
+  },
+  "scope": "Native callback tests and deployed resource verification. The running client was not relaunched for a full visual test."
+}

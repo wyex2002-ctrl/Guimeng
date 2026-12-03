@@ -1,0 +1,280 @@
+{
+  "baseline_sha256": "34bdee1531403d120a77b6afbf58e5ef3d90ed52d1ee65ba83e9f88b2dd404bd",
+  "sha256": "0327862c911abc39d3d5b353759eaed2f2af64d12bd42268db70ff0d0a73cd8d",
+  "bytes": 3294708,
+  "modules": 42,
+  "prototypes": 24137,
+  "calls_flagged_before": 9687,
+  "calls_flagged_after": 0,
+  "build_modules": {
+    "2": {
+      "protos": 1,
+      "remaining_calls": 0
+    },
+    "4": {
+      "protos": 1,
+      "remaining_calls": 0
+    },
+    "6": {
+      "protos": 1,
+      "remaining_calls": 0
+    },
+    "8": {
+      "protos": 1,
+      "remaining_calls": 0
+    },
+    "10": {
+      "protos": 44,
+      "remaining_calls": 0,
+      "repaired_protos": 2,
+      "padded_calls": 5,
+      "jump_boundaries": 0,
+      "compacted_calls": 0,
+      "inserted_instructions": 5
+    },
+    "12": {
+      "protos": 22240,
+      "remaining_calls": 0,
+      "repaired_protos": 1193,
+      "padded_calls": 4309,
+      "jump_boundaries": 2112,
+      "compacted_calls": 0,
+      "inserted_instructions": 4336
+    },
+    "14": {
+      "protos": 783,
+      "remaining_calls": 0,
+      "repaired_protos": 20,
+      "padded_calls": 217,
+      "jump_boundaries": 67,
+      "compacted_calls": 0,
+      "inserted_instructions": 291
+    },
+    "16": {
+      "protos": 100,
+      "remaining_calls": 0
+    },
+    "18": {
+      "protos": 42,
+      "remaining_calls": 0
+    },
+    "20": {
+      "protos": 30,
+      "remaining_calls": 0
+    },
+    "22": {
+      "protos": 123,
+      "repaired_protos": 22,
+      "padded_calls": 145,
+      "jump_boundaries": 20,
+      "compacted_calls": 0,
+      "inserted_instructions": 145,
+      "remaining_calls": 0
+    },
+    "24": {
+      "protos": 51,
+      "remaining_calls": 0
+    },
+    "26": {
+      "protos": 109,
+      "remaining_calls": 0,
+      "repaired_protos": 12,
+      "padded_calls": 129,
+      "jump_boundaries": 22,
+      "compacted_calls": 0,
+      "inserted_instructions": 164
+    },
+    "28": {
+      "protos": 4,
+      "remaining_calls": 0
+    },
+    "30": {
+      "protos": 194,
+      "remaining_calls": 0,
+      "repaired_protos": 2,
+      "padded_calls": 2,
+      "jump_boundaries": 0,
+      "compacted_calls": 0,
+      "inserted_instructions": 2
+    },
+    "32": {
+      "protos": 4,
+      "remaining_calls": 0
+    },
+    "34": {
+      "protos": 34,
+      "remaining_calls": 0,
+      "repaired_protos": 6,
+      "padded_calls": 20,
+      "jump_boundaries": 0,
+      "compacted_calls": 1,
+      "inserted_instructions": 20
+    },
+    "36": {
+      "protos": 14,
+      "repaired_protos": 4,
+      "padded_calls": 118,
+      "jump_boundaries": 0,
+      "compacted_calls": 0,
+      "inserted_instructions": 287,
+      "remaining_calls": 0
+    },
+    "38": {
+      "protos": 12,
+      "remaining_calls": 0
+    },
+    "40": {
+      "protos": 22,
+      "repaired_protos": 7,
+      "padded_calls": 36,
+      "jump_boundaries": 0,
+      "compacted_calls": 0,
+      "inserted_instructions": 36,
+      "remaining_calls": 0
+    },
+    "42": {
+      "protos": 14,
+      "remaining_calls": 0
+    },
+    "44": {
+      "protos": 6,
+      "remaining_calls": 0,
+      "repaired_protos": 1,
+      "padded_calls": 0,
+      "jump_boundaries": 1,
+      "compacted_calls": 0,
+      "inserted_instructions": 0
+    },
+    "46": {
+      "protos": 9,
+      "remaining_calls": 0
+    },
+    "48": {
+      "protos": 45,
+      "remaining_calls": 0
+    },
+    "50": {
+      "protos": 15,
+      "remaining_calls": 0
+    },
+    "52": {
+      "protos": 9,
+      "remaining_calls": 0
+    },
+    "54": {
+      "protos": 6,
+      "remaining_calls": 0
+    },
+    "56": {
+      "protos": 17,
+      "remaining_calls": 0
+    },
+    "58": {
+      "protos": 11,
+      "remaining_calls": 0
+    },
+    "60": {
+      "protos": 12,
+      "remaining_calls": 0
+    },
+    "62": {
+      "protos": 13,
+      "remaining_calls": 0
+    },
+    "64": {
+      "protos": 9,
+      "remaining_calls": 0
+    },
+    "66": {
+      "protos": 15,
+      "remaining_calls": 0
+    },
+    "68": {
+      "protos": 29,
+      "remaining_calls": 0
+    },
+    "70": {
+      "protos": 22,
+      "remaining_calls": 0
+    },
+    "72": {
+      "protos": 7,
+      "remaining_calls": 0
+    },
+    "74": {
+      "protos": 15,
+      "remaining_calls": 0
+    },
+    "76": {
+      "protos": 8,
+      "remaining_calls": 0,
+      "repaired_protos": 1,
+      "padded_calls": 2,
+      "jump_boundaries": 0,
+      "compacted_calls": 0,
+      "inserted_instructions": 2
+    },
+    "78": {
+      "protos": 11,
+      "remaining_calls": 0,
+      "repaired_protos": 1,
+      "padded_calls": 12,
+      "jump_boundaries": 0,
+      "compacted_calls": 0,
+      "inserted_instructions": 13
+    },
+    "80": {
+      "protos": 14,
+      "remaining_calls": 0
+    },
+    "82": {
+      "protos": 21,
+      "remaining_calls": 0
+    },
+    "84": {
+      "protos": 19,
+      "remaining_calls": 0
+    }
+  },
+  "native_cases": {
+    "frame": [
+      "FRAME_ABI_PASS\tnormal\tLuaJIT 2.0.4",
+      "FRAME_ABI_PASS\thot\tLuaJIT 2.0.4"
+    ],
+    "normal": [
+      "BLOODFLOWER_ONE_ROLL_AND_NORMAL_POISON_PASS",
+      "SUMMON_FOUR_VARIANTS_SNAPSHOT_ATTACK_DEFENSE_AND_STORY_PASS",
+      "SCRIPT_DROP_PASS OFF 1/200, both ON 30/200, capped and scoped"
+    ],
+    "hot": [
+      "BLOODFLOWER_ONE_ROLL_AND_NORMAL_POISON_PASS",
+      "SUMMON_FOUR_VARIANTS_SNAPSHOT_ATTACK_DEFENSE_AND_STORY_PASS",
+      "SCRIPT_DROP_PASS OFF 1/200, both ON 30/200, capped and scoped"
+    ]
+  },
+  "isolated_windows": {
+    "story": "来世续缘",
+    "difficulty": "困难",
+    "enhanced_rates_during_return": true,
+    "scene_before": "骷髅洞穴",
+    "scene_after": "潘夜村落",
+    "summon_skeleton_observed": true,
+    "pet_followed_after_move": true,
+    "restarted_after_forced_stop_and_resumed_in_town": true,
+    "regular_exit_after_restart": true,
+    "load_log_confirmation": "wal.load.ok",
+    "automatic_commit_interval_samples": 12,
+    "automatic_commit_interval_median_ms": 3012.819,
+    "recovered_latest_sequence": 2994,
+    "previous_sequence": 2993,
+    "truncated_candidate_and_commit_recover_previous": true
+  },
+  "local_deployment": {
+    "resource": "D:\\guimeng2.26\\Lib\\game.res",
+    "sha256": "0327862c911abc39d3d5b353759eaed2f2af64d12bd42268db70ff0d0a73cd8d",
+    "backup": "D:\\guimeng2.26\\Lib\\game.res.v1.404.bak",
+    "backup_sha256": "f174b1813373ffd03f52a5de91090abf623cd18ab3c23b62292a13515cf54b15",
+    "saves_unchanged": true,
+    "unchanged_save_files": 6
+  }
+}
