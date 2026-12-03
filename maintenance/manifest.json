@@ -1625,7 +1625,11 @@
     "maintenance/patch_v403_test.py",
     "maintenance/verify_v403_test.py",
     "maintenance/affix_regression_v403.lua",
-    "docs/reports/validation_v403_test.json"
+    "docs/reports/validation_v403_test.json",
+    "maintenance/patch_v404_test.py",
+    "maintenance/verify_v404_test.py",
+    "maintenance/combat_regression_v404.lua",
+    "docs/reports/validation_v404_test.json"
   ],
   "generated_reports": [
     "docs/reports/build_v301.json",
@@ -1733,18 +1737,18 @@
     "docs/reports/build_v352.json",
     "docs/reports/validation_v352.json"
   ],
-  "version": "v1.403",
-  "current_version": "v1.403",
-  "game_res": "maintenance/game_v403_test.res",
-  "game_res_sha256": "64cab20ab97f35342d924c09b49f0279a33e333b6b15cf99c0872b39cd42ac10",
-  "game_res_bytes": 3289559,
-  "runtime": "maintenance/game_v403_test.res",
-  "patch_script": "maintenance/patch_v403_test.py",
-  "test_script": "maintenance/verify_v403_test.py",
+  "version": "v1.404",
+  "current_version": "v1.404",
+  "game_res": "maintenance/game_v404_test.res",
+  "game_res_sha256": "f174b1813373ffd03f52a5de91090abf623cd18ab3c23b62292a13515cf54b15",
+  "game_res_bytes": 3290360,
+  "runtime": "maintenance/game_v404_test.res",
+  "patch_script": "maintenance/patch_v404_test.py",
+  "test_script": "maintenance/verify_v404_test.py",
   "package_script": "maintenance/package_player.py",
-  "latest_version": "v1.403",
-  "latest_sha256": "64cab20ab97f35342d924c09b49f0279a33e333b6b15cf99c0872b39cd42ac10",
-  "latest_bytes": 3289559,
+  "latest_version": "v1.404",
+  "latest_sha256": "f174b1813373ffd03f52a5de91090abf623cd18ab3c23b62292a13515cf54b15",
+  "latest_bytes": 3290360,
   "release_inputs": [
     "maintenance/game_v371.res",
     "maintenance/game_v372.res",
@@ -1775,7 +1779,8 @@
     "maintenance/game_v400_test.res",
     "maintenance/game_v401_test.res",
     "maintenance/game_v402_test.res",
-    "maintenance/game_v403_test.res"
+    "maintenance/game_v403_test.res",
+    "maintenance/game_v404_test.res"
   ],
   "engineering_candidate": {
     "status": "historical",
@@ -1788,18 +1793,18 @@
     "validation_report": "docs/reports/audit_v393.json"
   },
   "testing_build": {
-    "version": "v1.403-test",
-    "base_game_res": "maintenance/game_v402_test.res",
-    "game_res": "maintenance/game_v403_test.res",
-    "patch_script": "maintenance/patch_v403_test.py",
-    "test_script": "maintenance/verify_v403_test.py",
+    "version": "v1.404-test",
+    "base_game_res": "maintenance/game_v403_test.res",
+    "game_res": "maintenance/game_v404_test.res",
+    "patch_script": "maintenance/patch_v404_test.py",
+    "test_script": "maintenance/verify_v404_test.py",
     "sources": [
-      "maintenance/affix_regression_v403.lua",
+      "maintenance/combat_regression_v404.lua",
       "maintenance/wal_regression_v375.lua"
     ],
-    "validation_report": "docs/reports/validation_v403_test.json",
+    "validation_report": "docs/reports/validation_v404_test.json",
     "installed_to_official": true,
-    "sha256": "64cab20ab97f35342d924c09b49f0279a33e333b6b15cf99c0872b39cd42ac10"
+    "sha256": "f174b1813373ffd03f52a5de91090abf623cd18ab3c23b62292a13515cf54b15"
   },
   "runtime_location": "Embedded runtime, module 14 prototype 781",
   "validation_report": "docs/reports/validation_v402.json"

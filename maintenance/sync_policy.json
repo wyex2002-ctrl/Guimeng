@@ -2,7 +2,8 @@
   "sync_mode": "local_first_on_demand",
   "last_source_sync_version": "v1.402",
   "pending_source_versions": [
-    "v1.403"
+    "v1.403",
+    "v1.404"
   ],
   "next_source_sync_version": "v1.403",
   "downloads_update": "on_demand",

@@ -1,0 +1,28 @@
+{
+  "version": "v1.404",
+  "base_version": "v1.403",
+  "sha256": "f174b1813373ffd03f52a5de91090abf623cd18ab3c23b62292a13515cf54b15",
+  "bytes": 3290360,
+  "modified_modules": [
+    12,
+    14
+  ],
+  "summon_dispatchers": 19,
+  "creature_callbacks": 247,
+  "validation": {
+    "native_runtime": "游戏 LuaJIT 2.0",
+    "checks": [
+      "原生施毒回调中主角和佣兵的血花落照只抽一次时长，双毒使用同一帧计时到期、强度双倍",
+      "两剧情普通施毒保留独立抽样；已有装备毒时连续命中保持原处理",
+      "骷髅、神兽及超强版本从召唤入口通过原属性代理写快照，换装后实际攻击及双防结算持平",
+      "重新召唤采集新七系合计；零点快照、神兽形态切换和前尘原行为通过"
+    ],
+    "full_windows_game_run": false
+  },
+  "installation": {
+    "installed": true,
+    "previous_resource_backup": "Lib/game.res.v1.403.bak",
+    "save_sha256_unchanged": true,
+    "save_count": 6
+  }
+}
