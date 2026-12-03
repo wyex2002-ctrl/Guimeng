@@ -1,6 +1,18 @@
 # 归梦维护下载
 
-## 最新下载 · v1.404
+## 最新下载 · v1.409
+
+「来世续缘」怪物掉落按原顺序查找所需落点，蓝档逐件检查后合并普通金币入账。累计包含寄存器空洞修复、攻击元素强化显示、仓库空位修复、19×19 拾取范围和 2.7 秒自动拾取。 [源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.409.md)
+
+- [玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.409.zip)
+- [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.409_maintenance.zip)
+- [SHA-256 校验值](checksums_v409.json)
+
+两个包均为免密码的普通 ZIP。
+
+## 历史下载
+
+### v1.404
 
 「来世续缘」血花落照的红绿毒共用一次时长抽取，召唤兽在召出时固定七系元素继承。累计包含项链、手镯随机准确数值恢复，以及项链、戒指低概率攻速 +1。 [源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.404.md)
 
@@ -10,7 +22,6 @@
 
 两个包均为免密码的普通 ZIP。
 
-## 历史下载
 
 ### v1.402
 
