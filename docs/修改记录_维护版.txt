@@ -1,6 +1,6 @@
 《归梦》维护记录
 
-当前发布版本为 v1.402。下载入口见 README.md，版本号与校验值见 maintenance/manifest.json。
+当前发布版本为 v1.404。下载入口见 README.md，版本号与校验值见 maintenance/manifest.json。
 
 以下按版本记录游戏改动与验证结果，其中的旧记录对应各自的版本。
 

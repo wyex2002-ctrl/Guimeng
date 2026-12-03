@@ -234,6 +234,9 @@
     "docs/reports/validation_v401_test.json",
     "docs/reports/validation_v402.json",
     "docs/reports/validation_v402_test.json",
+    "docs/reports/validation_v403_test.json",
+    "docs/reports/validation_v404.json",
+    "docs/reports/validation_v404_test.json",
     "docs/reports/verification_v177_20261113.json",
     "docs/v1.379.md",
     "docs/v1.382.md",
@@ -242,6 +245,7 @@
     "docs/v1.390.md",
     "docs/v1.391.md",
     "docs/v1.402.md",
+    "docs/v1.404.md",
     "docs/专项维护参考.md",
     "docs/仓库整理记录.md",
     "docs/佣兵与召唤物等待动画_v262.md",
@@ -291,6 +295,7 @@
     "maintenance/accuracy_v180.lua",
     "maintenance/activate_double_v177.ljbc",
     "maintenance/activate_double_v177.lua",
+    "maintenance/affix_regression_v403.lua",
     "maintenance/affixes_v392.lua",
     "maintenance/alt_pickup_v283.lua",
     "maintenance/alt_pickup_v285.lua",
@@ -343,6 +348,7 @@
     "maintenance/combat_regression_v218.lua",
     "maintenance/combat_regression_v247.lua",
     "maintenance/combat_regression_v283.lua",
+    "maintenance/combat_regression_v404.lua",
     "maintenance/combat_ui_ground_regression_v287.lua",
     "maintenance/comfort_regression_v194.lua",
     "maintenance/comfort_regression_v197.lua",
@@ -990,6 +996,8 @@
     "maintenance/patch_v400_test.py",
     "maintenance/patch_v401_test.py",
     "maintenance/patch_v402_test.py",
+    "maintenance/patch_v403_test.py",
+    "maintenance/patch_v404_test.py",
     "maintenance/performance_regression_v184.lua",
     "maintenance/pickup_options_v242.ljbc",
     "maintenance/pickup_options_v242.lua",
@@ -1193,6 +1201,7 @@
     "maintenance/player_changes_v392.json",
     "maintenance/player_changes_v393.json",
     "maintenance/player_changes_v402.json",
+    "maintenance/player_changes_v404.json",
     "maintenance/poison_powder_v282.ljbc",
     "maintenance/poison_powder_v282.lua",
     "maintenance/poison_powder_v291.ljbc",
@@ -1597,6 +1606,8 @@
     "maintenance/verify_v400_test.py",
     "maintenance/verify_v401_test.py",
     "maintenance/verify_v402_test.py",
+    "maintenance/verify_v403_test.py",
+    "maintenance/verify_v404_test.py",
     "maintenance/wal_finish_v376.lua",
     "maintenance/wal_perf_v375.lua",
     "maintenance/wal_regression_v375.lua",
@@ -1621,15 +1632,7 @@
     "maintenance/window_hp_v204.ljbc",
     "maintenance/window_hp_v204.lua",
     "使用说明_玩家版.txt",
-    "维护包_构建说明.md",
-    "maintenance/patch_v403_test.py",
-    "maintenance/verify_v403_test.py",
-    "maintenance/affix_regression_v403.lua",
-    "docs/reports/validation_v403_test.json",
-    "maintenance/patch_v404_test.py",
-    "maintenance/verify_v404_test.py",
-    "maintenance/combat_regression_v404.lua",
-    "docs/reports/validation_v404_test.json"
+    "维护包_构建说明.md"
   ],
   "generated_reports": [
     "docs/reports/build_v301.json",
@@ -1776,8 +1779,6 @@
     "maintenance/game_v397_test.res",
     "maintenance/game_v398_test.res",
     "maintenance/game_v399_test.res",
-    "maintenance/game_v400_test.res",
-    "maintenance/game_v401_test.res",
     "maintenance/game_v402_test.res",
     "maintenance/game_v403_test.res",
     "maintenance/game_v404_test.res"
@@ -1807,5 +1808,5 @@
     "sha256": "f174b1813373ffd03f52a5de91090abf623cd18ab3c23b62292a13515cf54b15"
   },
   "runtime_location": "Embedded runtime, module 14 prototype 781",
-  "validation_report": "docs/reports/validation_v402.json"
+  "validation_report": "docs/reports/validation_v404.json"
 }

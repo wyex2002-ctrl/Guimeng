@@ -1,18 +1,15 @@
 {
   "sync_mode": "local_first_on_demand",
-  "last_source_sync_version": "v1.402",
-  "pending_source_versions": [
-    "v1.403",
-    "v1.404"
-  ],
-  "next_source_sync_version": "v1.403",
+  "last_source_sync_version": "v1.404",
+  "pending_source_versions": [],
+  "next_source_sync_version": null,
   "downloads_update": "on_demand",
   "main_push_authorized_now": false,
   "source_update": "on_demand",
   "fetch_before_modification": "only when user instructs",
-  "last_public_download_version": "v1.402",
-  "latest_published_patch_source_version": "v1.402",
+  "last_public_download_version": "v1.404",
+  "latest_published_patch_source_version": "v1.404",
   "latest_encrypted_download_version": "v1.382",
-  "latest_download_version": "v1.402",
-  "latest_unencrypted_download_version": "v1.402"
+  "latest_download_version": "v1.404",
+  "latest_unencrypted_download_version": "v1.404"
 }
