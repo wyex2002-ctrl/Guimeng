@@ -1773,6 +1773,7 @@
     "maintenance/game_v402_test.res"
   ],
   "engineering_candidate": {
+    "status": "historical",
     "version": "v1.393",
     "base_game_res": "maintenance/game_v392.res",
     "game_res": "maintenance/game_v393.res",
