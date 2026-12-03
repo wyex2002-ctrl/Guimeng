@@ -1,0 +1,46 @@
+{
+  "version": "v1.403",
+  "base_version": "v1.402",
+  "sha256": "64cab20ab97f35342d924c09b49f0279a33e333b6b15cf99c0872b39cd42ac10",
+  "bytes": 3289559,
+  "modified_modules": [
+    12,
+    14
+  ],
+  "original_accuracy_coefficient": 1,
+  "previous_accuracy_coefficient": 0.15,
+  "accessory_attack_speed": {
+    "slots": [
+      "项链",
+      "戒指"
+    ],
+    "value": 1,
+    "quality_thresholds": [
+      15,
+      30,
+      50,
+      80,
+      120,
+      150
+    ],
+    "per_150_conditional_on_superior": [
+      1,
+      2,
+      4,
+      6,
+      9,
+      12
+    ]
+  },
+  "validation": {
+    "native_runtime": "游戏 LuaJIT 2.0",
+    "result": "ACCURACY_SPEED_STORY_DROP_AND_SIGNATURE_PASS",
+    "full_windows_game_run": false
+  },
+  "installation": {
+    "installed": true,
+    "previous_resource_backup": "Lib/game.res.v1.402.bak",
+    "save_sha256_unchanged": true,
+    "save_count": 6
+  }
+}
