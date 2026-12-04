@@ -1,0 +1,22 @@
+{
+  "version": "v1.414",
+  "date": "2026-12-05",
+  "baseline": "v1.413",
+  "baseline_sha256": "4803e2152f069a4406814b4b57d3c89ec173471f347985c96b5cca595a8a2ea8",
+  "sha256": "9fb790eacfe67501c84b48354db7f3387d674ac6fe8c37531c0d086e865387ea",
+  "bytes": 3299107,
+  "checks": [
+    "Read-only inspection found no stored items in the 20 unlocked ordinary warehouse cells. The v1.413 client reproduced 16/20 after refresh even when the first cell alone contained an item.",
+    "The only ordinary warehouse label writer is m12/197, reached by the common m12/20 refresh. The current and legacy remote buttons and seven NPC callbacks all open the same window. The guild window and secondary window do not write this label.",
+    "The v1.413 slot list created by m12/182 compacts missing controls. In the tested save, list index 123 referred to the control named 物品格子127. The label now resolves the named controls through the same engine API used by login. Both named-lookup paths are guarded by the Laishi story selection.",
+    "Windows x86 LuaJIT default and hot modes cover the original 16/20 failure, first and last cells, full warehouse, expanded capacity, missing controls and the other story. The guild-create callback now initializes exactly cells 247 to 326 in the compacted-list fixture.",
+    "The isolated Windows client showed 19/20 with the item in the first cell, 20/20 after withdrawal, and 19/20 after placing it in the last unlocked cell and reopening. Unlocking one more cell showed 20/21. Attempting to unlock a distant cell first was rejected by the original game rule.",
+    "The installed ordinary-warehouse bytecode matches the live-tested bytecode exactly. The final build also includes the guild creation fix, verified with the actual callback in a controlled runtime fixture. The NPC openers were checked in bytecode, with no live NPC or guild creation test."
+  ],
+  "deployment": {
+    "path": "D:/guimeng2.26/Lib/game.res",
+    "backup": "D:/guimeng2.26/Lib/game.res.v1.413.bak",
+    "unchanged_save_and_setting_files": 7
+  },
+  "all_passed": true
+}
