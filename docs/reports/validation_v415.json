@@ -1,0 +1,19 @@
+{
+  "version": "v1.415",
+  "date": "2026-12-05",
+  "baseline": "v1.414",
+  "baseline_sha256": "9fb790eacfe67501c84b48354db7f3387d674ac6fe8c37531c0d086e865387ea",
+  "sha256": "b6f14511f38968e6f9a5a581b5161ada6438107668afc1de0c3756f283d6c9be",
+  "bytes": 3299119,
+  "checks": [
+    "The shared equipment comparison heading uses opaque light gray #D0D0D0. The original and updated heading were compared through the actual text finalizer, with the same title and body after the heading.",
+    "The warehouse label counts real occupied slots using v1.414's named-control lookup. The stock-capacity, empty, partial, full, missing-control, stacking and expansion cases passed in the original 32-bit LuaJIT default and fast hot modes.",
+    "The isolated Windows client visibly showed the light-gray comparison heading and the expanded warehouse occupancy 1/21. Moving the item back to the bag changed the counter to 0/21."
+  ],
+  "deployment": {
+    "path": "D:/guimeng2.26/Lib/game.res",
+    "backup": "D:/guimeng2.26/Lib/game.res.v1.414.bak",
+    "unchanged_save_and_setting_files": 7
+  },
+  "all_passed": true
+}
