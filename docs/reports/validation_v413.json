@@ -1,0 +1,22 @@
+{
+  "version": "v1.413",
+  "date": "2026-12-05",
+  "baseline": "v1.412",
+  "baseline_sha256": "47cb2822b7f77dab557cfbfd529094a43a02dc912b6bd318d0a6614d6101881a",
+  "sha256": "4803e2152f069a4406814b4b57d3c89ec173471f347985c96b5cca595a8a2ea8",
+  "bytes": 3299055,
+  "checks": [
+    "Observed the reported grass shoes' blue title in the running v1.412 Windows client.",
+    "Authenticated read-only A/B recovery found the same grass shoes in item slot 63, with four affixes, the new tier marker, stored yellow and the four exact values from the tooltip.",
+    "The native finalizer m12/320 repaints a four-affix title blue before removing markup, skipping the later runtime correction. The regression exercises this real finalizer through the native m12/321 callsite and reproduces the old blue title.",
+    "The v1.413 finalizer uses the same palette as the runtime formatter. Modern tiers, alternate signed color values and marker fallback, original legacy tiers, the other story and blue-mode protection pass in Windows x86 LuaJIT default and hot modes.",
+    "Entered the map in the isolated v1.413 Windows client using a copy of the same save. The same item was visually confirmed yellow with the four unchanged displayed values. Closed the isolated client afterwards."
+  ],
+  "deployment": {
+    "path": "D:/guimeng2.26/Lib/game.res",
+    "backup": "D:/guimeng2.26/Lib/game.res.v1.412.bak",
+    "unchanged_save_files": 7,
+    "previous_running_client_left_open": true
+  },
+  "all_passed": true
+}
