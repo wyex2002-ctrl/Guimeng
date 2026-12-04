@@ -1,0 +1,22 @@
+{
+  "version": "v1.412",
+  "date": "2026-12-04",
+  "baseline": "v1.411",
+  "baseline_sha256": "f5047f8bde9afb862a0cd9bdc5995613a591c1f4094f16055c97baed4f79fc41",
+  "sha256": "47cb2822b7f77dab557cfbfd529094a43a02dc912b6bd318d0a6614d6101881a",
+  "bytes": 3298905,
+  "runtime": "Windows x86 game LuaJIT 2.0.4, default and hotloop=1/hotexit=1",
+  "checks": [
+    "All 19 native summon callbacks use the existing practice writer after the same-kind recall branch. The v1.411 negative control gives no practice on recall.",
+    "Ordinary skeleton, ordinary beast, enhanced skeleton and enhanced beast retain fresh-summon practice. Recalls credit each learned applicable skill once and preserve the pet count. A failed creation gives no practice. A dead summon can be replaced through the existing path.",
+    "200 alternating recalls use the original practice caps and pass skill integrity checks. Both variants in the other story retain their existing recall behavior. Patched callbacks have no uninitialized call slots.",
+    "The native save, frame, ground pickup and tooltip code and the v1.411 palette rule are unchanged. Authenticated read-only inspection of the current v1.411 save found 20 four-affix items; each stored the new marker and yellow color. The native title plus runtime wrapper displayed yellow for all 20 and the blue mode protected each item. The latest available A/B snapshot gave the same count and palette result."
+  ],
+  "scope": "Native code fixtures with controlled inputs and a read-only desktop save sample. No full-game visual sweep. The item from the earlier screenshot was absent from the save inspected.",
+  "deployment": {
+    "path": "D:/guimeng2.26/Lib/game.res",
+    "backup": "D:/guimeng2.26/Lib/game.res.v1.411.bak",
+    "unchanged_save_files": 6
+  },
+  "all_passed": true
+}
