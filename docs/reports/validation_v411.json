@@ -1,0 +1,24 @@
+{
+  "version": "v1.411",
+  "date": "2026-12-04",
+  "baseline": "v1.410",
+  "baseline_sha256": "95aa149cc57f1a613b7c13ea47efaac866dee02e0abbd3b3461f2242275f0491",
+  "sha256": "f5047f8bde9afb862a0cd9bdc5995613a591c1f4094f16055c97baed4f79fc41",
+  "bytes": 3298366,
+  "native_runtime": "Windows x86 game LuaJIT 2.0.4, default and hotloop=1/hotexit=1 modes",
+  "changed_modules": [12, 14],
+  "checks": [
+    "The native title and Laishi wrapper reproduce the v1.410 blue title for a yellow four-affix item without a visible marker. The new wrapper displays yellow for a hidden or absent marker, with both signed and unsigned stored colors.",
+    "New tiers 1 through 6 retain their palette. Legacy tiers 3 through 7 keep the previous palette. The other story uses the original tooltip.",
+    "The native equipment generator records the actual tier and the new marker. Live drop conversion, native pickup callback and inventory arguments, save projection and item signature retain the data. Blue-mode sale still accepts eligible 3-affix equipment and protects 4-affix equipment.",
+    "The native item generator and tooltip prototypes, native save entry points, frame update and map item module are byte-identical. The built runtime differs only at affix marking, title selection, the version and the signed database metadata.",
+    "A read-only copy of the latest signed v1.410 DAT passed authentication in both versions. Both chose the same recovery path for its A/B files after clean exit. The six installed save files had matching SHA-256 values across installation."
+  ],
+  "scope": "Native bytecode and current runtime via controlled fixtures, plus read-only real save authentication. The original screenshot item was unavailable in the recovered inventory and no full Windows client visual run was performed.",
+  "deployment": {
+    "path": "D:/guimeng2.26/Lib/game.res",
+    "backup": "D:/guimeng2.26/Lib/game.res.v1.410.bak",
+    "unchanged_save_files": 6
+  },
+  "all_passed": true
+}
