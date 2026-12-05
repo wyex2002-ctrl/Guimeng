@@ -1,0 +1,20 @@
+{
+  "version": "v1.416",
+  "date": "2026-12-05",
+  "baseline": "v1.415",
+  "baseline_sha256": "b6f14511f38968e6f9a5a581b5161ada6438107668afc1de0c3756f283d6c9be",
+  "sha256": "b3decc5af3703cad050ced45ba205758d5c2b6879a722e175ebe271b6257eb2f",
+  "bytes": 3298975,
+  "checks": [
+    "On a copy of the player save in v1.415, skeleton practice increased from 1 to 2 on creation and remained 2 after recall. The beast learned from a fragment displayed Level 1, Exp 0/0 after reaching its cap.",
+    "Replaced the optional runtime bridge added in v1.412 with calls to the original m12 practice writer directly after a successful recall, across all 19 dispatchers. New calls preserve the live register range. Native skill and save verification remain in use.",
+    "The original Windows x86 LuaJIT passed default and hot regression for both base skills, both learned enhancements, unlearned enhancements, ordinary and rank-one caps, failure, death and recreation, no extra summon, and the other story.",
+    "On the same starting save in the isolated v1.416 client, the skeleton first reached level 3. The first recall applied its existing automatic cap increase from 3 to 4, and the next recall increased practice from 0 to 2. Both A/B quicksaves and the clean-exit save recorded the new practice. This save did not have the enhanced skills learned, so those two were covered by controlled regression."
+  ],
+  "deployment": {
+    "path": "D:/guimeng2.26/Lib/game.res",
+    "backup": "D:/guimeng2.26/Lib/game.res.v1.415.bak",
+    "unchanged_save_and_setting_files": 7
+  },
+  "all_passed": true
+}
