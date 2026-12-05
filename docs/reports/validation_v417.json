@@ -1,0 +1,23 @@
+{
+  "version": "v1.417",
+  "baseline": "v1.416",
+  "baseline_sha256": "b3decc5af3703cad050ced45ba205758d5c2b6879a722e175ebe271b6257eb2f",
+  "sha256": "501411a3ccd77b09957e95924a6512e2ddc3f5d16bc2e9de867605bf72e336cd",
+  "bytes": 3299686,
+  "all_passed": true,
+  "scope": "Laishi; resource modules 12, 14 and 76",
+  "verification": "Windows x86 LuaJIT 2.0 controlled native regression, default and forced hot tracing",
+  "checks": [
+    "Native slot cache preserves physical slot IDs across four missing controls. The original guild refinement callback uses the bag stone and leaves the warehouse stone alone.",
+    "Native ground title uses modern item counts and palette with marker or pinned color, keeps prior story behavior and retains special item rendering.",
+    "All 100 native tier rolls produce 2/3/4/5/6 affixes in counts 42/26/18/10/4. Scripted ranks beyond the limit still produce at most six and use the highest normal tier.",
+    "Native strengthening coefficient is 1.50 for modern six-affix items and 1.30 for legacy six-affix items. Stored counts remain unchanged.",
+    "The manual bulk-sale quote keeps emblems and linked items while still quoting ordinary enhanced equipment. Blue-mode has its existing 3/4 cutoff and explicitly keeps emblems.",
+    "New native hooks introduce no additional uninitialized call-frame gaps. The three-second interval and native save and warehouse interaction entry points in module 14 are retained."
+  ],
+  "installation": {
+    "backup": "Lib/game.res.v1.416.bak",
+    "unchanged_save_files": 6
+  },
+  "live_gameplay_test": false
+}

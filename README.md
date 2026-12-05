@@ -1,11 +1,13 @@
 # 归梦 v2.26 魔改维护工程
 
-**当前发布版本 v1.410。** 「来世续缘」拾取范围为 23×23。地面物品实际落地满 2 秒后按批自动拾取或出售，Alt 可即时拾取。
+**当前发布版本 v1.417。** 「来世续缘」装备地面名称使用现行颜色。背包按真实格号取物，修复行会精炼及同类入口。新版六词条装备按最高档强化，自动和手动出售保护印记。
 
-[版本说明、验证记录和下载](docs/v1.410.md) · [工程状态](PROJECT_STATUS.md) · [工程清单](maintenance/manifest.json)
+[版本说明与验证](docs/v1.417.md) · [旧入口与极品装备复核](docs/旧入口与极品装备复核_v417.md) · [工程状态](PROJECT_STATUS.md) · [工程清单](maintenance/manifest.json)
 
-完整维护工程解压后可运行 `python -B maintenance/patch_v410.py`。使用游戏的 32 位 LuaJIT 2.0 运行 `python -B maintenance/verify_v410.py --runtime $luaJit20Executable`。包内《维护包_构建说明.md》列出了依赖和校验值。
+[玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.417.zip) · [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.417_maintenance.zip) · [SHA-256 校验值](https://github.com/wyex2002-ctrl/Guimeng/blob/downloads/checksums_v417.json)
+
+完整维护工程解压后运行 `python -B maintenance/patch_v417.py`。用游戏的 32 位 LuaJIT 2.0 运行 `python -B maintenance/verify_v417.py --runtime $luaJit20Executable`。包内《维护包_构建说明.md》列出了输入与校验值。
 
 ## 历史版本
 
-[v1.409](docs/v1.409.md) · [v1.404](docs/v1.404.md) · [下载历史](https://github.com/wyex2002-ctrl/Guimeng/tree/downloads)
+[v1.416](docs/v1.416.md) · [v1.415](docs/v1.415.md) · [v1.414](docs/v1.414.md) · [v1.410](docs/v1.410.md) · [下载历史](https://github.com/wyex2002-ctrl/Guimeng/tree/downloads)

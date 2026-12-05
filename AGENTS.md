@@ -1,6 +1,6 @@
 # 归梦维护约定
 
-当前本地版本为 v1.410。开始维护时先读 [README.md](README.md) 和 [PROJECT_STATUS.md](PROJECT_STATUS.md)。版本尾数按整数比较。
+当前本地版本为 v1.417。开始维护时先读 [README.md](README.md) 和 [PROJECT_STATUS.md](PROJECT_STATUS.md)。版本尾数按整数比较。
 
 ## 按任务查阅
 
@@ -8,6 +8,8 @@
 - 历史定位以当前资源、源码及最近适用的记录为准。碰到历史规则相互冲突时，以最新的用户要求和后来生效的规则为准。旧原型号和旧报告用于定位与对照。
 
 ## Codex 协作与沟通
+
+用户未明确要求启用时，不使用 Ponytail。默认先用简单的话给结论，按用户要求展开。
 
 以下是本仓库采用的协作提示。执行时以用户授权和本文件的具体维护约定为准。英文按用户提供的版本保留。出处参见 [OpenAI GPT-6.2 提示词指南](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.2-astra#prompting-best-practices)。
 
