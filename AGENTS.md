@@ -33,6 +33,7 @@ When a detail is unclear, give the model room to state what it's assuming and co
 
 - 在仓库根目录使用 `maintenance/manifest.json` 中的 `patch_script` 和 `test_script` 构建与验证。构建输入和运行时配置见当版完整维护工程的《维护包_构建说明.md》。Python 3.12+，构建脚本仅依赖标准库。
 - 使用现有 checkout；云任务已隔离，除非用户要求，不创建 Git worktree。
+- Graphify 图谱及专题图统一保存在维护工程的 `graphify-out/`，不复制到 `D:/zhishi/guimeng`。知识库可记录核对结论，图谱、源码提取与缓存留在工程目录。
 - 必须保留 `maintenance/manifest.json` 列出的输入，尤其 `base_v176.zip`、三组 v177 Lua/字节码和 v179 Lua/字节码，以及官方 `LuaJIT-2.0-b83bcba.tar.gz`。
 - v177、v179、v180、v181、v182、v183、v184、v185、v186、v187、v188、v189、v190、v191、v192、v193、v194、v195、v196、v197、v198、v199、v200、v201、v202、v203、v204、v205、v206、v207、v208、v209、v210、v211、v212、v213、v214、v215、v216、v217 构建是 v218 首次完整重建的依赖，历史测试按需运行；`patch_v139.py`、`ljtool.py`、`ljdis.py`、`bytecode_relocate.py`、`resource_tools.py`、`native_test_utils.py` 仍被导入，不能按旧版本号删除。
 - Linux 测试会构建/复用官方 LuaJIT 2.0 缓存。Windows 必须显式传 `--runtime`。不得用 LuaJIT 2.1 或普通 Lua 替代。
