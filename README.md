@@ -1,6 +1,18 @@
 # 归梦维护下载
 
-## 最新下载 · v1.432
+## 最新下载 · v1.457
+
+「来世续缘」主角经验提示改为显示实际到账，修正旧显示倍率与等级上限导致的多报。包含挂机收益、装备小锁后的自动拾取调整与近期维护修复。 [源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.457.md)
+
+- [玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.457.zip)
+- [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.457_maintenance.zip)
+- [SHA-256 校验值](checksums_v457.json)
+
+两个包均为免密码的普通 ZIP。玩家包随附最新版 使用说明_玩家版.txt。
+
+## 历史下载
+
+### v1.432
 
 「来世续缘」更新同一件装备时保留原 ID。确认两个实际格位的不同装备共用一个 ID 时，只为本次更新的装备分配一个未占用的新 ID。 [源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.432.md)
 
@@ -10,7 +22,6 @@
 
 两个包均为免密码的普通 ZIP。玩家包随附最新版 `使用说明_玩家版.txt`。
 
-## 历史下载
 
 ### v1.423
 
