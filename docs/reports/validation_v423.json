@@ -1,0 +1,19 @@
+{
+  "version": "v1.423",
+  "baseline": "v1.422",
+  "baseline_sha256": "1dca9fbb5b21ccc737cb58e2f2146b111b072c9bee6a69d923eb7129a2de2f8f",
+  "sha256": "20f672bae953487fd65b6757e2fbe9531df3d10c4ecee77251532a872361a45e",
+  "bytes": 3307648,
+  "all_passed": true,
+  "verification": "Windows x86 game LuaJIT 2.0, native hero and mercenary tooltip callbacks with controlled inputs",
+  "checks": [
+    "All fourteen hero and mercenary callbacks display the base attack value with the existing colors and show the second line only when enhancement applies.",
+    "The screenshot example shows lightning +3 and enhancement +15, while the combat value and seven-element sum remain 18. The display is identical with pre-augmented attributes.",
+    "Removing the bonus shows one row and the original story uses its native tooltip."
+  ],
+  "live_gameplay_test": false,
+  "installation": {
+    "backup": "Lib/game.res.v1.422.bak",
+    "unchanged_save_files": 6
+  }
+}

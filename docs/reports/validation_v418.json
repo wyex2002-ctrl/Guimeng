@@ -1,0 +1,20 @@
+{
+  "version": "v1.418",
+  "baseline": "v1.417",
+  "baseline_sha256": "501411a3ccd77b09957e95924a6512e2ddc3f5d16bc2e9de867605bf72e336cd",
+  "sha256": "46e41cf75d312299f402bf571d0947c41d0c3edc5298b8584786f7dc4677bc4b",
+  "bytes": 3299967,
+  "all_passed": true,
+  "verification": "Windows x86 LuaJIT 2.0 native regression with default and forced hot tracing",
+  "checks": [
+    "All 100 valid tier rolls give 50, 30, 12, 6 and 2 results for the 2–6 affix tiers. The non-rare boundary, item color and price are preserved.",
+    "The generator uses multipliers 1.00, 1.20, 1.40, 1.55 and 1.75. Native strengthening and tooltip limits use the same values for modern Laishi items.",
+    "The other story's actual generated stats, tier counts, color, price and strengthening match v1.417. Legacy six-affix equipment still uses its original strengthening limit.",
+    "Native slot, ground-label, sale and persistence entry points retain their existing bytecode. Modified call sites passed register initialization checks."
+  ],
+  "installation": {
+    "backup": "Lib/game.res.v1.417.bak",
+    "unchanged_save_files": 6
+  },
+  "live_gameplay_test": false
+}

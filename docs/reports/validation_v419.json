@@ -1,0 +1,21 @@
+{
+  "version": "v1.419",
+  "baseline": "v1.418",
+  "baseline_sha256": "46e41cf75d312299f402bf571d0947c41d0c3edc5298b8584786f7dc4677bc4b",
+  "sha256": "ef4ad5eae875540b38f05fc1d1dea7c5bfefcac8b88c7f1ac59553d775a83d6c",
+  "bytes": 3300646,
+  "all_passed": true,
+  "verification": "Windows x86 LuaJIT 2.0 native sections with default and forced hot tracing",
+  "checks": [
+    "The native generator, ground name and final tooltip use bright orange for five affixes and soft gold for six. Views resolve both previous stored colors and marker-bearing data without rewriting saved equipment.",
+    "The v1.418 classifier can sell Bloodflower in blue mode and a plain emblem in green mode. The v1.419 classifier keeps both in both sale modes. Unclear or malformed affix counts cannot make colored gear qualify as white.",
+    "The blue mode sells eligible three-affix gear, ordinary skill books and material stacks, and keeps four-affix gear, rank-four books, emblems and boss materials. Confirmed sales credit the sum of per-item rounded prices.",
+    "A failed individual credit leaves the item on the ground. An error after the balance increases does not allow a second payment.",
+    "Verified button order and tooltip, animated and instant landing, two-second wait, 23-by-23 range, idle scan gate, movement, Alt, full pack and original story timing."
+  ],
+  "installation": {
+    "backup": "Lib/game.res.v1.418.bak",
+    "unchanged_save_files": 6
+  },
+  "live_gameplay_test": false
+}

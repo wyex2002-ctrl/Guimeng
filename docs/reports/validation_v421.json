@@ -1,0 +1,30 @@
+{
+  "version": "v1.421",
+  "baseline": "v1.420",
+  "baseline_sha256": "43f9806b5115a2ddafec1e2480f6028e686911621b3a9257f72beae2f8e6a862",
+  "sha256": "7eab6632a26b2d1530f55fad16582c1119d56e5833581fed525963cedbef12c4",
+  "bytes": 3307381,
+  "all_passed": true,
+  "verification": "Windows x86 game LuaJIT 2.0, default and forced hot modes, plus isolated Windows client",
+  "checks": [
+    "The Laishi backpack draws an open or closed lock within the item's top-right corner only during hover. Lock clicks consume the original left click while regular item clicks and the other story retain their original paths.",
+    "A separate signed item field blocks one-click sale, both native NPC sale branches, the NPC transaction start and native dropping. NPC and drop branches produce distinct notices. Both warehouse types and bag sorting preserve the item and its signature.",
+    "The three-second A/B writer restores a locked item with the same UID and valid signature. Old unlocked gear verifies without migration and unlocking restores its prior signature.",
+    "One-click sales verify the live item instead of reading the private 格子组 property of the public control proxy. The proxy regression rejects direct private reads."
+  ],
+  "live_gameplay_test": {
+    "isolated_client": true,
+    "steps": [
+      "Locked a necklace using its top-right icon, saw the drop rejection notice, deposited and retrieved it from the warehouse, sorted the bag and restarted.",
+      "On the final resource, the same isolated save retained the locked necklace. One-click sale sold 32 unlocked items for 83,750 gold and retained the necklace. Clicking the lock unlocked it. The client exited with a save return.",
+      "The isolated client log recorded a 2,956.760 ms interval on the final resource."
+    ],
+    "npc_shop": "Native branches with controlled inputs"
+  },
+  "installation": {
+    "backup": "Lib/game.res.v1.420.bak",
+    "unchanged_save_files": 6,
+    "official_client_running": true,
+    "active_save_lock_file_untouched": true
+  }
+}

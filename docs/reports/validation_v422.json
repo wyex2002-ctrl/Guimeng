@@ -1,0 +1,19 @@
+{
+  "version": "v1.422",
+  "baseline": "v1.421",
+  "baseline_sha256": "7eab6632a26b2d1530f55fad16582c1119d56e5833581fed525963cedbef12c4",
+  "sha256": "1dca9fbb5b21ccc737cb58e2f2146b111b072c9bee6a69d923eb7129a2de2f8f",
+  "bytes": 3307628,
+  "all_passed": true,
+  "verification": "Windows x86 game LuaJIT 2.0, default and forced hot modes",
+  "checks": [
+    "Both badge states draw in a 9-by-9 region. The click target follows the new bounds and ordinary slot clicks still work.",
+    "A locked item remains marked when the pointer leaves the slot. An unlocked item hides its badge outside hover. Warehouse and the other story do not show the backpack badge.",
+    "Both NPC sale branches, disposal, one-click sale, warehouse transfers, sorting and three-second A/B save recovery pass the existing equipment-lock regression."
+  ],
+  "live_gameplay_test": false,
+  "installation": {
+    "backup": "Lib/game.res.v1.421.bak",
+    "unchanged_save_files": 6
+  }
+}

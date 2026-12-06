@@ -1,0 +1,22 @@
+{
+  "version": "v1.420",
+  "baseline": "v1.419",
+  "baseline_sha256": "ef4ad5eae875540b38f05fc1d1dea7c5bfefcac8b88c7f1ac59553d775a83d6c",
+  "sha256": "43f9806b5115a2ddafec1e2480f6028e686911621b3a9257f72beae2f8e6a862",
+  "bytes": 3304399,
+  "all_passed": true,
+  "verification": "Windows x86 game LuaJIT 2.0 in default and forced hot modes, using the embedded Lua and original bytecode with controlled engine inputs",
+  "checks": [
+    "Blue mode preserves the two-second landing deadline and credits ordinary skill book fragments and manuals. Rank four and five books, four-affix gear and protected drops are picked up without sale.",
+    "Partial currency writes roll back the visible gold, role wallet and accounting mirrors. Completed wallet-and-ledger updates survive presentation errors and pay at most once.",
+    "Failed batch credits retain drops and retry after 1.5 seconds without rerunning an approved callback. Rejected or throwing callbacks do not repeatedly run. An optional nil callback follows native dispatch semantics.",
+    "White and green mode outcomes, the 23-by-23 pickup-only Laishi Alt fallback, and the original story radius and sale behavior pass.",
+    "One-click confirmation keeps Bloodflower and emblems, preserves items if payment or removal fails, and handles duplicate confirmation and errors after slot clear without duplicate settlement.",
+    "The three-second A/B save reads back the role wallet and ledger. An interrupted candidate and the anti-modification save lock preserve the prior committed generation. Native wallet and save protos are unchanged."
+  ],
+  "installation": {
+    "backup": "Lib/game.res.v1.419.bak",
+    "unchanged_save_files": 6
+  },
+  "live_gameplay_test": false
+}
