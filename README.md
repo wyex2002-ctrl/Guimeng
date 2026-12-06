@@ -1,6 +1,18 @@
 # 归梦维护下载
 
-## 最新下载 · v1.417
+## 最新下载 · v1.423
+
+「来世续缘」攻击元素提示分开显示强化前数值和强化加成。累计包含装备小锁、自动出售与一键出售修复。[源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.423.md)
+
+- [玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.423.zip)
+- [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.423_maintenance.zip)
+- [SHA-256 校验值](checksums_v423.json)
+
+两个包均为免密码的普通 ZIP。玩家包附最新版 `使用说明_玩家版.txt`。
+
+## 历史下载
+
+### v1.417
 
 「来世续缘」修复地面极品名称颜色、背包真实格号和六词条装备的强化档位。自动和手动出售保护印记。 [源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.417.md)
 
@@ -9,8 +21,6 @@
 - [SHA-256 校验值](checksums_v417.json)
 
 两个包均为免密码的普通 ZIP。
-
-## 历史下载
 
 ### v1.410
 
