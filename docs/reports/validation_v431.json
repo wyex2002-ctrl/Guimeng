@@ -1,0 +1,13 @@
+{
+  "version": "v1.431",
+  "base_sha256": "56f999fffd5d675f97abd7c19fe0b8c00d316553bdc20a652b6b5032e2d054ee",
+  "sha256": "cc249d8fbf71531be7ef757715da65c82d56ed0225e6dc5c2a26c7895b168f51",
+  "bytes": 3321366,
+  "scope": "Fix item-signature false exits in \u66f4\u65b0\u9053\u5177\u5c5e\u6027, ensure_mount_batch, and enchant scroll paths",
+  "verification_mode": "python_lua51_eval_windows",
+  "native_luajit_x86": false,
+  "live_gameplay_test": false,
+  "bytecode_unchanged": true,
+  "register_gaps_v406": 0,
+  "lua51_eval": "PASS lua51_eval: \u66f4\u65b0\u9053\u5177\u5c5e\u6027 atomic sign/verify, UID dedup, mount batch, enchant first+overwrite, negative tamper, 200x loop"
+}

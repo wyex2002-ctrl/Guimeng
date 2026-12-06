@@ -1,0 +1,13 @@
+{
+  "version": "v1.425",
+  "base_sha256": "687c2bf7bcc2c1aa185bf98347cad0fd9fd8aa2ba18021690918a577afaed993",
+  "sha256": "b959a9e266aaed2d2a2c5c4b95e8b2afffd20defabad576d57679fe97bb6f57e",
+  "bytes": 3308049,
+  "scope": "Laishi shared ranged weapon tooltip",
+  "lua_jit_x86": "PASS seven shared weapons, blue note, cached line, no duplicate, other weapons and story",
+  "live_gameplay_test": false,
+  "installation": {
+    "backup": "Lib/game.res.v1.424.bak",
+    "unchanged_save_files": 6
+  }
+}

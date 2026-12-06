@@ -1,0 +1,13 @@
+{
+  "version": "v1.430",
+  "base_sha256": "f00351a8e0835a4f93b7c9c4c7b6a5e5b72b472ec109c97411b126ac966c276c",
+  "sha256": "56f999fffd5d675f97abd7c19fe0b8c00d316553bdc20a652b6b5032e2d054ee",
+  "bytes": 3314949,
+  "scope": "Green auto-pickup sells ordinary monster materials in addition to plain white equipment; update tooltip and notices",
+  "verification_mode": "python_lua51_eval_windows",
+  "native_luajit_x86": false,
+  "live_gameplay_test": false,
+  "bytecode_unchanged": true,
+  "register_gaps_v406": 0,
+  "lua51_eval": "PASS lua51_eval: green auto-pickup sells white equip + ordinary materials, tooltip, notices, blue/white/legacy regression, 200x loop"
+}

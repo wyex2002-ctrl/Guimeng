@@ -1,0 +1,13 @@
+{
+  "version": "v1.427",
+  "base_sha256": "2a89b02c4e650c18b96666632d6d8fcec13d3c43720104d723cf4bdc4662784b",
+  "sha256": "d63ea108034292688a72f0ec30e5a095a2df2a290ffd5a78ee12a94cb7fa2651",
+  "bytes": 3315501,
+  "scope": "Potion recovery tier tick marks + hover tooltips on Hero & Mercenary HP/MP sliders (plus compound-potion MP audit)",
+  "verification_mode": "python_lua51_eval_windows",
+  "native_luajit_x86": false,
+  "live_gameplay_test": false,
+  "bytecode_unchanged": true,
+  "register_gaps_v406": 0,
+  "lua51_eval": "PASS lua51_eval: hero/merc potion ticks, qi+equip math, hover tooltips, v1.426 regressions, 200x loop"
+}

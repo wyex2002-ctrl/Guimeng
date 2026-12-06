@@ -1,0 +1,17 @@
+{
+  "version": "v1.426",
+  "base_sha256": "b959a9e266aaed2d2a2c5c4b95e8b2afffd20defabad576d57679fe97bb6f57e",
+  "sha256": "2a89b02c4e650c18b96666632d6d8fcec13d3c43720104d723cf4bdc4662784b",
+  "bytes": 3311923,
+  "scope": "Hero/Mercenary slider ratio & max display, 3-slice rate button fix, TestRates INI persistence",
+  "verification_mode": "python_lua51_eval_windows",
+  "native_luajit_x86": false,
+  "live_gameplay_test": false,
+  "bytecode_unchanged": true,
+  "register_gaps_v406": 0,
+  "lua51_eval": "PASS lua51_eval: 5 sliders, 2-line wrap, 3-slice rate button, INI persistence, 200x loop",
+  "installation": {
+    "backup": "Lib/game.res.v1.425.bak",
+    "unchanged_save_files": 6
+  }
+}

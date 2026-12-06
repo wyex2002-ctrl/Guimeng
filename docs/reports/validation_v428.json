@@ -1,0 +1,13 @@
+{
+  "version": "v1.428",
+  "base_sha256": "d63ea108034292688a72f0ec30e5a095a2df2a290ffd5a78ee12a94cb7fa2651",
+  "sha256": "fb11a1cb208c6ed7179ceb718532d189b1fb497e3b4a6d785ca9d5f1492e50cc",
+  "bytes": 3315963,
+  "scope": "Fix slider/rate tooltip fixed-screen flag and coerce nil auto-potion checkbox states to false",
+  "verification_mode": "python_lua51_eval_windows",
+  "native_luajit_x86": false,
+  "live_gameplay_test": false,
+  "bytecode_unchanged": true,
+  "register_gaps_v406": 0,
+  "lua51_eval": "PASS lua51_eval: fixed=true tooltip coords, nil->false checkbox + potions_v298 merc drink, ticks, 200x loop"
+}

@@ -1,0 +1,13 @@
+{
+  "version": "v1.429",
+  "base_sha256": "fb11a1cb208c6ed7179ceb718532d189b1fb497e3b4a6d785ca9d5f1492e50cc",
+  "sha256": "f00351a8e0835a4f93b7c9c4c7b6a5e5b72b472ec109c97411b126ac966c276c",
+  "bytes": 3314727,
+  "scope": "Remove slider vertical tick lines, bonus summary, and per-potion heal amounts; show percentages only",
+  "verification_mode": "python_lua51_eval_windows",
+  "native_luajit_x86": false,
+  "live_gameplay_test": false,
+  "bytecode_unchanged": true,
+  "register_gaps_v406": 0,
+  "lua51_eval": "PASS lua51_eval: simplified percentage-only tooltip, zero tick lines, v1.428 checkbox + coords, 200x loop"
+}

@@ -1,0 +1,19 @@
+{
+  "version": "v1.432",
+  "base_sha256": "cc249d8fbf71531be7ef757715da65c82d56ed0225e6dc5c2a26c7895b168f51",
+  "sha256": "782aec7a2fc0756de715d8257caa5cd8894105f5733346345e5f69ec6cea92c9",
+  "bytes": 3323223,
+  "scope": "Laishi equipment UID during native item updates",
+  "native_luajit_x86": {
+    "normal": "UID_PASS pre-existing signature, same item, alias, separate duplicate, new item and precheck",
+    "hot": "UID_PASS pre-existing signature, same item, alias, separate duplicate, new item and precheck"
+  },
+  "v431_item_signature_accepted": true,
+  "native_module_bytecode_unchanged": true,
+  "live_gameplay_test": false,
+  "all_passed": true,
+  "installation": {
+    "backup": "Lib/game.res.v1.431.bak",
+    "unchanged_save_files": 7
+  }
+}
