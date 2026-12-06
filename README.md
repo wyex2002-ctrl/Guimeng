@@ -1,12 +1,60 @@
 # 归梦 v2.26 魔改维护工程
 
-**当前本地及发布版本 v1.432。** 「来世续缘」更新同一件装备时保留原 ID。两件独立装备的 ID 确认重复时，给本次更新的装备分配新 ID。[验证记录](docs/reports/validation_v432.json)
+**当前本地及发布版本 v1.457。** 「来世续缘」主角经验提示和经验条统一显示实际到账。修正旧显示倍率及等级上限可能导致的提示多报。[验证记录](docs/reports/validation_v457.json)
 
-[版本说明与验证](docs/v1.432.md) · [工程状态](PROJECT_STATUS.md) · [工程清单](maintenance/manifest.json)
+[玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.457.zip) · [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.457_maintenance.zip) · [SHA-256 校验值](https://github.com/wyex2002-ctrl/Guimeng/blob/downloads/checksums_v457.json)
 
-[玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.432.zip) · [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.432_maintenance.zip) · [SHA-256 校验值](https://github.com/wyex2002-ctrl/Guimeng/blob/downloads/checksums_v432.json)
+[版本说明](docs/v1.457.md) · [工程状态](PROJECT_STATUS.md) · [工程清单](maintenance/manifest.json) · [构建说明](维护包_构建说明.md)
 
-完整维护工程解压后运行 `python -B maintenance/patch_v432.py`。用游戏的 32 位 LuaJIT 2.0 运行 `python -B maintenance/verify_v432.py --runtime $luaJit20Executable`。
+**v1.456 历史本地版本。** 「来世续缘」挂机统计改为左对齐，每小时估算每 10 秒刷新。停止后保留 10 秒，再次挂机继续累计。已核对主角和佣兵的普通经验提示、实际到账与累计。[验证记录](docs/reports/validation_v456.json)
+
+**v1.455 历史本地版本。** 「来世续缘」新增挂机收益与重置按钮。金币包括拾取、自动出售和一键出售，经验排除聚灵符咒，暗金仅统计成功入包的 6 词条装备。已覆盖正式资源。[验证记录](docs/reports/validation_v455.json)
+
+**v1.454 历史本地版本。** 修复「来世续缘」主角移动回调因缺少 `Sys` 闪退。隔离 Windows 客户端已验证橙档挂机、移动、出售和存档。正式资源已覆盖。[验证记录](docs/reports/validation_v454.json)
+
+**v1.453 历史本地版本。** 「来世续缘」新增橙色自动拾取档，出售符合条件的 5 词条装备，按钮和说明共用装备名称配色。修复挂机移动和 Alt 绕过自动档位。[验证记录](docs/reports/validation_v453.json)
+
+**v1.452 历史本地版本。** 修复「来世续缘」原版移动拾取绕过黄档，并处理挂机时近处刷新怪物后仍追向远处的问题。[验证记录](docs/reports/validation_v452.json)
+
+**v1.451 历史本地版本。** 「来世续缘」增加黄档装备入包诊断。前台普通挂机、后台 Boss 挂机与暂停恢复的受控对照均按黄档出售蓝装。实机入包原因待日志定位。[验证记录](docs/reports/validation_v451.json)
+
+**v1.450 历史本地版本。** 「来世续缘」黄档按钮与悬停说明采用 4 词条装备名的纯黄色。已核对 3 词条匕首在蓝档和黄档的地面出售与入账。[验证记录](docs/reports/validation_v450.json)
+
+**v1.449 历史本地版本。** 「来世续缘」自动拾取在蓝档后新增黄色档，沿用蓝档的出售与保护规则，允许出售符合条件的 4 词条装备。已覆盖正式资源。[验证记录](docs/reports/validation_v449.json)
+
+**v1.448 历史本地版本。** 修复「来世续缘」Boss 模式识别和切档丢失守点的问题。已核对 62 种 Boss 的原生标记并通过真实死亡入口的受控回归。已覆盖正式资源。[验证记录](docs/reports/validation_v448.json)
+
+**v1.447 历史本地版本。** 「来世续缘」挂机复用原版右键跑步，跑完当前一步后接近战，优先最近可攻击目标。操作背包和一键出售时继续挂机。已覆盖正式资源。[验证记录](docs/reports/validation_v447.json)
+
+**v1.446 历史本地版本。** 「来世续缘」挂机移动使用本角色右键跑步的实际速度。隔离实机测得同一角色挂机移动由约 20 像素/秒提高至 260 像素/秒，与右键相同。已覆盖正式资源。[验证记录](docs/reports/validation_v446.json)
+
+**v1.445 历史本地版本。** 修复「来世续缘」挂机跑步速度过低。按原版寻路接口的速度换算，以同一路线验证逐帧移动。已覆盖正式资源，重启生效。[验证记录](docs/reports/validation_v445.json)
+
+**v1.444 历史本地版本。** 修复「来世续缘」挂机追到怪物后不普攻、手动暂停、关停、Boss 守点及重复寻路。普通模式仍全图寻怪。[版本说明](docs/v1.444.md) · [验证记录](docs/reports/validation_v444.json)
+
+**v1.443 历史本地版本。** 挂机按钮悬浮说明首行精简为「点击切换」，并将按钮位置整体上移 4 像素。[版本说明](docs/v1.443.md) · [验证记录](docs/reports/validation_v443.json)
+
+**v1.442 历史本地版本。** 将挂机悬浮栏收窄为单个「挂机」按钮（`54×24`），点击循环切换关闭/普通模式/boss模式，按钮文字、状态文字与悬浮说明栏均按对应模式着色。[版本说明](docs/v1.442.md) · [验证记录](docs/reports/validation_v442.json)
+
+**v1.441 历史本地版本。** 修复 `v1.440` 挂机悬浮栏进图闪退（改为原生 `font.显示配置` 与 `sp.显示_高级` 绘制并缓存状态文字解析）。[版本说明](docs/v1.441.md) · [验证记录](docs/reports/validation_v441.json)
+
+**v1.440 历史本地版本。** 修复挂机悬浮栏引擎注册与实时绘制问题，并将「普通挂机」「Boss挂机」按钮移至右上角地图下方（地图放大自动下移/避让）。[版本说明](docs/v1.440.md) · [验证记录](docs/reports/validation_v440.json)
+
+**v1.439 历史本地版本。** 新增「来世续缘」屏幕悬浮挂机栏（普通/Boss 双模式，全图分段寻怪、守点 8/12 格、手动让权与安全停机），并将 `Tab` 键改为与 `V` 键一致开关地图。[版本说明](docs/v1.439.md) · [验证记录](docs/reports/validation_v439.json)
+
+**v1.438 历史本地版本。** 补全 10 个自动突破至 5 级的主角技能（共 84 个可升 5 级）；残篇练满显示紫色且不显示“(满级)”。[版本说明](docs/v1.438.md) · [验证记录](docs/reports/validation_v438.json)
+
+**v1.437 历史本地版本。** 技能悬停满级提示区分颜色：可升 5 级技能在 3/4 级满级时显示蓝色，不能升 5 级及 5 级满级显示橙色。[版本说明](docs/v1.437.md) · [验证记录](docs/reports/validation_v437.json)
+
+**v1.436 历史本地版本。** 技能悬停说明栏改为靠左对齐，并在最下方显示当前技能等级、修炼值或“未习得”。[版本说明](docs/v1.436.md) · [验证记录](docs/reports/validation_v436.json)
+
+**v1.435 历史本地版本。** 启动界面只提供「来世续缘」。[版本说明](docs/v1.435.md) · [验证记录](docs/reports/validation_v435.json)
+
+**v1.434 历史本地版本。** 「来世续缘」佣兵闪避时，已学习的疾风和垂柳舞各自结算修炼。[版本说明](docs/v1.434.md) · [验证记录](docs/reports/validation_v434.json)
+
+**v1.433 历史本地版本。** 「来世续缘」恢复怪物攻击的命中判定，佣兵成功闪避会增加垂柳舞修炼。[版本说明](docs/v1.433.md) · [验证记录](docs/reports/validation_v433.json)
+
+**v1.432 历史发布版本。** 「来世续缘」更新同一件装备时保留原 ID。两件独立装备的 ID 确认重复时，给本次更新的装备分配新 ID。[验证记录](docs/reports/validation_v432.json)
 
 **v1.431 历史本地版本。** 修复更新道具、坐骑批次初始化、首次附魔和覆盖附魔后的物品签名误退。[验证记录](docs/reports/validation_v431.json)
 

@@ -1,0 +1,25 @@
+{
+  "version": "v1.437",
+  "base": "v1.436",
+  "bytes": 3325180,
+  "sha256": "da5a2c2eddfb2fe11251c8c6966b066263569a3710ba1c29d2ff193aef0ee307",
+  "changed_database_prototypes": [],
+  "changed_database_kgc_only": [
+    76,
+    22232
+  ],
+  "changed_runtime": [
+    "m14/781"
+  ],
+  "can_lv5_skills_verified_count": 74,
+  "register_scan": "passed",
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "SKILL_COLOR_PASS\tnormal\tblue(lv5-capable<5), orange(non-lv5 & lv5-maxed), 74-skill map, 200x",
+    "hot": "SKILL_COLOR_PASS\thot\tblue(lv5-capable<5), orange(non-lv5 & lv5-maxed), 74-skill map, 200x"
+  },
+  "installed_to_official": true,
+  "installed_sha256": "da5a2c2eddfb2fe11251c8c6966b066263569a3710ba1c29d2ff193aef0ee307",
+  "backup_sha256": "13c1359ae54257b317181d709e16a6099350bbffb81086270ce7fff8c53586f7",
+  "save_and_configuration_files_unchanged": 8,
+  "full_game_client_test": false
+}

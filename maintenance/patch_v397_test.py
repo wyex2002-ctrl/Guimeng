@@ -29,10 +29,10 @@ def edit_runtime(source):
 
 
 def build(output, *, base_path=BASE, base_sha=BASE_SHA, old=OLD, new=NEW, edit=edit_runtime,
-          edit_system=None, edit_core=None, edit_database=None):
+          edit_system=None, edit_core=None, edit_database=None, edit_native=None):
     base = base_path.read_bytes()
     assert sha256(base).hexdigest() == base_sha
-    outer, modules = decode(base, (12, 14))
+    outer, modules = decode(base, (12, 14, *(edit_native or ())))
     database, system = modules[12], modules[14]
     original = outer.protos[0].gc(12)
     bump_versions(database, system, old, new)
@@ -51,6 +51,9 @@ def build(output, *, base_path=BASE, base_sha=BASE_SHA, old=OLD, new=NEW, edit=e
     offset = update_database_tag(system, outer, base, original, packet, old_version=old,
                                  edit_runtime=edit, edit_core=update_core)
     set_string(outer.protos[0], 14, module_packet(system).hex().upper().encode('ascii'))
+    for mid, mutate in (edit_native or {}).items():
+        mutate(modules[mid])
+        set_string(outer.protos[0], mid, module_packet(modules[mid]).hex().upper().encode('ascii'))
     body = outer.rebuild()
     start = len(body) + len(base[-10:]) - offset
     assert body[start:start + len(packet)] == packet

@@ -1,0 +1,23 @@
+{
+  "version": "v1.454",
+  "base": "v1.453",
+  "bytes": 3344616,
+  "sha256": "22ea5043ed50c12af4b8c3730186b8088f5e8dc96412c2c6d87e935d7a5c609e",
+  "all_passed": true,
+  "windows_x86_luajit_2_0": {
+    "normal": "PASS reproduced v1.453 client error with no Sys in movement callbacks\r\nPASS captured native system state from the actual bridge factory; orange gear and yellow meat sold\r\nPASS ordinary bridge callers, disabled mode and the other story\r\nPASS orange button, dot, notice and tooltip use the five-affix equipment color",
+    "hot": "PASS reproduced v1.453 client error with no Sys in movement callbacks\r\nPASS captured native system state from the actual bridge factory; orange gear and yellow meat sold\r\nPASS ordinary bridge callers, disabled mode and the other story\r\nPASS orange button, dot, notice and tooltip use the five-affix equipment color"
+  },
+  "client_retest": {
+    "windows_isolated_client": true,
+    "copied_save_loaded": true,
+    "mode": "orange with normal auto-battle",
+    "movement_and_combat_observed": true,
+    "equipment_and_material_sale_notifications_observed": true,
+    "engine_errors": 0,
+    "automatic_save_commits_in_performance_log": 5,
+    "normal_exit_save_returned": true
+  },
+  "official_resource_installed": true,
+  "official_save_files_unchanged": 7
+}

@@ -1,0 +1,25 @@
+{
+  "version": "v1.444",
+  "base": "v1.443",
+  "bytes": 3339256,
+  "sha256": "961220ec9d024e893ce33093fb4f2c06193c0530ed836bb64a37d2f8bb5d3f75",
+  "database_bytecode_changed": false,
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "AUTOBATTLE_V444_PASS\tnormal\tnative melee handoff, stop, path, manual, boss anchor, pickup and map exit",
+    "hot": "AUTOBATTLE_V444_PASS\thot\tnative melee handoff, stop, path, manual, boss anchor, pickup and map exit"
+  },
+  "all_passed": true,
+  "installed_to_official": true,
+  "installed_sha256": "961220ec9d024e893ce33093fb4f2c06193c0530ed836bb64a37d2f8bb5d3f75",
+  "backup_sha256": "f6206cb1b504b8c686f46c2e6d47727fdda889fffd2a0a23975b79c412c0a13a",
+  "unchanged_save_and_config_files": 8,
+  "isolated_game_client": {
+    "map": "潘夜村落",
+    "normal_mode_player_kill": true,
+    "manual_movement_paused": true,
+    "switched_to_boss_and_closed": true,
+    "auto_pickup_observed": true,
+    "dual_slot_autosave_committed": true,
+    "boss_guard_checked_in_controlled_regression": true
+  }
+}

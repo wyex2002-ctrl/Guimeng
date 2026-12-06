@@ -1,0 +1,39 @@
+{
+  "version": "v1.446",
+  "base": "v1.445",
+  "bytes": 3339463,
+  "sha256": "6140f25c7a471b7499015c41584051e67d8b5af902d155eaef6049cdb18a5eaf",
+  "database_bytecode_changed": false,
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "MOTION_V446_PASS\tnormal\t20.000000000002\t130\t260\t260",
+    "hot": "MOTION_V446_PASS\thot\t20.000000000002\t130\t260\t260"
+  },
+  "all_passed": true,
+  "isolated_game_client": {
+    "map": "潘夜村落",
+    "live_movement_measurements": {
+      "v445_left": {
+        "median_px_per_second": 130.0,
+        "interval_count": 4
+      },
+      "v445_right": {
+        "median_px_per_second": 260.0,
+        "interval_count": 4
+      },
+      "v445_autobattle": {
+        "median_px_per_second": 20.0,
+        "interval_count": 660
+      },
+      "v446_autobattle": {
+        "median_px_per_second": 260.0,
+        "interval_count": 64
+      }
+    },
+    "player_kill_observed": true,
+    "measurement_scope": "Instrumented copies. Unobstructed motion intervals with direction ratio 1 and unchanged step target."
+  },
+  "installed_to_official": true,
+  "installed_sha256": "6140f25c7a471b7499015c41584051e67d8b5af902d155eaef6049cdb18a5eaf",
+  "backup_sha256": "95c77b8c633f44956ba9fcc68663731296ff1ff0c1d5972ca290e4c1ec15cd39",
+  "unchanged_save_and_config_files": 8
+}

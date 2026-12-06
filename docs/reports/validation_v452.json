@@ -1,0 +1,13 @@
+{
+  "version": "v1.452",
+  "base": "v1.451",
+  "bytes": 3344147,
+  "sha256": "766c383a8be4ffc6ca32fe7acdec7eea9cf7f54c35565814945bf9d7bc82477d",
+  "all_passed": true,
+  "client_reproduction": "v1.451 diagnostic log, database.lua:152771",
+  "windows_x86_luajit_2_0": {
+    "normal": "PASS reproduced v1.451 native movement pickup while yellow and unfocused\r\nPASS movement defers to the active mode and original landing deadline\r\nPASS protected equipment, Alt, disabled mode and other story\r\nPASS reproduced v1.451 leaving a nearby respawning monster\r\nPASS new close spawn stops distant route after the current stride and gets the next attack\r\nPASS bounded wait, Boss priority and guard, and adjacent previously blocked enemy",
+    "hot": "PASS reproduced v1.451 native movement pickup while yellow and unfocused\r\nPASS movement defers to the active mode and original landing deadline\r\nPASS protected equipment, Alt, disabled mode and other story\r\nPASS reproduced v1.451 leaving a nearby respawning monster\r\nPASS new close spawn stops distant route after the current stride and gets the next attack\r\nPASS bounded wait, Boss priority and guard, and adjacent previously blocked enemy"
+  },
+  "client_retest": false
+}

@@ -1,0 +1,26 @@
+{
+  "version": "v1.455",
+  "base": "v1.454",
+  "bytes": 3349296,
+  "sha256": "1c5639a5977466d82dc7473221d3e6e6bf55d594236dda1b9b8afd464a36fe88",
+  "all_passed": true,
+  "windows_x86_luajit_2_0": {
+    "normal": "PASS native gold, successful six-affix pickup, full-bag rejection and automatic sale\r\nPASS one-click sale credits once after confirmation and excludes failed payment\r\nPASS native ordinary XP split, level-up and cap, manual Spirit talisman, nested legacy auto-claim, other awards excluded\r\nPASS mode handoff, stopped totals, new session and the other story",
+    "hot": "PASS native gold, successful six-affix pickup, full-bag rejection and automatic sale\r\nPASS one-click sale credits once after confirmation and excludes failed payment\r\nPASS native ordinary XP split, level-up and cap, manual Spirit talisman, nested legacy auto-claim, other awards excluded\r\nPASS mode handoff, stopped totals, new session and the other story"
+  },
+  "client_retest": {
+    "windows_isolated_client": true,
+    "copied_save_loaded": true,
+    "hud_hero_and_merc_xp_increased": true,
+    "hourly_rates_appeared_after_60_seconds": true,
+    "reset_cleared_all_totals_without_stopping_bot": true,
+    "one_click_sale_amount_matched_wallet_delta": 71270,
+    "automatic_sale_increased_hud_gold": true,
+    "automatic_save_committed": true,
+    "normal_exit_save_returned": true,
+    "ground_coin_final_adjustment": "Retested using the actual m76/2 and m12/6500 callbacks on Windows x86 LuaJIT."
+  },
+  "official_resource_installed": true,
+  "official_save_files_unchanged": 7,
+  "backup": "game.res.v1.454.bak"
+}

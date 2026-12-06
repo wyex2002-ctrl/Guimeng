@@ -1,0 +1,27 @@
+{
+  "version": "v1.438",
+  "base": "v1.437",
+  "bytes": 3325312,
+  "sha256": "c6b60eb66bb198e33a65651b71fee0573eb875b1fe47899603febfc3f6f8cb3f",
+  "changed_database_prototypes": [],
+  "changed_database_kgc_only": [
+    76,
+    22232
+  ],
+  "changed_runtime": [
+    "m14/781"
+  ],
+  "can_lv5_books_count": 74,
+  "can_lv5_auto_count": 10,
+  "can_lv5_total_count": 84,
+  "register_scan": "passed",
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "SKILL_V438_PASS\tnormal\t84-skill lv5 map (74 books + 10 auto), purple 残篇 no-(满级), 200x",
+    "hot": "SKILL_V438_PASS\thot\t84-skill lv5 map (74 books + 10 auto), purple 残篇 no-(满级), 200x"
+  },
+  "installed_to_official": true,
+  "installed_sha256": "c6b60eb66bb198e33a65651b71fee0573eb875b1fe47899603febfc3f6f8cb3f",
+  "backup_sha256": "da5a2c2eddfb2fe11251c8c6966b066263569a3710ba1c29d2ff193aef0ee307",
+  "save_and_configuration_files_unchanged": 8,
+  "full_game_client_test": false
+}

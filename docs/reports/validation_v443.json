@@ -1,0 +1,19 @@
+{
+  "version": "v1.443",
+  "base": "v1.442",
+  "bytes": 3340588,
+  "sha256": "f6206cb1b504b8c686f46c2e6d47727fdda889fffd2a0a23975b79c412c0a13a",
+  "changed_database_prototypes": [],
+  "changed_database_kgc_only": [
+    76,
+    22232
+  ],
+  "changed_runtime": [
+    "m14/781"
+  ],
+  "register_scan": "passed",
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "HUD_TWEAK_V443_PASS\tnormal\ttrimmed tooltip, -4px Y, 200x",
+    "hot": "HUD_TWEAK_V443_PASS\thot\ttrimmed tooltip, -4px Y, 200x"
+  }
+}

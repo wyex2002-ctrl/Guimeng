@@ -1,0 +1,18 @@
+{
+  "version": "v1.445",
+  "base": "v1.444",
+  "bytes": 3339398,
+  "sha256": "95c77b8c633f44956ba9fcc68663731296ff1ff0c1d5972ca290e4c1ec15cd39",
+  "database_bytecode_changed": false,
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "MOVEMENT_V445_PASS\tnormal\t6\t30\t30\t1\t5\t5\t11.9\t57.5\t57.5",
+    "hot": "MOVEMENT_V445_PASS\thot\t6\t30\t30\t1\t5\t5\t11.9\t57.5\t57.5"
+  },
+  "all_passed": true,
+  "installed_to_official": true,
+  "installed_sha256": "95c77b8c633f44956ba9fcc68663731296ff1ff0c1d5972ca290e4c1ec15cd39",
+  "backup_sha256": "961220ec9d024e893ce33093fb4f2c06193c0530ed836bb64a37d2f8bb5d3f75",
+  "full_game_client_test": false,
+  "requires_game_restart": true,
+  "save_files_modified_by_patch": false
+}

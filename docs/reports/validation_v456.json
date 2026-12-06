@@ -1,0 +1,23 @@
+{
+  "version": "v1.456",
+  "base": "v1.455",
+  "bytes": 3349728,
+  "sha256": "88cf104dc4d98567a1b66c9807eefb7a4c6eb189d2ef40bbd4a7522b8177e5f9",
+  "all_passed": true,
+  "windows_x86_luajit_2_0": {
+    "normal": "PASS low-level kills: hero 300 / mercenary 30, then hero 15 / mercenary 150; messages match applied XP and 315 / 180 totals\nPASS Spirit talisman can increase real XP without increasing either counter\nPASS left alignment, reset below the panel, 10-second hourly cadence, delayed hide, and resume without losing totals or effective time",
+    "hot": "PASS low-level kills: hero 300 / mercenary 30, then hero 15 / mercenary 150; messages match applied XP and 315 / 180 totals\nPASS Spirit talisman can increase real XP without increasing either counter\nPASS left alignment, reset below the panel, 10-second hourly cadence, delayed hide, and resume without losing totals or effective time"
+  },
+  "client_retest": {
+    "windows_isolated_client": true,
+    "copied_save_loaded": true,
+    "hero_bar_delta_matched_hud": 4545,
+    "left_aligned_rows_and_bottom_reset": true,
+    "reset_click_cleared_without_stopping": true,
+    "stop_then_hidden_and_resume_preserved_totals": true,
+    "quick_save_commits": 7
+  },
+  "official_resource_installed": true,
+  "official_save_files_unchanged": 7,
+  "backup": "game.res.v1.455.bak"
+}

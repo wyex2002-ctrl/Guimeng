@@ -1,0 +1,23 @@
+{
+  "version": "v1.436",
+  "base": "v1.435",
+  "bytes": 3324707,
+  "sha256": "13c1359ae54257b317181d709e16a6099350bbffb81086270ce7fff8c53586f7",
+  "changed_database_prototypes": [],
+  "changed_database_kgc_only": [
+    76
+  ],
+  "changed_runtime": [
+    "m14/781"
+  ],
+  "register_scan": "passed",
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "SKILL_TOOLTIP_PASS\tnormal\tleft-align, blank-line, hero/merc/canpian/max/unlearned, live-refresh, 200x",
+    "hot": "SKILL_TOOLTIP_PASS\thot\tleft-align, blank-line, hero/merc/canpian/max/unlearned, live-refresh, 200x"
+  },
+  "installed_to_official": true,
+  "installed_sha256": "13c1359ae54257b317181d709e16a6099350bbffb81086270ce7fff8c53586f7",
+  "backup_sha256": "5408e183c10c8609d12e9fe2cf39183c9ec136e9abf824ab9443550ccb661e0b",
+  "save_and_configuration_files_unchanged": 8,
+  "full_game_client_test": false
+}

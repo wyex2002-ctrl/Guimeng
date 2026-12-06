@@ -1,0 +1,24 @@
+{
+  "version": "v1.441",
+  "base": "v1.440",
+  "bytes": 3340003,
+  "sha256": "4890d979a0aba9a3833c598e590107d3164e9180468eb4ed4930b12221ec44dd",
+  "changed_database_prototypes": [],
+  "changed_database_kgc_only": [
+    76,
+    22232
+  ],
+  "changed_runtime": [
+    "m14/781"
+  ],
+  "register_scan": "passed",
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "HUD_DRAW_V441_PASS\tnormal\tfont.显示配置, sp.显示_高级, cached status, 200x",
+    "hot": "HUD_DRAW_V441_PASS\thot\tfont.显示配置, sp.显示_高级, cached status, 200x"
+  },
+  "installed_to_official": true,
+  "installed_sha256": "4890d979a0aba9a3833c598e590107d3164e9180468eb4ed4930b12221ec44dd",
+  "backup_sha256": "ecd4cbae5828643bd4419a4e495c8089e981bd2058421804f28486653a43e507",
+  "save_and_configuration_files_unchanged": 8,
+  "full_game_client_test": false
+}

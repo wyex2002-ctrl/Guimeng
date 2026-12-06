@@ -1,0 +1,13 @@
+{
+  "version": "v1.451",
+  "base": "v1.450",
+  "bytes": 3343580,
+  "sha256": "2cf947dd446324e227815e75627b8edbcb7a3a34c837270ce7f420aaef5dfff1",
+  "all_passed": true,
+  "client_reproduction": false,
+  "pickup_workflow_changed": false,
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "PASS native drop and landing, normal bot, foreground\r\nPASS native drop and landing, Boss bot, window unfocused, no key pressed\r\nPASS paused in background, still sells after resume\r\nPASS reported alternative path, explicit Alt puts it in bag\r\nPASS traces separate Alt, automatic keep reason and native pickup; bounded at 24",
+    "hot": "PASS native drop and landing, normal bot, foreground\r\nPASS native drop and landing, Boss bot, window unfocused, no key pressed\r\nPASS paused in background, still sells after resume\r\nPASS reported alternative path, explicit Alt puts it in bag\r\nPASS traces separate Alt, automatic keep reason and native pickup; bounded at 24"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": "v1.442",
+  "base": "v1.441",
+  "bytes": 3340631,
+  "sha256": "3e96d9b55d8e088a30539365ccbc3afb13b680af048450a0322b28a174391a60",
+  "changed_database_prototypes": [],
+  "changed_database_kgc_only": [
+    76,
+    22232
+  ],
+  "changed_runtime": [
+    "m14/781"
+  ],
+  "register_scan": "passed",
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "HUD_SINGLE_BTN_V442_PASS\tnormal\t3-state cycle, colors, tooltip, 200x",
+    "hot": "HUD_SINGLE_BTN_V442_PASS\thot\t3-state cycle, colors, tooltip, 200x"
+  }
+}

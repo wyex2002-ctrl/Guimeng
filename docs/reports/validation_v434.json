@@ -1,0 +1,21 @@
+{
+  "version": "v1.434",
+  "base": "v1.433",
+  "bytes": 3323265,
+  "sha256": "d6ad4b5369c3f5cfaad78b609ca86f44199927af0dfab1b82b77205269a32383",
+  "updated_callback": "m12/18043",
+  "affected_modules": [
+    12,
+    14
+  ],
+  "register_scan": "passed",
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "GALE_PASS\tnormal\tmiss, hit, elemental dodge, skill combinations, caps and both stories",
+    "hot": "GALE_PASS\thot\tmiss, hit, elemental dodge, skill combinations, caps and both stories"
+  },
+  "installed_to_official": true,
+  "installed_sha256": "d6ad4b5369c3f5cfaad78b609ca86f44199927af0dfab1b82b77205269a32383",
+  "backup_sha256": "a7ef84f773dec7ad36a564f356ccff93657b20cbceea189c3eec8c5ce3bdb4f9",
+  "save_and_configuration_files_unchanged": 7,
+  "full_game_client_test": false
+}

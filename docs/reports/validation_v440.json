@@ -1,0 +1,24 @@
+{
+  "version": "v1.440",
+  "base": "v1.439",
+  "bytes": 3339855,
+  "sha256": "ecd4cbae5828643bd4419a4e495c8089e981bd2058421804f28486653a43e507",
+  "changed_database_prototypes": [],
+  "changed_database_kgc_only": [
+    76,
+    22232
+  ],
+  "changed_runtime": [
+    "m14/781"
+  ],
+  "register_scan": "passed",
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "HUD_V440_PASS\tnormal\tSys.add, live-draw, 5 map states, z-order, click, 200x",
+    "hot": "HUD_V440_PASS\thot\tSys.add, live-draw, 5 map states, z-order, click, 200x"
+  },
+  "installed_to_official": true,
+  "installed_sha256": "ecd4cbae5828643bd4419a4e495c8089e981bd2058421804f28486653a43e507",
+  "backup_sha256": "64b955a3cea4c75714ea6cf006763a0e80857778cd41ec9916a2e68f57a790df",
+  "save_and_configuration_files_unchanged": 8,
+  "full_game_client_test": false
+}

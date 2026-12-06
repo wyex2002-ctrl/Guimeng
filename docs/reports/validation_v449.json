@@ -1,0 +1,19 @@
+{
+  "version": "v1.449",
+  "base": "v1.448",
+  "bytes": 3342446,
+  "sha256": "8b407de2ebebb7e9ded66c8ee94e52efa35b349ee98f57d2e7852785a2a86682",
+  "database_bytecode_changed": false,
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "YELLOW_PICKUP_V449_PASS\tnormal\tcycle, colors, 2s landing, blue/yellow 4-affix boundary, protected items, batch credit, retry and Alt",
+    "hot": "YELLOW_PICKUP_V449_PASS\thot\tcycle, colors, 2s landing, blue/yellow 4-affix boundary, protected items, batch credit, retry and Alt"
+  },
+  "all_passed": true,
+  "installed_to_official": true,
+  "installed_sha256": "8b407de2ebebb7e9ded66c8ee94e52efa35b349ee98f57d2e7852785a2a86682",
+  "backup_sha256": "a772755559c1cd666b018e23ceaab0410a99d3df63a8f5d9ee5a4c86ca859d9c",
+  "save_files_written_by_patch": false,
+  "save_and_config_hashes_match": true,
+  "checked_save_and_config_file_count": 8,
+  "full_game_client_test": false
+}

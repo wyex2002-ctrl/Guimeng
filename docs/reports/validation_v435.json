@@ -1,0 +1,21 @@
+{
+  "version": "v1.435",
+  "base": "v1.434",
+  "bytes": 3323256,
+  "sha256": "5408e183c10c8609d12e9fe2cf39183c9ec136e9abf824ab9443550ccb661e0b",
+  "changed_database_prototypes": [
+    76,
+    146,
+    22232
+  ],
+  "register_scan": "passed",
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "LAISHI_LOGIN_PASS\tnormal\tregistrations, old preferences, difficulty, character selection and transition",
+    "hot": "LAISHI_LOGIN_PASS\thot\tregistrations, old preferences, difficulty, character selection and transition"
+  },
+  "installed_to_official": true,
+  "installed_sha256": "5408e183c10c8609d12e9fe2cf39183c9ec136e9abf824ab9443550ccb661e0b",
+  "backup_sha256": "d6ad4b5369c3f5cfaad78b609ca86f44199927af0dfab1b82b77205269a32383",
+  "save_and_configuration_files_unchanged": 8,
+  "full_game_client_test": false
+}

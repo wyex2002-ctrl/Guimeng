@@ -1,0 +1,12 @@
+{
+  "version": "v1.453",
+  "base": "v1.452",
+  "bytes": 3344565,
+  "sha256": "a5b4af1d13493279cf2c6cb1cd6ed24bf0563a02fff980a8228f21c3f0e77f02",
+  "all_passed": true,
+  "windows_x86_luajit_2_0": {
+    "normal": "PASS v1.452 movement bypass reproduced with a separate script environment\r\nPASS native movement uses live yellow mode and waits two seconds for blue gear and quality meat\r\nPASS orange sells through five affixes, ordinary books and meat; keeps six and existing protections\r\nPASS Alt cannot override an active bot pickup mode; manual Alt still works outside it\r\nPASS orange retries failed credit, disabled mode and other story retain native behavior\r\nPASS orange button, dot, notice and tooltip use the five-affix equipment color",
+    "hot": "PASS v1.452 movement bypass reproduced with a separate script environment\r\nPASS native movement uses live yellow mode and waits two seconds for blue gear and quality meat\r\nPASS orange sells through five affixes, ordinary books and meat; keeps six and existing protections\r\nPASS Alt cannot override an active bot pickup mode; manual Alt still works outside it\r\nPASS orange retries failed credit, disabled mode and other story retain native behavior\r\nPASS orange button, dot, notice and tooltip use the five-affix equipment color"
+  },
+  "client_retest": false
+}

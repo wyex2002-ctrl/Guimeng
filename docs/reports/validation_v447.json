@@ -1,0 +1,27 @@
+{
+  "version": "v1.447",
+  "base": "v1.446",
+  "bytes": 3340500,
+  "sha256": "ffa6650621c07e2f7fa5e5be98fed0dd0c1404684ff0ce92845b2cac02fd63e0",
+  "database_bytecode_changed": false,
+  "isolated_windows_x86_luajit_2_0": {
+    "normal": "AUTOBATTLE_V447_PASS\tnormal\tnative two-tile running, smooth handoff, nearest target, inventory and prompt, Boss and portal",
+    "hot": "AUTOBATTLE_V447_PASS\thot\tnative two-tile running, smooth handoff, nearest target, inventory and prompt, Boss and portal"
+  },
+  "all_passed": true,
+  "installed_to_official": true,
+  "installed_sha256": "ffa6650621c07e2f7fa5e5be98fed0dd0c1404684ff0ce92845b2cac02fd63e0",
+  "backup_sha256": "6140f25c7a471b7499015c41584051e67d8b5af902d155eaef6049cdb18a5eaf",
+  "save_files_written_by_patch": false,
+  "save_and_config_hashes_match": true,
+  "checked_save_and_config_file_count": 8,
+  "isolated_game_client": {
+    "map": "潘夜村落",
+    "player_kill": true,
+    "inventory_active": true,
+    "sorted_inventory_during_autobattle": true,
+    "sale_confirmation_active": true,
+    "sale_completed_during_autobattle": true,
+    "sale_gold_received": 58486
+  }
+}

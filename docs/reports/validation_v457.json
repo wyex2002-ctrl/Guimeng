@@ -1,0 +1,32 @@
+{
+  "version": "v1.457",
+  "base": "v1.456",
+  "bytes": 3350171,
+  "sha256": "8350bcd7e70f3271a1b3e134dfe7e0c6b29444cbf05e9eb4412a371cb8c05fbc",
+  "base_sha256": "88cf104dc4d98567a1b66c9807eefb7a4c6eb189d2ef40bbd4a7522b8177e5f9",
+  "all_passed": true,
+  "windows_x86_luajit_2_0": {
+    "normal": "PASS old client reports 600 for 300 real XP and 80 at cap/gated awards\nPASS actual hero XP notice matches stored amount, cap, blocked receipt, inactive bot and unscaled bar",
+    "hot": "PASS old client reports 600 for 300 real XP and 80 at cap/gated awards\nPASS actual hero XP notice matches stored amount, cap, blocked receipt, inactive bot and unscaled bar"
+  },
+  "client_retest": {
+    "windows_isolated_client": true,
+    "copied_save_loaded": true,
+    "hero_xp_before": 4903280,
+    "hero_xp_after": 4964780,
+    "hero_notice": 61500,
+    "hero_hud_delta": 61500,
+    "merc_notice": 43050,
+    "merc_hud_delta": 43050,
+    "quick_save_commits": 4
+  },
+  "reviewed_prior_exit": {
+    "time": "2026-12-07 08:29:12",
+    "script": 1934,
+    "exit_button_stack": true,
+    "save_returned": true
+  },
+  "official_resource_installed": true,
+  "official_save_files_unchanged": 7,
+  "backup": "game.res.v1.456.bak"
+}
