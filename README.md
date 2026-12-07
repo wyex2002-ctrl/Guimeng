@@ -1,6 +1,18 @@
 # 归梦维护下载
 
-## 最新下载 · v1.457
+## 最新下载 · v1.472
+
+魔血之魂晶停止掉落。本次发布还包含极品词条和附魔调整、固定困难难度、普通经验恢复原版倍率，以及挂机和远程连发更新。 [源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.472.md)
+
+- [玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.472.zip)
+- [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.472_maintenance.zip)
+- [SHA-256 校验值](checksums_v472.json)
+
+两个包均为免密码的普通 ZIP。玩家包随附最新版 使用说明_玩家版.txt。
+
+## 历史下载
+
+### v1.457
 
 「来世续缘」主角经验提示改为显示实际到账，修正旧显示倍率与等级上限导致的多报。包含挂机收益、装备小锁后的自动拾取调整与近期维护修复。 [源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.457.md)
 
@@ -10,7 +22,6 @@
 
 两个包均为免密码的普通 ZIP。玩家包随附最新版 使用说明_玩家版.txt。
 
-## 历史下载
 
 ### v1.432
 
