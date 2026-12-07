@@ -1,0 +1,9 @@
+{
+  "version": "v1.470",
+  "base": "v1.469",
+  "base_sha256": "ae2718442f6475f5c1ad188c72914b31be418e210af82add13bec5fde1520a9a",
+  "sha256": "fd71fb59f35c4ee6f4f2d12a591f81be3969795d85626d80ada5e1a1e7a9e6ef",
+  "bytes": 3355265,
+  "all_passed": true,
+  "scope": "32-bit LuaJIT 2.0 native equipment generator, all 11 equipment subtypes, exact pool diffs, generated numeric values, shoe limit with and without strong element, alternate story bypass"
+}

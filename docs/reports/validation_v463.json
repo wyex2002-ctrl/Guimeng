@@ -1,0 +1,37 @@
+{
+  "version": "v1.463",
+  "base": "v1.462",
+  "base_sha256": "86a291e1517b4d9e99d5083a18c2b324566e1fd86296eec059555dc75f205bd2",
+  "sha256": "531db45a9d24ebc93fb297ded295a4cd9e95bc422688adcfd86396bb8eb7bca8",
+  "bytes": 3351823,
+  "hold_seconds": 0.5,
+  "windows_x86_luajit_2_0": {
+    "normal": [
+      "PASS half-second threshold for both keys, at 15/30/60/100 FPS",
+      "PASS old v1.462 native busy branch reproduces the skill queue blockage",
+      "PASS real 月魂断玉 / 大火球 casts start in turn and set CD; busy frames and manual queues are respected",
+      "PASS targetless attempts per simulated second 10 -> 6; dragging preserves both slots and casting resumes"
+    ],
+    "hot": [
+      "PASS half-second threshold for both keys, at 15/30/60/100 FPS",
+      "PASS old v1.462 native busy branch reproduces the skill queue blockage",
+      "PASS real 月魂断玉 / 大火球 casts start in turn and set CD; busy frames and manual queues are respected",
+      "PASS targetless attempts per simulated second 10 -> 6; dragging preserves both slots and casting resumes"
+    ]
+  },
+  "all_passed": true,
+  "installed_to_official": true,
+  "client_playtest": false,
+  "save_file_hashes_all_match": true,
+  "save_files_unchanged": 7,
+  "baseline_observations": {
+    "local_time": "2026-12-07 22:16:07",
+    "skill_pair": [
+      "月魂断玉",
+      "大火球"
+    ],
+    "busy_request_left_next_skill_set": true,
+    "observed_alt_pickup_peak_ms": 52,
+    "peak_source": "guimeng_critical_latest.txt 22:16:50, after repeat stopped"
+  }
+}

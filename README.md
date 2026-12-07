@@ -1,10 +1,40 @@
 # 归梦 v2.26 魔改维护工程
 
-**当前本地及发布版本 v1.457。** 「来世续缘」主角经验提示和经验条统一显示实际到账。修正旧显示倍率及等级上限可能导致的提示多报。[验证记录](docs/reports/validation_v457.json)
+**当前本地及发布版本 v1.472。** 移除魔血之魂晶的怪物掉落。[验证记录](docs/reports/validation_v472.json)
 
-[玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.457.zip) · [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.457_maintenance.zip) · [SHA-256 校验值](https://github.com/wyex2002-ctrl/Guimeng/blob/downloads/checksums_v457.json)
+[玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.472.zip) · [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.472_maintenance.zip) · [SHA-256 校验值](https://github.com/wyex2002-ctrl/Guimeng/blob/downloads/checksums_v472.json)
 
-[版本说明](docs/v1.457.md) · [工程状态](PROJECT_STATUS.md) · [工程清单](maintenance/manifest.json) · [构建说明](维护包_构建说明.md)
+[版本说明](docs/v1.472.md) · [工程状态](PROJECT_STATUS.md) · [工程清单](maintenance/manifest.json) · [构建说明](维护包_构建说明.md)
+
+**v1.471 历史本地版本。** 附魔卷移除五类属性。[验证记录](docs/reports/validation_v471.json)
+
+**v1.470 历史本地版本。** 调整武器、防具和首饰的极品词条。[验证记录](docs/reports/validation_v470.json)
+
+**v1.469 历史本地版本。** 取消普通经验额外双倍，恢复原版倍率。[验证记录](docs/reports/validation_v469.json)
+
+**v1.468 历史本地版本。** 新建角色只赠送 1 个聚灵符咒（灵）。[验证记录](docs/reports/validation_v468.json)
+
+**v1.467 历史本地版本。** 地面金币只显示名称。选人界面固定为困难，保留勾选标记，文字和勾一同上移一行。[验证记录](docs/reports/validation_v467.json)
+
+**v1.466 历史本地版本。** 「来世续缘」挂机提示的「点击切换」改为天蓝色。[验证记录](docs/reports/validation_v466.json)
+
+**v1.465 历史本地版本。** 「来世续缘」挂机悬停说明按玩家指定文案分三行显示。[验证记录](docs/reports/validation_v465.json)
+
+**v1.464 历史本地版本。** 「来世续缘」普通与 Boss 挂机共用快捷栏的两个绿框。选中的远程单体技能在射程内轮流施放，关闭挂机时一并取消。[验证记录](docs/reports/validation_v464.json)
+
+**v1.463 历史本地版本。** 「来世续缘」远程技能长按连发改为 0.5 秒，修复双技能收招期间遗留施法请求堵住队列。[验证记录](docs/reports/validation_v463.json)
+
+**v1.462 历史本地版本。** 「来世续缘」点击界面或中立对象、拖拽物品或技能时保留连发，操作结束后继续。[验证记录](docs/reports/validation_v462.json)
+
+**v1.461 历史本地版本。** 「来世续缘」远程单体技能支持同时开启两个长按连发，轮流尝试施法，各自开关。[验证记录](docs/reports/validation_v461.json)
+
+**v1.460 历史本地版本。** 「来世续缘」按 Tab 打开大地图时，挂机按钮与收益栏贴近地图可见底边，底部空间不足时仍避让。[验证记录](docs/reports/validation_v460.json)
+
+**v1.459 历史本地版本。** 「来世续缘」主角攻击魔法结算完成后恢复待机动画，保持原有收招等待和近战表现。[验证记录](docs/reports/validation_v459.json)
+
+**v1.458 历史本地版本。** 「来世续缘」挂机首次出手后会锁定远程怪，怪物后退时走完当前一步再追。目标失效或无法安全追击时换目标，Boss 优先级和守点有效。[验证记录](docs/reports/validation_v458.json)
+
+**v1.457 历史发布版本。** 「来世续缘」主角经验提示和经验条统一显示实际到账。修正旧显示倍率及等级上限可能导致的提示多报。[验证记录](docs/reports/validation_v457.json)
 
 **v1.456 历史本地版本。** 「来世续缘」挂机统计改为左对齐，每小时估算每 10 秒刷新。停止后保留 10 秒，再次挂机继续累计。已核对主角和佣兵的普通经验提示、实际到账与累计。[验证记录](docs/reports/validation_v456.json)
 

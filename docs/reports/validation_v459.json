@@ -1,0 +1,32 @@
+{
+  "version": "v1.459",
+  "base": "v1.458",
+  "bytes": 3351828,
+  "sha256": "16508193476123fdee8311cb757b777cce4b3e5dfbbc58563168d616fa568b93",
+  "base_sha256": "c88a90fb84c265c7cdf5183fc32d4cccfe51a963bf952da3022854289401ded4",
+  "windows_x86_luajit_2_0": {
+    "normal": [
+      "PASS old freeze reproduced; four offensive skills resume synchronized idle frames without changing recovery",
+      "PASS pending spell, friendly cast, pause, script, death, knockback and incomplete animation guards",
+      "PASS existing melee animation and timing unchanged; 200 repeated spell recoveries"
+    ],
+    "hot": [
+      "PASS old freeze reproduced; four offensive skills resume synchronized idle frames without changing recovery",
+      "PASS pending spell, friendly cast, pause, script, death, knockback and incomplete animation guards",
+      "PASS existing melee animation and timing unchanged; 200 repeated spell recoveries"
+    ]
+  },
+  "skills": [
+    "火球术",
+    "雷电术",
+    "冰咆哮",
+    "灵魂火符"
+  ],
+  "changed_hero_prototype": 87,
+  "register_gaps": 0,
+  "autosave_interval_ms": 3000,
+  "all_passed": true,
+  "installed_to_official": true,
+  "save_files_unchanged": 7,
+  "client_playtest": false
+}

@@ -1,0 +1,16 @@
+{
+  "version": "v1.467",
+  "base": "v1.466",
+  "base_sha256": "a86320d8eb1e439b83af0a6221f82432038c654c2c3b417774a0f025630915be",
+  "sha256": "a870b766d9ab350482d3ef4b36a44e8aa733aa502fc3adc1d5a5f80865929e7c",
+  "bytes": 3354975,
+  "windows_x86_luajit_2_0": [
+    "PASS startup, restore and former selections are Hard",
+    "PASS native coin labels hide quantities and retain the pickup amount"
+  ],
+  "all_passed": true,
+  "installed_to_official": true,
+  "client_playtest": false,
+  "save_files_unchanged": 7,
+  "save_file_hashes_all_match": true
+}

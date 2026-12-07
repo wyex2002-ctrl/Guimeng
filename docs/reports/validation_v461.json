@@ -1,0 +1,30 @@
+{
+  "version": "v1.461",
+  "base": "v1.460",
+  "base_sha256": "cde7ee59a5bc1094ca4d7b86af866cc8e396eee5e7c3bc11ba45cbf9726e277b",
+  "sha256": "036ceccb6d24714efcb7a32780b9450ff2d23a0621f562236a364a9975fffd6e",
+  "bytes": 3351793,
+  "windows_x86_luajit_2_0": {
+    "normal": [
+      "PASS v1.460 reproduces losing the first repeat hotkey when pressing the second",
+      "PASS both one-second holds, slot highlights, alternating attempts, third-key limit and per-key toggling",
+      "PASS cooldown skips, manual priority, one in-flight request and pending-target ownership",
+      "PASS rebind invalidation, single-target filter, split short holds, movement, stiffness, map and Escape",
+      "PASS repeated native input, hold and dispatch cycles"
+    ],
+    "hot": [
+      "PASS v1.460 reproduces losing the first repeat hotkey when pressing the second",
+      "PASS both one-second holds, slot highlights, alternating attempts, third-key limit and per-key toggling",
+      "PASS cooldown skips, manual priority, one in-flight request and pending-target ownership",
+      "PASS rebind invalidation, single-target filter, split short holds, movement, stiffness, map and Escape",
+      "PASS repeated native input, hold and dispatch cycles"
+    ]
+  },
+  "border_register_gaps": 0,
+  "repeat_slots": 2,
+  "hold_seconds": 1,
+  "all_passed": true,
+  "installed_to_official": true,
+  "client_playtest": false,
+  "save_files_unchanged": 7
+}

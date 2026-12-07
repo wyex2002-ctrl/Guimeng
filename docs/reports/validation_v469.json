@@ -1,0 +1,22 @@
+{
+  "version": "v1.469",
+  "base": "v1.468",
+  "base_sha256": "ddf4e18cc8e0f1671cf8bf3b66fb0a27caab39ebe9694018b9d8a7ff83bb3398",
+  "sha256": "ae2718442f6475f5c1ad188c72914b31be418e210af82add13bec5fde1520a9a",
+  "bytes": 3354977,
+  "windows_x86_luajit_2_0": [
+    "PASS old native XP, mercenary split, death penalty, receipts and talisman claim",
+    "PASS new native XP, mercenary split, death penalty, receipts and talisman claim"
+  ],
+  "all_passed": true,
+  "installed_to_official": true,
+  "client_playtest": false,
+  "save_files_checked": 7,
+  "save_file_hashes_all_match": true,
+  "reference": {
+    "file": "../归梦[激活版]1/归梦[完整客户端]/Lib/game.res",
+    "sha256": "9de7fd072aa800aabf050e4601c3b49e271cf59f03673f599dec7b03129f27b3",
+    "prototype": "12/241",
+    "comparison": "original rounds the modified award before distribution without doubling"
+  }
+}

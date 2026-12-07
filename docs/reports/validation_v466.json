@@ -1,0 +1,17 @@
+{
+  "version": "v1.466",
+  "base": "v1.465",
+  "base_sha256": "a0dbc3f71f7c9cf4b2ddbda2d0b658014869b8f03ff932839c81600460996334",
+  "sha256": "a86320d8eb1e439b83af0a6221f82432038c654c2c3b417774a0f025630915be",
+  "bytes": 3354907,
+  "heading_color": "#87CEEB",
+  "instruction_color": "#BFBFBF",
+  "windows_x86_luajit_2_0": [
+    "PASS actual hover callback sends the sky blue heading, three gray lines, original mode summaries and screen-safe position"
+  ],
+  "all_passed": true,
+  "installed_to_official": true,
+  "client_playtest": false,
+  "save_files_unchanged": 7,
+  "save_file_hashes_all_match": true
+}

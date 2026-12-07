@@ -1,0 +1,37 @@
+{
+  "version": "v1.458",
+  "base": "v1.457",
+  "bytes": 3351688,
+  "sha256": "c88a90fb84c265c7cdf5183fc32d4cccfe51a963bf952da3022854289401ded4",
+  "base_sha256": "8350bcd7e70f3271a1b3e134dfe7e0c6b29444cbf05e9eb4412a371cb8c05fbc",
+  "windows_x86_luajit_2_0": {
+    "normal": [
+      "PASS v1.457 reproduces switching away from a living ranged enemy",
+      "PASS ranged target survives a nearer enemy, finishes stride, follows moved goal, and releases on death",
+      "PASS melee skill override is honored and the nearest monster is selected before engagement",
+      "PASS despawn, untargetable, no path, distance, portal, manual pause and map change release the lock",
+      "PASS target that remains out of reach for four seconds is released even while running",
+      "PASS Boss priority and the guard boundary take precedence over the ranged lock"
+    ],
+    "hot": [
+      "PASS v1.457 reproduces switching away from a living ranged enemy",
+      "PASS ranged target survives a nearer enemy, finishes stride, follows moved goal, and releases on death",
+      "PASS melee skill override is honored and the nearest monster is selected before engagement",
+      "PASS despawn, untargetable, no path, distance, portal, manual pause and map change release the lock",
+      "PASS target that remains out of reach for four seconds is released even while running",
+      "PASS Boss priority and the guard boundary take precedence over the ranged lock"
+    ]
+  },
+  "checked_skill_ranges": {
+    "骷髅弓箭手攻击": 6,
+    "掷斧骷髅攻击": 6,
+    "雷电僵尸攻击": 6,
+    "骷髅武士攻击": 1
+  },
+  "bytecode_changed": false,
+  "autosave_interval_ms": 3000,
+  "all_passed": true,
+  "installed_to_official": true,
+  "save_files_unchanged": 7,
+  "client_playtest": false
+}

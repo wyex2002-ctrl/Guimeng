@@ -1,0 +1,25 @@
+{
+  "version": "v1.465",
+  "base": "v1.464",
+  "base_sha256": "583a37e27f6a7c64262c0ecf90d9805f2cc08a4e7f1ae6ffea4d67c10886c8b7",
+  "sha256": "a0dbc3f71f7c9cf4b2ddbda2d0b658014869b8f03ff932839c81600460996334",
+  "bytes": 3354878,
+  "windows_x86_luajit_2_0": {
+    "normal": [
+      "PASS actual hover callback sends the three gray lines, original mode summaries and screen-safe position",
+      "PASS normal, transformed and legacy equipment titles use their expected colors and charcoal outline"
+    ],
+    "hot": [
+      "PASS actual hover callback sends the three gray lines, original mode summaries and screen-safe position",
+      "PASS normal, transformed and legacy equipment titles use their expected colors and charcoal outline"
+    ]
+  },
+  "all_passed": true,
+  "ground_normal_outline": "#292C28",
+  "ground_partial_pickup_outline": "#000000",
+  "equipment_style_changed": false,
+  "installed_to_official": true,
+  "client_playtest": false,
+  "save_files_unchanged": 7,
+  "save_file_hashes_all_match": true
+}

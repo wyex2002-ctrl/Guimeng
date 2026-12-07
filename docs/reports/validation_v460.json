@@ -1,0 +1,24 @@
+{
+  "version": "v1.460",
+  "base": "v1.459",
+  "base_sha256": "16508193476123fdee8311cb757b777cce4b3e5dfbbc58563168d616fa568b93",
+  "sha256": "cde7ee59a5bc1094ca4d7b86af866cc8e396eee5e7c3bc11ba45cbf9726e277b",
+  "bytes": 3352065,
+  "windows_x86_luajit_2_0": {
+    "normal": [
+      "PASS v1.459 reproduces 79-pixel gap on a 220-pixel map",
+      "PASS large map, button, statistics and reset move together with a four-pixel inset",
+      "PASS native height change, missing-label fallback, short-screen avoidance, and closing map"
+    ],
+    "hot": [
+      "PASS v1.459 reproduces 79-pixel gap on a 220-pixel map",
+      "PASS large map, button, statistics and reset move together with a four-pixel inset",
+      "PASS native height change, missing-label fallback, short-screen avoidance, and closing map"
+    ]
+  },
+  "all_passed": true,
+  "installed_to_official": true,
+  "save_files_unchanged": 7,
+  "save_file_hashes_all_match": true,
+  "client_playtest": false
+}

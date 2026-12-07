@@ -1,0 +1,9 @@
+{
+  "version": "v1.472",
+  "base": "v1.471",
+  "base_sha256": "7f50cb404d8ee76958430d3d207145596e95f64f12212d9580006e73597aa46b",
+  "sha256": "8bfe30d7618712f0c7d4bace26d476104f4c640a0a23dcbafdb2f2037e3e3e49",
+  "bytes": 3355261,
+  "all_passed": true,
+  "scope": "32-bit LuaJIT 2.0 native pre-ground monster drop filter, both stories, other loot and gold"
+}

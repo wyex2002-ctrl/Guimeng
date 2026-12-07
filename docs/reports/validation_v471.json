@@ -1,0 +1,11 @@
+{
+  "version": "v1.471",
+  "base": "v1.470",
+  "base_sha256": "fd71fb59f35c4ee6f4f2d12a591f81be3969795d85626d80ada5e1a1e7a9e6ef",
+  "sha256": "7f50cb404d8ee76958430d3d207145596e95f64f12212d9580006e73597aa46b",
+  "bytes": 3355199,
+  "all_passed": true,
+  "scrolls_checked": 32,
+  "scrolls_changed": 24,
+  "scope": "Current scroll attributes and native tooltip data via 32-bit LuaJIT 2.0; original equipment-only set entries unchanged"
+}

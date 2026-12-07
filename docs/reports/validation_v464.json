@@ -1,0 +1,28 @@
+{
+  "version": "v1.464",
+  "base": "v1.463",
+  "base_sha256": "531db45a9d24ebc93fb297ded295a4cd9e95bc422688adcfd86396bb8eb7bca8",
+  "sha256": "583a37e27f6a7c64262c0ecf90d9805f2cc08a4e7f1ae6ffea4d67c10886c8b7",
+  "bytes": 3354827,
+  "windows_x86_luajit_2_0": {
+    "normal": [
+      "PASS normal auto-battle alternates both real spells and waits in range when both cool down",
+      "PASS native running finishes at the first spell-range tile and native casting stops the route",
+      "PASS Boss gets priority, the guard boundary holds after death, and disabling auto-battle clears both marks",
+      "PASS melee without marks or mana, and manual queued skill retains priority without duplicate requests"
+    ],
+    "hot": [
+      "PASS normal auto-battle alternates both real spells and waits in range when both cool down",
+      "PASS native running finishes at the first spell-range tile and native casting stops the route",
+      "PASS Boss gets priority, the guard boundary holds after death, and disabling auto-battle clears both marks",
+      "PASS melee without marks or mana, and manual queued skill retains priority without duplicate requests"
+    ]
+  },
+  "all_passed": true,
+  "installed_to_official": true,
+  "client_playtest": false,
+  "save_file_hashes_all_match": true,
+  "save_files_unchanged": 7,
+  "autosave_interval_ms": 3000,
+  "wal_native_modules_changed": false
+}

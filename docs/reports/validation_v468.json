@@ -1,0 +1,15 @@
+{
+  "version": "v1.468",
+  "base": "v1.467",
+  "base_sha256": "a870b766d9ab350482d3ef4b36a44e8aa733aa502fc3adc1d5a5f80865929e7c",
+  "sha256": "ddf4e18cc8e0f1671cf8bf3b66fb0a27caab39ebe9694018b9d8a7ff83bb3398",
+  "bytes": 3354980,
+  "windows_x86_luajit_2_0": [
+    "PASS original starter-gift block grants one talisman and both travel gifts"
+  ],
+  "all_passed": true,
+  "installed_to_official": true,
+  "client_playtest": false,
+  "save_files_checked": 7,
+  "save_file_hashes_all_match": true
+}

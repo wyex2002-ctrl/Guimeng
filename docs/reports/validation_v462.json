@@ -1,0 +1,16 @@
+{
+  "version": "v1.462",
+  "base": "v1.461",
+  "base_sha256": "036ceccb6d24714efcb7a32780b9450ff2d23a0621f562236a364a9975fffd6e",
+  "sha256": "86a291e1517b4d9e99d5083a18c2b324566e1fd86296eec059555dc75f205bd2",
+  "bytes": 3351621,
+  "windows_x86_luajit_2_0": {
+    "normal": "PASS old release and new pause/resume for UI, neutral objects, items and skills; Escape still cancels both",
+    "hot": "PASS old release and new pause/resume for UI, neutral objects, items and skills; Escape still cancels both"
+  },
+  "all_passed": true,
+  "installed_to_official": true,
+  "client_playtest": false,
+  "save_file_hashes_all_match": true,
+  "save_files_unchanged": 7
+}
