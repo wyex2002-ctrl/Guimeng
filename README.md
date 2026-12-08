@@ -1,6 +1,18 @@
 # 归梦维护下载
 
-## 最新下载 · v1.472
+## 最新下载 · v1.483
+
+本次发布包含暴击、吸血、魔法盾和承伤顺序更新。主角受击使用实际的元素抗性和魔防，日志可逐项核对。[源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.483.md)
+
+- [玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.483.zip)
+- [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.483_maintenance.zip)
+- [SHA-256 校验值](checksums_v483.json)
+
+两个包均为免密码的普通 ZIP。玩家包随附最新版 使用说明_玩家版.txt。
+
+## 历史下载
+
+### v1.472
 
 魔血之魂晶停止掉落。本次发布还包含极品词条和附魔调整、固定困难难度、普通经验恢复原版倍率，以及挂机和远程连发更新。 [源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.472.md)
 
@@ -10,7 +22,7 @@
 
 两个包均为免密码的普通 ZIP。玩家包随附最新版 使用说明_玩家版.txt。
 
-## 历史下载
+
 
 ### v1.457
 
