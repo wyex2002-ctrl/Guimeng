@@ -1,0 +1,12 @@
+{
+  "version": "v1.475",
+  "base": "v1.474",
+  "base_sha256": "697c36fab4545dc7e869cb0172aad146a4295f5dfe26e89247e3a5d451235a09",
+  "sha256": "e38aaa5efea5532f878716c020d0a8298e78c6234a480a6a81fed6812507210f",
+  "bytes": 3367386,
+  "all_passed": true,
+  "runtime_modes": {
+    "normal": "COMBAT_V475_PASS\tnormal\treproduced invalid hero proxy read; no unknown properties after repair; native shield, overkill, potion, passive and buff settlement traces",
+    "hot": "COMBAT_V475_PASS\thot\treproduced invalid hero proxy read; no unknown properties after repair; native shield, overkill, potion, passive and buff settlement traces"
+  }
+}

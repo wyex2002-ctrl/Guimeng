@@ -1,0 +1,12 @@
+{
+  "version": "v1.479",
+  "base": "v1.478",
+  "base_sha256": "fa8efba2be2aeacfe97fc56ef36e922a0826360e137a4785103baa8b7610d141",
+  "sha256": "dcb4e64a37140339238cc41e8e2be6e07e23c1e77c5a4a7914b792ce3d3213a8",
+  "bytes": 3373515,
+  "all_passed": true,
+  "runtime_modes": {
+    "normal": "LIFESTEAL_PASS\tnormal\tnative hero/merc hits, crit, capped heals, mitigation, miss, death/EXP, log off, generator, enchant, forge and tooltip",
+    "hot": "LIFESTEAL_PASS\thot\tnative hero/merc hits, crit, capped heals, mitigation, miss, death/EXP, log off, generator, enchant, forge and tooltip"
+  }
+}

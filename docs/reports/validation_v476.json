@@ -1,0 +1,12 @@
+{
+  "version": "v1.476",
+  "base": "v1.475",
+  "base_sha256": "e38aaa5efea5532f878716c020d0a8298e78c6234a480a6a81fed6812507210f",
+  "sha256": "3a2d93b866e041b3e2ed32b705f36043263c0778de8a852e9488eed8eea91be7",
+  "bytes": 3368966,
+  "all_passed": true,
+  "runtime_modes": {
+    "normal": "COMBAT_V476_PASS\tnormal\tproxy separation reproduced; hero/merc critical factors, fire damage, defense and pierce explained; damage unchanged",
+    "hot": "COMBAT_V476_PASS\thot\tproxy separation reproduced; hero/merc critical factors, fire damage, defense and pierce explained; damage unchanged"
+  }
+}

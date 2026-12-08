@@ -1,0 +1,13 @@
+{
+  "version": "v1.474",
+  "base": "v1.473",
+  "base_sha256": "b0aeaf835d6d84e6403e846a340bf07586eddf7712a8af6c1f86a96c9048fdd1",
+  "sha256": "697c36fab4545dc7e869cb0172aad146a4295f5dfe26e89247e3a5d451235a09",
+  "bytes": 3363420,
+  "all_passed": true,
+  "scope": "Laishi, 32-bit LuaJIT 2.0, real combat and recovery bytecode slices with controlled game objects, on/off, bounded log and write failure",
+  "runtime_modes": {
+    "normal": "COMBAT_LOG_PASS\tnormal\tbaseline combat, 125/158/208 percent, missed hit, damage stages, recovery, opt-out, I/O failure and rotation",
+    "hot": "COMBAT_LOG_PASS\thot\tbaseline combat, 125/158/208 percent, missed hit, damage stages, recovery, opt-out, I/O failure and rotation"
+  }
+}

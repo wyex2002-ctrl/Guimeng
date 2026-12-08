@@ -1,0 +1,12 @@
+{
+  "version": "v1.480",
+  "base": "v1.479",
+  "base_sha256": "dcb4e64a37140339238cc41e8e2be6e07e23c1e77c5a4a7914b792ce3d3213a8",
+  "sha256": "d0a2e176d39fcb27aab2ca67baa50e190c42fd477fb1d9064b332ac40586120a",
+  "bytes": 3374626,
+  "all_passed": true,
+  "runtime_modes": {
+    "normal": "ATTACK_TRACE_PASS\tnormal\thero/merc real rolls, luck branch, bonus breakdown, natural damage, HP and RNG parity, logging off",
+    "hot": "ATTACK_TRACE_PASS\thot\thero/merc real rolls, luck branch, bonus breakdown, natural damage, HP and RNG parity, logging off"
+  }
+}

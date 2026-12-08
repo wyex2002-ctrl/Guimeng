@@ -1,0 +1,13 @@
+{
+  "version": "v1.482",
+  "base": "v1.481",
+  "base_sha256": "36a0b5327555c1db73724647f256088c6aec1f181323133ddf0325d8888ba79e",
+  "sha256": "54c3d965f2e833367ef0a50269e16f8d68dddfa7e0fc8588d74346bf022bcb1f",
+  "bytes": 3392746,
+  "all_passed": true,
+  "monster_callbacks": 247,
+  "runtime_modes": {
+    "normal": "DAMAGE_ORDER_PASS\tnormal\thero, merc, monsters, pierce, original crits, native, poison, status skills, lifesteal, two channels and log opt-out",
+    "hot": "DAMAGE_ORDER_PASS\thot\thero, merc, monsters, pierce, original crits, native, poison, status skills, lifesteal, two channels and log opt-out"
+  }
+}

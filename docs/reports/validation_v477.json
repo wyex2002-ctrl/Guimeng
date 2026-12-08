@@ -1,0 +1,12 @@
+{
+  "version": "v1.477",
+  "base": "v1.476",
+  "base_sha256": "3a2d93b866e041b3e2ed32b705f36043263c0778de8a852e9488eed8eea91be7",
+  "sha256": "53bc750ad5058d579022f66daa0764cc1ef73bc8b7262619db8fbafb874303af",
+  "bytes": 3371138,
+  "all_passed": true,
+  "runtime_modes": {
+    "normal": "COMBAT_V477_PASS\tnormal\tnative sandbox export, three actual pierce comparisons, spell resource changes, named and active shield states, native magic inputs",
+    "hot": "COMBAT_V477_PASS\thot\tnative sandbox export, three actual pierce comparisons, spell resource changes, named and active shield states, native magic inputs"
+  }
+}

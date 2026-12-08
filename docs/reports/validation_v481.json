@@ -1,0 +1,13 @@
+{
+  "version": "v1.481",
+  "base": "v1.480",
+  "base_sha256": "d0a2e176d39fcb27aab2ca67baa50e190c42fd477fb1d9064b332ac40586120a",
+  "sha256": "36a0b5327555c1db73724647f256088c6aec1f181323133ddf0325d8888ba79e",
+  "bytes": 3375264,
+  "all_passed": true,
+  "cast_dispatchers": 34,
+  "runtime_modes": {
+    "normal": "MAGIC_SHIELD_V481_PASS\tnormal\t34\tall six tiers, replacement, merc sync, original pierce resistance/MP, defense/element, mitigation and actual HP",
+    "hot": "MAGIC_SHIELD_V481_PASS\thot\t34\tall six tiers, replacement, merc sync, original pierce resistance/MP, defense/element, mitigation and actual HP"
+  }
+}

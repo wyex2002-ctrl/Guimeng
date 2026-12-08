@@ -1,0 +1,12 @@
+{
+  "version": "v1.478",
+  "base": "v1.477",
+  "base_sha256": "53bc750ad5058d579022f66daa0764cc1ef73bc8b7262619db8fbafb874303af",
+  "sha256": "fa8efba2be2aeacfe97fc56ef36e922a0826360e137a4785103baa8b7610d141",
+  "bytes": 3371384,
+  "all_passed": true,
+  "runtime_modes": {
+    "normal": "COMBAT_V478_PASS\tnormal\tnative division, three NaN cases, finite comparisons and unchanged combat results",
+    "hot": "COMBAT_V478_PASS\thot\tnative division, three NaN cases, finite comparisons and unchanged combat results"
+  }
+}

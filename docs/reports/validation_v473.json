@@ -1,0 +1,13 @@
+{
+  "version": "v1.473",
+  "base": "v1.472",
+  "base_sha256": "8bfe30d7618712f0c7d4bace26d476104f4c640a0a23dcbafdb2f2037e3e3e49",
+  "sha256": "b0aeaf835d6d84e6403e846a340bf07586eddf7712a8af6c1f86a96c9048fdd1",
+  "bytes": 3357075,
+  "all_passed": true,
+  "scope": "Laishi, 32-bit LuaJIT 2.0, generation at 16 qualities from 15 to 220, forging/transfer/tooltip slices, scripted and native critical branches, unchanged enchant data",
+  "runtime_modes": {
+    "normal": "CRIT_PASS\tnormal\tLaishi qualities 15-220, all tiers, enchant values, forge/transfer/tooltip, hero and mercenary",
+    "hot": "CRIT_PASS\thot\tLaishi qualities 15-220, all tiers, enchant values, forge/transfer/tooltip, hero and mercenary"
+  }
+}
