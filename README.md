@@ -4,11 +4,12 @@
 
 适用于《归梦》v2.26「来世续缘」。本版移除爆率与经验测试按钮，累计更新刺杀、元素、自动喝蓝和存档。[源码与验证记录](https://github.com/wyex2002-ctrl/Guimeng/blob/main/docs/v1.505.md)
 
-- [玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.505.zip)
+- [玩家补丁（含女刺客跑动红点修复）](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.505_%E5%90%AB%E5%A5%B3%E5%88%BA%E5%AE%A2%E7%BA%A2%E7%82%B9%E4%BF%AE%E5%A4%8D.zip)
+- [玩家补丁（原 v1.505）](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.505.zip)
 - [维护包](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.505_maintenance.zip)
 - [SHA-256 校验值](checksums_v505.json)
 
-两个包均为免密码 ZIP。玩家包内附定稿的玩家说明。
+新版玩家补丁含 `Lib/game.res` 和修复后的女刺客动画。已安装 v1.505 的玩家可只覆盖动画文件，安装路径见包内说明。下载包均为免密码 ZIP。
 
 ## 历史下载
 

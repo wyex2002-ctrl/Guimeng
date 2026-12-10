@@ -14,5 +14,13 @@
       "bytes": 18004282,
       "sha256": "01f5e4f37e7785a4bd9181779e2e705d4c442883ff314c9a84ea98312fb56cea"
     }
+  ],
+  "additional_player_packages": [
+    {
+      "name": "归梦v2.26_魔改补丁_v1.505_含女刺客红点修复.zip",
+      "bytes": 5083885,
+      "sha256": "4bf3c12ed98cb60f320b1cd18848b65d4d4025a80cfc6c1be9f29f0502342c96",
+      "animation_sha256": "c9d0bdac31a1b60e9d0b835d990e3edde17757a8f737c7bb7122825dde9b9781"
+    }
   ]
 }
