@@ -1,12 +1,12 @@
 # 归梦 v2.26 魔改维护工程
 
-**当前本地版本 v1.483。** 「来世续缘」主角受击使用当前元素抗性和魔防，战斗日志记录实际减伤与扣血。[验证记录](docs/reports/validation_v483.json)
+**当前本地版本 v1.505。** 「来世续缘」移除爆率与经验测试按钮。[验证记录](docs/reports/validation_v505.json)
 
-**当前发布版本 v1.483。** 包含暴击、吸血、魔法盾、伤害顺序与战斗日志更新。
+**当前 GitHub 发布版本 v1.505。**
 
-[玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.483.zip) · [完整维护工程](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.483_maintenance.zip) · [SHA-256 校验值](https://github.com/wyex2002-ctrl/Guimeng/blob/downloads/checksums_v483.json)
+[玩家补丁](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/%E5%BD%92%E6%A2%A6v2.26_%E9%AD%94%E6%94%B9%E8%A1%A5%E4%B8%81_v1.505.zip) · [维护包](https://raw.githubusercontent.com/wyex2002-ctrl/Guimeng/downloads/Guimeng_v1.505_maintenance.zip) · [SHA-256 校验值](https://github.com/wyex2002-ctrl/Guimeng/blob/downloads/checksums_v505.json)
 
-[版本说明](docs/v1.483.md) · [工程状态](PROJECT_STATUS.md) · [工程清单](maintenance/manifest.json) · [构建说明](维护包_构建说明.md)
+[版本记录](docs/v1.505.md) · [玩家说明](使用说明_玩家版.txt) · [工程状态](PROJECT_STATUS.md) · [工程清单](maintenance/manifest.json) · [构建说明](维护包_构建说明.md)
 
 **v1.471 历史本地版本。** 附魔卷移除五类属性。[验证记录](docs/reports/validation_v471.json)
 

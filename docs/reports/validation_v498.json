@@ -1,0 +1,12 @@
+{
+  "version": "v1.498",
+  "base_sha256": "31078417bc38c0793e0c202ed9d65aa492f248494de45ee199da9f9d516041bb",
+  "sha256": "6e80fe7a0ee1e0db26cd4a8004f44ec7cf7ba9821e7b73019684234a0d9e7dd0",
+  "runtime_modes": {
+    "v1.497 interpreted": "V498_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and fractional red status",
+    "v1.497 hot": "V498_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and fractional red status",
+    "v1.498 interpreted": "V498_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and fractional red status",
+    "v1.498 hot": "V498_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and fractional red status"
+  },
+  "all_passed": true
+}

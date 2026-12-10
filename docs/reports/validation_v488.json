@@ -1,0 +1,13 @@
+{
+  "version": "v1.488",
+  "base": "v1.487",
+  "base_sha256": "cb61ff788fb774df45465f48e9b068acb974bae21933720805f149a67339fd19",
+  "sha256": "b2eb5b83a7fa1d7fe7768472d7f8be8f2fccf78fc9c6cfa3f752d13730b0e15b",
+  "bytes": 3416203,
+  "all_passed": true,
+  "monster_callbacks": 247,
+  "runtime_modes": {
+    "normal": "ROUNDING_HUD_V488_PASS\tnormal\t107->108, 98.4->98, native HP, borders, locked tooltip and live HP",
+    "hot": "ROUNDING_HUD_V488_PASS\thot\t107->108, 98.4->98, native HP, borders, locked tooltip and live HP"
+  }
+}

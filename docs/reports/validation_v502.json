@@ -1,0 +1,7 @@
+{
+  "version": "v1.502",
+  "base_sha256": "2ba2538f9c7a7b4baff25d8ff928504a2dc4647fe1347ba266efc7a623723a8a",
+  "sha256": "d0b52d7b297e00867223a8688f05e352252a054e0a5476fd867f7fc05d978609",
+  "result": "V502_PASS real tooltip callbacks and unchanged hero/merc 0% and 1% MP thresholds",
+  "all_passed": true
+}

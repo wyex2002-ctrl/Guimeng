@@ -1,0 +1,12 @@
+{
+  "version": "v1.499",
+  "base_sha256": "6e80fe7a0ee1e0db26cd4a8004f44ec7cf7ba9821e7b73019684234a0d9e7dd0",
+  "sha256": "0ea25d8464cc6cb80e79b555d72a58c5a4ad4fdb8651fd80b86cc6395f20d120",
+  "runtime_modes": {
+    "v1.498 interpreted": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses",
+    "v1.498 hot": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses",
+    "v1.499 interpreted": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses",
+    "v1.499 hot": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses"
+  },
+  "all_passed": true
+}

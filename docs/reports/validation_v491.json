@@ -1,0 +1,11 @@
+{
+  "version": "v1.491",
+  "base": "v1.490",
+  "sha256": "8429d66bdb94d88c70dc2589344c59bad9ee158cfab0b2e9e41a938dd918eed2",
+  "bytes": 3418963,
+  "runtime_modes": {
+    "normal": "CISHA_V491_PASS\tnormal\tnative release, Shift snapshot, cast and hit distances, retained target, near leech priority, logs off",
+    "hot": "CISHA_V491_PASS\thot\tnative release, Shift snapshot, cast and hit distances, retained target, near leech priority, logs off"
+  },
+  "all_passed": true
+}

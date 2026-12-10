@@ -1,0 +1,11 @@
+{
+  "version": "v1.490",
+  "base": "v1.489",
+  "sha256": "7290936e9020ff4bc247d5be8480589cd50f0d53484ad57281b6b4553cf557ad",
+  "bytes": 3418029,
+  "runtime_modes": {
+    "normal": "CISHA_V490_PASS\tnormal\tnative two-cell order, true damage, misses, critical, immunity, capped leech, logs off",
+    "hot": "CISHA_V490_PASS\thot\tnative two-cell order, true damage, misses, critical, immunity, capped leech, logs off"
+  },
+  "all_passed": true
+}

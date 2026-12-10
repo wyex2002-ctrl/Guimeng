@@ -1,0 +1,15 @@
+{
+  "version": "v1.485",
+  "base": "v1.484",
+  "base_sha256": "3d797bef02868192f05e400064e89c9413a33d96997ccd3a1e82661751e817a3",
+  "sha256": "0171e2357ccba3f64561e013cfb9222a5b2e1dbd60e1c625ba0926396b1358e3",
+  "bytes": 3413141,
+  "all_passed": true,
+  "templates": 261,
+  "element_slots": 1827,
+  "protected_weak_slots": 5,
+  "runtime_modes": {
+    "normal": "骷髅弓箭手\t攻火元素\t82\t82\r\n尸王\t攻火元素\t119\t119\r\n魔神怪\t攻风元素\t151\t151\r\n祖玛卫士\t攻火元素\t154\t154\r\n赤龙女王\t攻冰元素\t180\t180\r\nMONSTER_RESIST_V485_PASS\tnormal\t1827\ttemplate values, exact damage, native HUD, HP and periodic",
+    "hot": "骷髅弓箭手\t攻火元素\t82\t82\r\n尸王\t攻火元素\t119\t119\r\n魔神怪\t攻风元素\t151\t151\r\n祖玛卫士\t攻火元素\t154\t154\r\n赤龙女王\t攻冰元素\t180\t180\r\nMONSTER_RESIST_V485_PASS\thot\t1827\ttemplate values, exact damage, native HUD, HP and periodic"
+  }
+}

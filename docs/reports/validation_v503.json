@@ -1,0 +1,12 @@
+{
+  "version": "v1.503",
+  "base_sha256": "d0b52d7b297e00867223a8688f05e352252a054e0a5476fd867f7fc05d978609",
+  "sha256": "efe361510b24ade3b8de1786a6985ce379d7e698a5b45203840f5ee19826dfc4",
+  "runtime_modes": {
+    "v1.502 interpreted": "V503_PASS real potion tick, both inventories, zero MP, other thresholds, red and cooldown",
+    "v1.502 hot": "V503_PASS real potion tick, both inventories, zero MP, other thresholds, red and cooldown",
+    "v1.503 interpreted": "V503_PASS real potion tick, both inventories, zero MP, other thresholds, red and cooldown",
+    "v1.503 hot": "V503_PASS real potion tick, both inventories, zero MP, other thresholds, red and cooldown"
+  },
+  "all_passed": true
+}

@@ -1,0 +1,12 @@
+{
+  "version": "v1.500",
+  "base_sha256": "0ea25d8464cc6cb80e79b555d72a58c5a4ad4fdb8651fd80b86cc6395f20d120",
+  "sha256": "25bc4d7c9d610de48ef52b7f311f91e90b1f4e230817c58fca4afdafde38cf08",
+  "runtime_modes": {
+    "v1.499 interpreted": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses\r\nPOISON_LOG_PASS fired only on applied status, true spell rank and element contribution, raw and rounded bonuses and final effects",
+    "v1.499 hot": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses\r\nPOISON_LOG_PASS fired only on applied status, true spell rank and element contribution, raw and rounded bonuses and final effects",
+    "v1.500 interpreted": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses\r\nPOISON_LOG_PASS fired only on applied status, true spell rank and element contribution, raw and rounded bonuses and final effects",
+    "v1.500 hot": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses\r\nPOISON_LOG_PASS fired only on applied status, true spell rank and element contribution, raw and rounded bonuses and final effects"
+  },
+  "all_passed": true
+}

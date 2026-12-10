@@ -1,0 +1,24 @@
+{
+  "version": "v1.505",
+  "sha256": "a0f2d7f92a704e661a252b89029a29eb2ebb7689d76c1418582f26a11333ba93",
+  "base_sha256": "4afd6bcad7cbdb3e9ec3a1f01501276be40a124d9f653adb52b44ad89ccbb885",
+  "guard_implementation_unchanged": true,
+  "bytes": 3435912,
+  "runtime_modes": {
+    "interpreted": [
+      "V505_UI_PASS no button, no persisted toggle or rate callback",
+      "V505_NATIVE_PASS normal role updates, Boss respawn and isolated clock drift",
+      "V505_HEALTH_PASS normal hero and mercenary HP and MP writes through native observer",
+      "NATIVE_BOOK_PRACTICE_REFRESH_AND_MANA_PASS\r\nNATIVE_ORDINARY_SKILL_BOOK_PASS\r\nV505_SKILL_PASS learn, practice, refresh and read book with checks active",
+      "POTION_PACKS_AND_FULL_BAG_PASS\r\nSPLIT_REMERGE_WAREHOUSE_AND_GUILD_ROUNDTRIP_PASS\r\nV505_INVENTORY_PASS packs, split, merge and storage"
+    ],
+    "hot": [
+      "V505_UI_PASS no button, no persisted toggle or rate callback",
+      "V505_NATIVE_PASS normal role updates, Boss respawn and isolated clock drift",
+      "V505_HEALTH_PASS normal hero and mercenary HP and MP writes through native observer",
+      "NATIVE_BOOK_PRACTICE_REFRESH_AND_MANA_PASS\r\nNATIVE_ORDINARY_SKILL_BOOK_PASS\r\nV505_SKILL_PASS learn, practice, refresh and read book with checks active",
+      "POTION_PACKS_AND_FULL_BAG_PASS\r\nSPLIT_REMERGE_WAREHOUSE_AND_GUILD_ROUNDTRIP_PASS\r\nV505_INVENTORY_PASS packs, split, merge and storage"
+    ]
+  },
+  "all_passed": true
+}

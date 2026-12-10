@@ -1,0 +1,15 @@
+{
+  "version": "v1.487",
+  "base": "v1.486",
+  "base_sha256": "6c964b268792777ae18d0e070bd28549fe97b900aafc0e4338e7ed6e602bb06f",
+  "sha256": "cb61ff788fb774df45465f48e9b068acb974bae21933720805f149a67339fd19",
+  "bytes": 3413932,
+  "all_passed": true,
+  "templates": 261,
+  "element_slots": 1827,
+  "panel_callbacks": 247,
+  "runtime_modes": {
+    "normal": "腐烂僵尸\t攻冰元素\t99\t82\r\n骷髅弓箭手\t攻火元素\t72\t72\r\n尸王\t攻火元素\t135\t135\r\n赤龙女王\t攻冰元素\t180\t180\r\nMONSTER_RESIST_V487_PASS\tnormal\t1827\t31\t5\t547\tinteger combat, sign, HUD and actual HP",
+    "hot": "腐烂僵尸\t攻冰元素\t99\t82\r\n骷髅弓箭手\t攻火元素\t72\t72\r\n尸王\t攻火元素\t135\t135\r\n赤龙女王\t攻冰元素\t180\t180\r\nMONSTER_RESIST_V487_PASS\thot\t1827\t31\t5\t547\tinteger combat, sign, HUD and actual HP"
+  }
+}

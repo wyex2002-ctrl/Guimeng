@@ -1,0 +1,12 @@
+{
+  "version": "v1.504",
+  "base_sha256": "efe361510b24ade3b8de1786a6985ce379d7e698a5b45203840f5ee19826dfc4",
+  "sha256": "4afd6bcad7cbdb3e9ec3a1f01501276be40a124d9f653adb52b44ad89ccbb885",
+  "runtime_modes": {
+    "v1.503 interpreted": "V503_PASS real potion tick, both inventories, zero MP, other thresholds, red and cooldown\r\nREQUEST_PASS both actors, multiple slider thresholds, exact cost, expiry, cooldown, no forced cast\r\nNATIVE_GATE_PASS native manual and mercenary gates, real flat and percentage costs, and bot retry selection",
+    "v1.503 hot": "V503_PASS real potion tick, both inventories, zero MP, other thresholds, red and cooldown\r\nREQUEST_PASS both actors, multiple slider thresholds, exact cost, expiry, cooldown, no forced cast\r\nNATIVE_GATE_PASS native manual and mercenary gates, real flat and percentage costs, and bot retry selection",
+    "v1.504 interpreted": "V503_PASS real potion tick, both inventories, zero MP, other thresholds, red and cooldown\r\nREQUEST_PASS both actors, multiple slider thresholds, exact cost, expiry, cooldown, no forced cast\r\nNATIVE_GATE_PASS native manual and mercenary gates, real flat and percentage costs, and bot retry selection",
+    "v1.504 hot": "V503_PASS real potion tick, both inventories, zero MP, other thresholds, red and cooldown\r\nREQUEST_PASS both actors, multiple slider thresholds, exact cost, expiry, cooldown, no forced cast\r\nNATIVE_GATE_PASS native manual and mercenary gates, real flat and percentage costs, and bot retry selection"
+  },
+  "all_passed": true
+}

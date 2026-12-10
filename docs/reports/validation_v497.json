@@ -1,0 +1,10 @@
+{
+  "version": "v1.497",
+  "sha256": "31078417bc38c0793e0c202ed9d65aa492f248494de45ee199da9f9d516041bb",
+  "base_sha256": "da63d7087a704b2bdae812725798e14cc999801b98206c18616ea19a37f9f1a1",
+  "runtime_modes": {
+    "normal": "V497_PASS basic and fixed elemental hits, unarmed and dual-element weapons, five support reads, summon inheritance and unchanged poison inputs",
+    "hot": "V497_PASS basic and fixed elemental hits, unarmed and dual-element weapons, five support reads, summon inheritance and unchanged poison inputs"
+  },
+  "all_passed": true
+}

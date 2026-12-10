@@ -1,0 +1,12 @@
+{
+  "version": "v1.501",
+  "base_sha256": "25bc4d7c9d610de48ef52b7f311f91e90b1f4e230817c58fca4afdafde38cf08",
+  "sha256": "2ba2538f9c7a7b4baff25d8ff928504a2dc4647fe1347ba266efc7a623723a8a",
+  "runtime_modes": {
+    "v1.500 interpreted": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses\r\nPOISON_LOG_PASS fired only on applied status, true spell rank and element contribution, raw and rounded bonuses and final effects\r\nCOMPACT_LOG_PASS poison row merge, hit and periodic reconciliation, native diagnostic sinks and intact error stacks",
+    "v1.500 hot": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses\r\nPOISON_LOG_PASS fired only on applied status, true spell rank and element contribution, raw and rounded bonuses and final effects\r\nCOMPACT_LOG_PASS poison row merge, hit and periodic reconciliation, native diagnostic sinks and intact error stacks",
+    "v1.501 interpreted": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses\r\nPOISON_LOG_PASS fired only on applied status, true spell rank and element contribution, raw and rounded bonuses and final effects\r\nCOMPACT_LOG_PASS poison row merge, hit and periodic reconciliation, native diagnostic sinks and intact error stacks",
+    "v1.501 hot": "POISON_PASS both powders, both spells, ranks 0-5, bloodflower, duration, target limits and status bonuses\r\nPOISON_LOG_PASS fired only on applied status, true spell rank and element contribution, raw and rounded bonuses and final effects\r\nCOMPACT_LOG_PASS poison row merge, hit and periodic reconciliation, native diagnostic sinks and intact error stacks"
+  },
+  "all_passed": true
+}

@@ -1,0 +1,34 @@
+{
+  "version": "v1.505",
+  "sha256": "a0f2d7f92a704e661a252b89029a29eb2ebb7689d76c1418582f26a11333ba93",
+  "base_sha256": "8429d66bdb94d88c70dc2589344c59bad9ee158cfab0b2e9e41a938dd918eed2",
+  "runtime_modes": {
+    "normal": [
+      "PASS legacy signature checks during native stack restore, then upgrades at load completion",
+      "PASS authenticated old equipment migration, all four fields, normal update and real Win32 role locks",
+      "PASS native exit confirmation vetoes disk failure, bare true and exceptions, then retries and exits",
+      "PASS generic equipment update cannot reseal an undeclared stat change",
+      "PASS periodic exceptions are logged once per window and unrelated checks continue",
+      "GUIMENG_V492_PASS",
+      "PASS two cached handles, sealed generations, incomplete write and marker, and synchronous WAL precedence",
+      "PASS cancellation during preparation and detached captured role",
+      "PASS large table and join are sliced, with no publication after seal",
+      "PASS capture rejects a removed item signature after preflight",
+      "PASS returning to role selection cancels pending I/O before releasing both handles"
+    ],
+    "hot": [
+      "PASS legacy signature checks during native stack restore, then upgrades at load completion",
+      "PASS authenticated old equipment migration, all four fields, normal update and real Win32 role locks",
+      "PASS native exit confirmation vetoes disk failure, bare true and exceptions, then retries and exits",
+      "PASS generic equipment update cannot reseal an undeclared stat change",
+      "PASS periodic exceptions are logged once per window and unrelated checks continue",
+      "GUIMENG_V492_PASS",
+      "PASS two cached handles, sealed generations, incomplete write and marker, and synchronous WAL precedence",
+      "PASS cancellation during preparation and detached captured role",
+      "PASS large table and join are sliced, with no publication after seal",
+      "PASS capture rejects a removed item signature after preflight",
+      "PASS returning to role selection cancels pending I/O before releasing both handles"
+    ]
+  },
+  "all_passed": true
+}

@@ -1,0 +1,11 @@
+{
+  "version": "v1.489",
+  "base": "v1.488",
+  "sha256": "548345fef4c3ec2facb8ef9548f51ec87412692e13dee0ed98dcc293c592be2a",
+  "bytes": 3416445,
+  "runtime_modes": {
+    "normal": "GROUND_COIN_V489_PASS\tnormal\tnative label, redraw, pickup quantities",
+    "hot": "GROUND_COIN_V489_PASS\thot\tnative label, redraw, pickup quantities"
+  },
+  "all_passed": true
+}
